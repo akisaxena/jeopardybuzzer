@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-05",
+  "name": "India Family Mix — Board 5",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "Food Has a Backstory",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Portuguese introduced this fruit, now central to many Indian curries, to India.",
+          "answer": "What is the tomato? 🍅",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which grain is the main ingredient in traditional Gujarati khichdi?",
+          "answer": "What is rice? 🍚",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Paneer is made by curdling milk with an acid; this type of cheese is called this.",
+          "answer": "What is fresh cheese? 🧀",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The sweet Mysore pak is named after a city in this Indian state.",
+          "answer": "What is Karnataka? 🍯",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which spice gives turmeric its strong yellow colour?",
+          "answer": "What is curcumin? 🌟",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The Japanese fermented soybean dish natto is especially known for its stringy texture and this flavour.",
+          "answer": "What is umami? 🍲",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Remarkable Women",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who became India’s first woman Prime Minister in 1966?",
+          "answer": "Who is Indira Gandhi? 👩‍⚖️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which Indian mathematician from Kerala was known for mental arithmetic and the “human computer” title?",
+          "answer": "Who is Shakuntala Devi? 🧮",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who was the first Indian woman to win an Olympic medal?",
+          "answer": "Who is Karnam Malleswari? 🥉",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Indian-born astronaut flew on the Space Shuttle Columbia in 1997?",
+          "answer": "Who is Kalpana Chawla? 🚀",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Who founded the Self-Employed Women’s Association (SEWA) in Ahmedabad?",
+          "answer": "Who is Ela Bhatt? 🤝",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which 19th-century Indian reformer and educator helped pioneer girls’ education in Maharashtra with Savitribai Phule?",
+          "answer": "Who is Jyotirao Phule? 📚",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Sky Watch",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the name of the star at the centre of our Solar System?",
+          "answer": "What is the Sun? ☀️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which planet is sometimes called Earth’s “twin” because of its similar size?",
+          "answer": "What is Venus? 🪐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A lunar eclipse happens when Earth’s shadow falls on this object.",
+          "answer": "What is the Moon? 🌘",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Indian astronomical observatory sits at Hanle in Ladakh and is among the world’s highest?",
+          "answer": "What is the Indian Astronomical Observatory? 🔭",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What is the name for a rocky object that enters Earth’s atmosphere and glows?",
+          "answer": "What is a meteor? 🌠",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which space telescope launched in 2021 observes the universe mainly in infrared light?",
+          "answer": "What is the James Webb Space Telescope? 🔭",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Stories from the Epics",
+      "questions": [
+        {
+          "value": 100,
+          "question": "In the Ramayana, who is Rama’s devoted younger brother?",
+          "answer": "Who is Lakshmana? 🏹",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "In the Mahabharata, which archer is guided by Krishna in the Bhagavad Gita?",
+          "answer": "Who is Arjuna? 🏹",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Hanuman is traditionally said to have leapt across the sea to reach this island kingdom.",
+          "answer": "What is Lanka? 🌴",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Bhagavad Gita is a conversation between Krishna and this warrior.",
+          "answer": "Who is Arjuna? 📖",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "In the Mahabharata, the Pandavas spend their final year of exile disguised in this king’s court.",
+          "answer": "What is King Virata’s court? 👑",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Who is the eldest of the five Pandava brothers?",
+          "answer": "Who is Yudhishthira? 🎲",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Games & Sport",
+      "questions": [
+        {
+          "value": 100,
+          "question": "How many squares are on a standard chessboard?",
+          "answer": "What are 64? ♟️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The term “love” in tennis means this score.",
+          "answer": "What is zero? 🎾",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which Indian cricketer is popularly known as the “Wall”?",
+          "answer": "Who is Rahul Dravid? 🏏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "In which sport would you use a foil, épée or sabre?",
+          "answer": "What is fencing? 🤺",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Asian Games are held once every this many years.",
+          "answer": "What are four years? 🏅",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which Indian woman boxer won an Olympic bronze medal at London 2012?",
+          "answer": "Who is Mary Kom? 🥊",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Buildings with Stories",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Qutub Minar is in this Indian city.",
+          "answer": "What is Delhi? 🏗️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which Mughal emperor commissioned the Red Fort in Delhi?",
+          "answer": "Who is Shah Jahan? 🧱",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The ancient rock-cut caves at Ajanta are especially celebrated for these artworks.",
+          "answer": "What are murals and paintings? 🎨",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Gateway of India overlooks this Mumbai waterfront.",
+          "answer": "What is the Arabian Sea? ⚓",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which architect designed the Lotus Temple in New Delhi?",
+          "answer": "Who is Fariborz Sahba? 🌸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The Great Stupa at Sanchi was originally commissioned by this Mauryan emperor.",
+          "answer": "Who is Ashoka? ☸️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-01",
+  "name": "India Family Mix — Board 1",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "India on the Map",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which Indian state has the longest coastline?",
+          "answer": "What is Gujarat? 🗺️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Indian Standard Time meridian, 82.5° east, passes near this Uttar Pradesh city.",
+          "answer": "What is Mirzapur? ⏰",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which small Himalayan state lies between Nepal and Bhutan and shares a boundary with both?",
+          "answer": "What is Sikkim? 🏔️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Andaman and Nicobar Islands lie in which body of water?",
+          "answer": "What is the Bay of Bengal? 🌊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which is the only Indian state with a coastline on the Arabian Sea and a land border with Pakistan?",
+          "answer": "What is Gujarat? 🇮🇳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Name the Indian river that flows through a rift valley between the Vindhya and Satpura ranges.",
+          "answer": "What is the Narmada? 🏞️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Science Around Us",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which gas do plants take in from the air during photosynthesis?",
+          "answer": "What is carbon dioxide? 🌿",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "What is the common name for the chemical compound H₂O₂?",
+          "answer": "What is hydrogen peroxide? 🧪",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which force keeps planets in orbit around the Sun?",
+          "answer": "What is gravity? 🪐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A material that lets electric current pass through it easily is called this.",
+          "answer": "What is a conductor? ⚡",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which part of the human cell contains most of its genetic information?",
+          "answer": "What is the nucleus? 🧬",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "What name is given to animals that are most active at dawn and dusk?",
+          "answer": "What are crepuscular animals? 🦉",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "History: India and Beyond",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Emperor Ashoka belonged to this ancient Indian dynasty.",
+          "answer": "What is the Maurya dynasty? 🏛️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The 1857 uprising against East India Company rule began in this city.",
+          "answer": "What is Meerut? 📜",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who was the first woman to become prime minister of India?",
+          "answer": "Who is Indira Gandhi? 🇮🇳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The ancient city of Petra, famous for buildings carved into rock, is in this modern country.",
+          "answer": "What is Jordan? 🏜️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which treaty formally ended the First World War between Germany and the Allied powers?",
+          "answer": "What is the Treaty of Versailles? 🕊️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The Harappan site of Dholavira is located in this Indian state.",
+          "answer": "What is Gujarat? 🧱",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "A Taste of India",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Idli batter gets its light, airy texture mainly through this process.",
+          "answer": "What is fermentation? 🍚",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This spice, made from the dried stigma of a flower, is among the world’s most expensive.",
+          "answer": "What is saffron? 🌸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which lentil is traditionally used to make the South Indian dish sambar?",
+          "answer": "What is toor dal (pigeon pea)? 🥣",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Bengali sweet roshogolla is made chiefly from this fresh cheese.",
+          "answer": "What is chhena? 🍬",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which leaf is commonly used to wrap and steam Gujarati patra?",
+          "answer": "What is colocasia (taro) leaf? 🍃",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The souring ingredient kokum is especially associated with the cuisine of this Indian coast.",
+          "answer": "What is the Konkan coast? 🍋",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Sporting India",
+      "questions": [
+        {
+          "value": 100,
+          "question": "How many players from one team are on the field in a standard cricket match?",
+          "answer": "What are eleven players? 🏏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which Indian athlete won Olympic gold in javelin at the Tokyo 2020 Games?",
+          "answer": "Who is Neeraj Chopra? 🥇",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The Thomas Cup is an international team championship in this sport.",
+          "answer": "What is badminton? 🏸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which chess grandmaster became India’s first world chess champion?",
+          "answer": "Who is Viswanathan Anand? ♟️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "P. V. Sindhu won Olympic medals in which sport?",
+          "answer": "What is badminton? 🏸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "In kabaddi, how many players from each team are on court at the start of a standard match?",
+          "answer": "What are seven players? 🤼",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Words, Numbers & Puzzles",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the next prime number after 29?",
+          "answer": "What is 31? 🔢",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A polygon with eight sides is called this.",
+          "answer": "What is an octagon? 🛑",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What is 15 percent of 200?",
+          "answer": "What is 30? ➗",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "In the word “triangle,” this many letters are vowels.",
+          "answer": "What are four? 🔤",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "If a clock shows 3:15, the smaller angle between its hands is this many degrees.",
+          "answer": "What is 7.5 degrees? 🕒",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "What is the smallest positive number divisible by both 12 and 18?",
+          "answer": "What is 36? 🧠",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

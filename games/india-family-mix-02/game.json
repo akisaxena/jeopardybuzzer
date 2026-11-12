@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-02",
+  "name": "India Family Mix — Board 2",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "World Wonders",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The ancient city of Machu Picchu is in this South American country.",
+          "answer": "What is Peru? ⛰️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Eiffel Tower was built for the 1889 world’s fair in this city.",
+          "answer": "What is Paris? 🗼",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which river runs through the Egyptian city of Cairo?",
+          "answer": "What is the Nile? 🌍",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Angkor Wat, once a Hindu temple and later a Buddhist complex, is in this country.",
+          "answer": "What is Cambodia? 🛕",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Great Barrier Reef lies off the coast of this Australian state.",
+          "answer": "What is Queensland? 🐠",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which country is home to the ancient rock-cut churches of Lalibela?",
+          "answer": "What is Ethiopia? ⛪",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Space Explorers",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which planet is known for its prominent rings?",
+          "answer": "What is Saturn? 🪐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "What is the name of the galaxy that contains our Solar System?",
+          "answer": "What is the Milky Way? 🌌",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "India’s first satellite, launched in 1975, was named after this astronomer.",
+          "answer": "What is Aryabhata? 🛰️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What is the closest star to Earth after the Sun?",
+          "answer": "What is Proxima Centauri? ✨",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian mission made a successful soft landing near the Moon’s south polar region in 2023?",
+          "answer": "What is Chandrayaan-3? 🌙",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A light-year measures this, not time.",
+          "answer": "What is distance? 🚀",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Books Across Generations",
+      "questions": [
+        {
+          "value": 100,
+          "question": "R. K. Narayan created this fictional South Indian town.",
+          "answer": "What is Malgudi? 📚",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Who wrote the Harry Potter book series?",
+          "answer": "Who is J. K. Rowling? 🪄",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "“Where the mind is without fear” is a poem by this Indian Nobel laureate.",
+          "answer": "Who is Rabindranath Tagore? ✍️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The young narrator Scout appears in this novel by Harper Lee.",
+          "answer": "What is To Kill a Mockingbird? 🐦",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Who wrote the Hindi novel Godaan, about farmer Hori?",
+          "answer": "Who is Munshi Premchand? 🌾",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The epic poem The Odyssey is traditionally attributed to this ancient Greek poet.",
+          "answer": "Who is Homer? ⚓",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Music Mix",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which instrument has black and white keys and is played with both hands?",
+          "answer": "What is the piano? 🎹",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Lata Mangeshkar was especially celebrated as a playback singer in this language’s cinema.",
+          "answer": "What is Hindi? 🎙️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "In a common modern sitar setup, how many main playing strings are there?",
+          "answer": "What are seven? 🎸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which classical composer wrote the Four Seasons violin concertos?",
+          "answer": "Who is Antonio Vivaldi? 🎻",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A group of three notes played together in harmony is called this.",
+          "answer": "What is a triad? 🎶",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which Indian percussion instrument is a pair of hand drums, one high-pitched and one low?",
+          "answer": "What is the tabla? 🥁",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Wild Neighbours",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which is the largest living land animal?",
+          "answer": "What is the African elephant? 🐘",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A group of flamingos is often called this colourful collective noun.",
+          "answer": "What is a flamboyance? 🦩",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which Indian national park is famous for Asiatic lions?",
+          "answer": "What is Gir National Park? 🦁",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What is the only mammal capable of true sustained flight?",
+          "answer": "What is a bat? 🦇",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which bird can hover in place and fly backwards?",
+          "answer": "What is a hummingbird? 🌺",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The snow leopard’s thick tail helps it balance and do this in cold weather.",
+          "answer": "What is wrap around itself for warmth? 🐆",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Think It Through",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A dozen and a half equals this many.",
+          "answer": "What is 18? 🧮",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "If you overtake the person in second place in a race, what place are you in?",
+          "answer": "What is second place? 🏃",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "How many degrees are in the interior angles of a triangle combined?",
+          "answer": "What is 180 degrees? 📐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A shirt costs ₹800 after a 20% discount. What was its price before the discount?",
+          "answer": "What is ₹1,000? 🛍️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Roman numeral represents 49?",
+          "answer": "What is XLIX? 🏺",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A cube has this many edges.",
+          "answer": "What are 12? 🧊",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

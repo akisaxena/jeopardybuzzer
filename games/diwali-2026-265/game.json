@@ -1,0 +1,207 @@
+{
+  "id": "diwali-2026-265",
+  "name": "Diwali 2026",
+  "createdAt": "2026-11-08T11:47:24.497Z",
+  "categories": [
+    {
+      "name": "Category 1",
+      "questions": [
+        {
+          "value": 100,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Category 2",
+      "questions": [
+        {
+          "value": 100,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Category 3",
+      "questions": [
+        {
+          "value": 100,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Category 4",
+      "questions": [
+        {
+          "value": 100,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Category 5",
+      "questions": [
+        {
+          "value": 100,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "",
+          "answer": "",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

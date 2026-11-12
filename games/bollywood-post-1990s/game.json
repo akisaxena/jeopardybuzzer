@@ -1,0 +1,289 @@
+{
+  "id": "bollywood-post-1990s",
+  "name": "Bollywood Post-1990s",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "2000s Movie Magic",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Shah Rukh Khan's Rahul reunites with his family in this 2001 drama known as K3G.",
+          "answer": "What is Kabhi Khushi Kabhie Gham?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Raju, Shyam and Baburao get caught up in a ransom mix-up in this 2000 comedy.",
+          "answer": "What is Hera Pheri?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Shah Rukh Khan and Preity Zinta play lovers separated by a border in this 2004 romance.",
+          "answer": "What is Veer-Zaara?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A group of friends plays Indian freedom fighters in a film within this 2006 drama starring Aamir Khan.",
+          "answer": "What is Rang De Basanti?",
+          "image": null,
+          "answerImage": "images/img6.jpg"
+        },
+        {
+          "value": 500,
+          "question": "Two men pretend to be a couple to share an apartment with Priyanka Chopra's character in this 2008 comedy.",
+          "answer": "What is Dostana?",
+          "image": null,
+          "answerImage": "images/img4.gif"
+        },
+        {
+          "value": 600,
+          "question": "NASA engineer Mohan returns to his childhood village in India in this 2004 Shah Rukh Khan film.",
+          "answer": "What is Swades?",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "First Film, Big Star",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which actor made his leading-role debut opposite Ameesha Patel in Kaho Naa... Pyaar Hai (2000)?",
+          "answer": "Who is Hrithik Roshan?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which actress made her Hindi-film debut opposite Shah Rukh Khan in Om Shanti Om (2007)?",
+          "answer": "Who is Deepika Padukone?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which actor debuted as wedding planner Bittoo Sharma in Band Baaja Baaraat (2010)?",
+          "answer": "Who is Ranveer Singh?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which actress played Shanaya in her first leading film, Student of the Year (2012)?",
+          "answer": "Who is Alia Bhatt?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which actor made his Hindi-film debut as a sperm donor in Vicky Donor (2012)?",
+          "answer": "Who is Ayushmann Khurrana?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which actress made her Hindi-film debut opposite Tiger Shroff in Heropanti (2014)?",
+          "answer": "Who is Kriti Sanon?",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Gaana Pehchaano",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which 2003 Shah Rukh Khan film features the party song 'It's the Time to Disco'?",
+          "answer": "What is Kal Ho Naa Ho?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The title song 'Dhoom Machale' comes from which 2004 action film about motorcycle thieves?",
+          "answer": "What is Dhoom?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Aishwarya Rai dances to 'Kajra Re' with Amitabh and Abhishek Bachchan in which 2005 film?",
+          "answer": "What is Bunty Aur Babli?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Arijit Singh hit 'Tum Hi Ho' is from which 2013 romantic musical?",
+          "answer": "What is Aashiqui 2?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which 2022 fantasy film starring Ranbir Kapoor and Alia Bhatt gave us the song 'Kesariya'?",
+          "answer": "What is Brahmastra: Part One - Shiva?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The song 'Apna Bana Le' appears in which 2022 Varun Dhawan horror comedy?",
+          "answer": "What is Bhediya?",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Meet the Characters",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Salman Khan plays police officer Chulbul Pandey in which 2010 film?",
+          "answer": "What is Dabangg?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which actress plays the talkative Geet Dhillon in Jab We Met?",
+          "answer": "Who is Kareena Kapoor Khan?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which actor plays Rancho in the college comedy-drama 3 Idiots?",
+          "answer": "Who is Aamir Khan?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "In Bajrangi Bhaijaan, what is the nickname of the young Pakistani girl Shahida who cannot speak?",
+          "answer": "What is Munni?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which actor plays psychiatrist Dr. Aditya Shrivastav in the 2007 comedy-horror film Bhool Bhulaiyaa?",
+          "answer": "Who is Akshay Kumar?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "What is the name of the friendly alien who befriends Rohit in Koi... Mil Gaya?",
+          "answer": "Who is Jadoo?",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "On the Field, On Screen",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which sport does Shah Rukh Khan coach the Indian women's team in Chak De! India?",
+          "answer": "What is field hockey?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Aamir Khan trains his daughters Geeta and Babita in which sport in Dangal?",
+          "answer": "What is wrestling?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which actor portrays sprinter Milkha Singh in Bhaag Milkha Bhaag?",
+          "answer": "Who is Farhan Akhtar?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Priyanka Chopra portrays which Indian boxer in a 2014 biopic named after her?",
+          "answer": "Who is Mary Kom?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which actor portrayed the title cricketer in M.S. Dhoni: The Untold Story?",
+          "answer": "Who is Sushant Singh Rajput?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which captain led India's 1983 Cricket World Cup victory, dramatized in the film 83?",
+          "answer": "Who is Kapil Dev?",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "2010s and Beyond",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Three friends take a road trip through Spain in this 2011 film starring Hrithik Roshan, Farhan Akhtar and Abhay Deol.",
+          "answer": "What is Zindagi Na Milegi Dobara?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Kangana Ranaut's character goes on her honeymoon alone after her wedding is called off in this 2014 film.",
+          "answer": "What is Queen?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Ranveer Singh plays aspiring Mumbai rapper Murad in this 2019 film.",
+          "answer": "What is Gully Boy?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The town of Chanderi fears a mysterious woman who abducts men in this 2018 horror comedy.",
+          "answer": "What is Stree?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Shah Rukh Khan returns as a spy trying to stop a deadly attack on India in this 2023 action film.",
+          "answer": "What is Pathaan?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Hrithik Roshan stars alongside Mexican actress Barbara Mori in which 2010 romantic action film?",
+          "answer": "What is Kites?",
+          "image": null,
+          "answerImage": "images/img1.jpg"
+        }
+      ]
+    }
+  ]
+}

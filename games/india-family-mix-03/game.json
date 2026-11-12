@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-03",
+  "name": "India Family Mix — Board 3",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "Inventions & Ideas",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who is credited with inventing the World Wide Web?",
+          "answer": "Who is Tim Berners-Lee? 🌐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The printing press associated with Johannes Gutenberg used movable type made from this material.",
+          "answer": "What is metal? 🖨️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which Indian scientist developed the Raman effect, for which he won a Nobel Prize?",
+          "answer": "Who is C. V. Raman? 🔬",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The first practical telephone is most closely associated with this inventor.",
+          "answer": "Who is Alexander Graham Bell? ☎️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian-origin astronaut became the first woman of Indian descent in space?",
+          "answer": "Who is Kalpana Chawla? 👩‍🚀",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The “Father of the Indian space programme” founded the institution that became this space agency.",
+          "answer": "What is ISRO? 🛰️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Festivals & Traditions",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Onam is a harvest festival most closely associated with this Indian state.",
+          "answer": "What is Kerala? 🌼",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Jain festival marking forgiveness and reflection is called this.",
+          "answer": "What is Paryushana? 🙏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Bihu is celebrated in this northeastern Indian state.",
+          "answer": "What is Assam? 🎋",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which festival commemorates the birth of Guru Nanak?",
+          "answer": "What is Gurpurab? 🪯",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Hornbill Festival celebrates the culture of tribes in this state.",
+          "answer": "What is Nagaland? 🪶",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "During which Islamic month do many Muslims fast from dawn to sunset?",
+          "answer": "What is Ramadan? 🌙",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "The Human Body",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which organ pumps blood around the human body?",
+          "answer": "What is the heart? ❤️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "How many bones are usually in an adult human body?",
+          "answer": "What are 206? 🦴",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which vitamin can the body make when skin is exposed to sunlight?",
+          "answer": "What is vitamin D? ☀️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The tiny air sacs where oxygen enters the blood are found in this organ.",
+          "answer": "What are the lungs? 🫁",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which blood cells help the body fight infection?",
+          "answer": "What are white blood cells? 🛡️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The cochlea, which helps with hearing, is part of this body organ.",
+          "answer": "What is the ear? 👂",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Turning Points in World History",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Magna Carta was sealed in England in this year.",
+          "answer": "What is 1215? 📜",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Renaissance began in this European country.",
+          "answer": "What is Italy? 🎨",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which wall, opened in 1989, became a symbol of the end of Cold War division in Europe?",
+          "answer": "What is the Berlin Wall? 🧱",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The first person to walk on the Moon was this Apollo 11 astronaut.",
+          "answer": "Who is Neil Armstrong? 🌕",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The ancient Olympic Games began in this Greek sanctuary.",
+          "answer": "What is Olympia? 🏅",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The 1919 Jallianwala Bagh massacre took place in this Indian city.",
+          "answer": "What is Amritsar? 🕊️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Screen Time: India",
+      "questions": [
+        {
+          "value": 100,
+          "question": "In which film does the character Rancho say, “All is well”?",
+          "answer": "What is 3 Idiots? 🎬",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which actor played the title role in the 1982 film Gandhi?",
+          "answer": "Who is Ben Kingsley? 🎥",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Satyajit Ray’s Apu Trilogy begins with this 1955 film.",
+          "answer": "What is Pather Panchali? 🎞️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Indian film features the Oscar-winning original song “Naatu Naatu”?",
+          "answer": "What is RRR? 🕺",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Who directed the Indian film Lagaan, which was nominated for an international-film Oscar?",
+          "answer": "Who is Ashutosh Gowariker? 🎞️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The first Indian feature-length talkie, released in 1931, was titled this.",
+          "answer": "What is Alam Ara? 🎙️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Numbers in the Kitchen",
+      "questions": [
+        {
+          "value": 100,
+          "question": "One kilogram is equal to this many grams.",
+          "answer": "What are 1,000? ⚖️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A recipe needs 3 cups of flour for 12 rotis. At the same rate, how many cups for 20 rotis?",
+          "answer": "What are 5 cups? 🫓",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Water freezes at this temperature on the Celsius scale.",
+          "answer": "What is 0 degrees? 🧊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A square tray with sides of 30 cm has this area.",
+          "answer": "What is 900 square centimetres? 📏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "If a meal for four uses 250 g of rice, how much rice is needed for eight at the same serving size?",
+          "answer": "What is 500 g? 🍚",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A pot holds 2.5 litres. This many millilitres is that capacity.",
+          "answer": "What are 2,500? 🫗",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-10",
+  "name": "India Family Mix — Board 10",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "A Little Bit of Everything",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which Indian city is known as the Pink City?",
+          "answer": "What is Jaipur? 🌸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which planet has the Great Red Spot, a giant storm?",
+          "answer": "What is Jupiter? 🪐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who wrote the Indian national anthem, “Jana Gana Mana”?",
+          "answer": "Who is Rabindranath Tagore? 🎼",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What is the name of the world’s largest hot desert?",
+          "answer": "What is the Sahara? 🏜️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian chess player became the youngest world chess champion in 2024?",
+          "answer": "Who is D. Gukesh? ♟️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The chemical symbol Fe stands for this metal.",
+          "answer": "What is iron? ⚙️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Science: One More Step",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the change of state from liquid to gas called?",
+          "answer": "What is evaporation? 💧",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which planet has the shortest year because it orbits closest to the Sun?",
+          "answer": "What is Mercury? ☀️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What is the name of the boundary around a black hole beyond which light cannot escape?",
+          "answer": "What is the event horizon? 🌌",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which blood type is often called the universal red-cell donor type?",
+          "answer": "What is O negative? 🩸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What is the SI unit of electric current?",
+          "answer": "What is the ampere? ⚡",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which element, atomic number 6, forms the backbone of known life on Earth?",
+          "answer": "What is carbon? 🧬",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "India in the Arts",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who painted the famous work Bharat Mata in 1905?",
+          "answer": "Who is Abanindranath Tagore? 🎨",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which Indian classical dance form is traditionally performed in white and gold costume in Kerala?",
+          "answer": "What is Mohiniyattam? 💃",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who wrote the Indian English novel A Suitable Boy?",
+          "answer": "Who is Vikram Seth? 📖",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The folk theatre form Yakshagana is especially associated with this state.",
+          "answer": "What is Karnataka? 🎭",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian film composer is known for the soundtracks of Roja and Bombay?",
+          "answer": "Who is A. R. Rahman? 🎹",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The miniature paintings of Kishangarh are especially known for this graceful, large-eyed heroine.",
+          "answer": "Who is Bani Thani? 🖌️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Around the Planet",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the capital of New Zealand?",
+          "answer": "What is Wellington? 🌏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which continent contains the Amazon rainforest?",
+          "answer": "What is South America? 🌳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What is the smallest country in the world by area?",
+          "answer": "What is Vatican City? 🗺️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Mount Kilimanjaro is in this African country.",
+          "answer": "What is Tanzania? 🏔️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which sea separates the Arabian Peninsula from northeast Africa?",
+          "answer": "What is the Red Sea? 🌊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The Danube River empties into this sea.",
+          "answer": "What is the Black Sea? 🚢",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Sporting Legends",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which Indian hockey player was nicknamed the “Wizard of Hockey”?",
+          "answer": "Who is Dhyan Chand? 🏑",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "In cricket, what is a score of 100 runs by one batter called?",
+          "answer": "What is a century? 💯",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which Indian woman became the first to win a World Championship gold medal in boxing?",
+          "answer": "Who is Mary Kom? 🥇",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A “birdie” is a score one stroke under par in this sport.",
+          "answer": "What is golf? ⛳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which city hosted the 2010 Commonwealth Games in India?",
+          "answer": "What is Delhi? 🏟️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The first Indian woman to win an Olympic medal, in weightlifting, was this athlete.",
+          "answer": "Who is Karnam Malleswari? 🏋️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Final Brain Teasers",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A number leaves remainder 2 when divided by 5. Which digit could it end with?",
+          "answer": "What is 2 or 7? 🔢",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "How many faces does a triangular prism have?",
+          "answer": "What are five? 🔺",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "If today is Tuesday, what day will it be 100 days from now?",
+          "answer": "What is Thursday? 📆",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A 3-digit number has digits 4, 0 and 7. What is the greatest number you can make?",
+          "answer": "What is 740? 🧠",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What is the probability of rolling an even number on a fair six-sided die?",
+          "answer": "What is one-half? 🎲",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A mother is 36 and her daughter is 12. In how many years will the mother be exactly twice her daughter’s age?",
+          "answer": "What is 12 years? 👩‍👧",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

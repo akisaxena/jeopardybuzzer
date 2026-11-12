@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-04",
+  "name": "India Family Mix — Board 4",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "Rivers, Ranges & Coasts",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which river is often called the “Dakshin Ganga” of peninsular India?",
+          "answer": "What is the Godavari? 🌊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This 8,586-metre peak on the India–Nepal border is commonly listed as India’s highest.",
+          "answer": "What is Kangchenjunga? 🏔️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The Western Ghats run roughly parallel to this coast.",
+          "answer": "What is the western coast of India? 🗺️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which major Indian river flows west into the Arabian Sea through the Gulf of Khambhat?",
+          "answer": "What is the Narmada? 🏞️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Chilika Lagoon is in this Indian state.",
+          "answer": "What is Odisha? 🦩",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which plateau covers much of southern India?",
+          "answer": "What is the Deccan Plateau? ⛰️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Animal Adaptations",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A camel’s hump stores this, rather than water.",
+          "answer": "What is fat? 🐪",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "What do we call an animal that eats both plants and other animals?",
+          "answer": "What is an omnivore? 🐻",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A chameleon changes colour partly to communicate and to do this with its surroundings.",
+          "answer": "What is camouflage? 🦎",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What is the name for a long winter sleep used by some animals to conserve energy?",
+          "answer": "What is hibernation? 🐻‍❄️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian mammal uses a long sticky tongue to eat ants and termites?",
+          "answer": "What is the pangolin? 🐜",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A whale’s blowhole is the equivalent of this breathing structure in humans.",
+          "answer": "What are nostrils? 🐋",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Languages & Scripts",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which Indian language is written in the Gurmukhi script?",
+          "answer": "What is Punjabi? 🔤",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The word “namaste” comes from this ancient language family’s classical language of India.",
+          "answer": "What is Sanskrit? 📖",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which language is the most widely spoken Dravidian language by number of speakers?",
+          "answer": "What is Telugu? 🗣️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The script used to write Bengali is also used to write this neighbouring language.",
+          "answer": "What is Assamese? ✍️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "How many official languages are listed in the Eighth Schedule of the Indian Constitution?",
+          "answer": "What are 22? 🇮🇳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which language is written using the Perso-Arabic script in much of its modern use in India?",
+          "answer": "What is Urdu? 🖋️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "How India Is Governed",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the minimum voting age for Indian citizens in national elections?",
+          "answer": "What is 18? 🗳️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The lower house of India’s Parliament is called this.",
+          "answer": "What is the Lok Sabha? 🏛️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who is the constitutional head of state of India?",
+          "answer": "Who is the President? 🇮🇳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "How many elected members does the Rajya Sabha have at its full elected strength?",
+          "answer": "What are 233? 🏛️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Constitution of India came into effect on this date, now celebrated as Republic Day.",
+          "answer": "What is 26 January 1950? 📜",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which body conducts elections to Parliament and state legislatures in India?",
+          "answer": "What is the Election Commission of India? 🗳️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Art & Architecture",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Taj Mahal was built in this city on the Yamuna River.",
+          "answer": "What is Agra? 🕌",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Madhubani painting comes from this Indian state.",
+          "answer": "What is Bihar? 🎨",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The Sun Temple shaped like a giant chariot is at Konark in this state.",
+          "answer": "What is Odisha? ☀️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Indian architect designed Chandigarh’s Capitol Complex?",
+          "answer": "Who is Le Corbusier? 🏙️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The rock-cut Kailasa temple is part of this Maharashtra cave complex.",
+          "answer": "What are the Ellora Caves? 🪨",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The pink sandstone Hawa Mahal is a landmark of this city.",
+          "answer": "What is Jaipur? 🌬️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Logic on the Table",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Three consecutive whole numbers add to 36. What is the middle number?",
+          "answer": "What is 12? 🔢",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A bus has 12 rows with 4 seats in each. How many seats are there?",
+          "answer": "What are 48? 🚌",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which is heavier: one kilogram of cotton or one kilogram of steel?",
+          "answer": "They weigh the same. ⚖️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A family has two parents and three children. How many pairs of grandparents do the children have?",
+          "answer": "What are two pairs? 👨‍👩‍👧‍👦",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A number multiplied by 7 gives 84. What is the number?",
+          "answer": "What is 12? ✖️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A rectangle’s perimeter is 30 cm and its length is 9 cm. What is its width?",
+          "answer": "What is 6 cm? 📐",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}
