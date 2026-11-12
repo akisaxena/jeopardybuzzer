@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-06",
+  "name": "India Family Mix — Board 6",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "Books & Their Worlds",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who wrote the novel The Guide, set partly in the fictional town of Malgudi?",
+          "answer": "Who is R. K. Narayan? 📘",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "In Alice’s Adventures in Wonderland, Alice follows this animal down a hole.",
+          "answer": "What is the White Rabbit? 🐇",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who wrote the Bengali novel Pather Panchali?",
+          "answer": "Who is Bibhutibhushan Bandyopadhyay? 📚",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Shakespeare play features the families Montague and Capulet?",
+          "answer": "What is Romeo and Juliet? 🎭",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Who wrote the novel The God of Small Things?",
+          "answer": "Who is Arundhati Roy? 🖋️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The fictional detective Byomkesh Bakshi was created by this Bengali writer.",
+          "answer": "Who is Sharadindu Bandyopadhyay? 🔎",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Planet in Our Care",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the name for the variety of life in a place or on Earth?",
+          "answer": "What is biodiversity? 🌱",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which gas is the largest contributor to human-caused global warming?",
+          "answer": "What is carbon dioxide? 🌍",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Mangrove forests help protect coasts by reducing this during storms.",
+          "answer": "What is erosion and wave damage? 🌳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What is the three-part waste hierarchy often summarised as “reduce, reuse, ___”?",
+          "answer": "What is recycle? ♻️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian state is home to the Sundarbans mangrove forest?",
+          "answer": "What is West Bengal? 🐅",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A species found naturally only in one particular region is called this.",
+          "answer": "What is endemic? 🦋",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "India: States & Capitals",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the capital of Meghalaya?",
+          "answer": "What is Shillong? 🏙️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which state has the capital city of Panaji?",
+          "answer": "What is Goa? 🌴",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What is the capital of Uttarakhand in winter?",
+          "answer": "What is Dehradun? 🏔️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Indian state has Raipur as its capital?",
+          "answer": "What is Chhattisgarh? 🏰",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What is the capital of Mizoram?",
+          "answer": "What is Aizawl? 🌄",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which Indian state has the capital city of Itanagar?",
+          "answer": "What is Arunachal Pradesh? 🌞",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Classical Arts",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Bharatanatyam originated in this Indian state.",
+          "answer": "What is Tamil Nadu? 💃",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which classical dance form from Kerala is known for elaborate face makeup and storytelling?",
+          "answer": "What is Kathakali? 🎭",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The sitar and sarod are both instruments used in this broad tradition of Indian music.",
+          "answer": "What is Hindustani classical music? 🎼",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which classical dance form from Odisha uses tribhangi poses?",
+          "answer": "What is Odissi? 🪷",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A guru-shishya relationship traditionally describes this kind of bond.",
+          "answer": "What is teacher and student? 🙏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which South Indian classical music tradition is strongly associated with composers Tyagaraja, Muthuswami Dikshitar and Syama Sastri?",
+          "answer": "What is Carnatic music? 🎶",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Useful Inventions",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which device converts sunlight directly into electricity using photovoltaic cells?",
+          "answer": "What is a solar panel? ☀️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Who developed the first widely used smallpox vaccine?",
+          "answer": "Who is Edward Jenner? 💉",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which Indian engineer is known for pioneering hydroelectric power at Shivanasamudra and the automatic sluice gate?",
+          "answer": "Who is Sir M. Visvesvaraya? ⚙️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What invention lets a refrigerator remove heat from its inside compartment?",
+          "answer": "What is a refrigeration cycle? 🧊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The modern periodic table is chiefly associated with this Russian chemist.",
+          "answer": "Who is Dmitri Mendeleev? 🧪",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which Indian scientist helped develop the first indigenous supercomputer, PARAM 8000?",
+          "answer": "Who is Vijay Bhatkar? 💻",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Maths You Can Use",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the average of 12, 18 and 24?",
+          "answer": "What is 18? ➗",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A train travels 60 kilometres in one hour. At the same speed, how far in 2.5 hours?",
+          "answer": "What is 150 kilometres? 🚆",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What is the area of a circle with radius 7, using π = 22/7?",
+          "answer": "What is 154 square units? 📐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A ₹1,200 item is discounted by 25%. What is its sale price?",
+          "answer": "What is ₹900? 🛒",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What is the smallest common multiple of 8 and 14?",
+          "answer": "What is 56? 🔢",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "If the ratio of red to blue beads is 3:5 and there are 40 beads total, how many are blue?",
+          "answer": "What are 25? 🔵",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

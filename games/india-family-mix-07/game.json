@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-07",
+  "name": "India Family Mix — Board 7",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "History Beyond Borders",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which civilisation built the city of Tenochtitlan, now beneath central Mexico City?",
+          "answer": "What is the Aztec civilisation? 🏙️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The ancient Library of Alexandria was in this modern country.",
+          "answer": "What is Egypt? 📜",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+          "answer": "Who is Amelia Earhart? ✈️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Silk Road connected East Asia with trade routes reaching this continent.",
+          "answer": "What is Europe? 🧭",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian leader gave the “Tryst with Destiny” speech at independence?",
+          "answer": "Who is Jawaharlal Nehru? 🇮🇳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The 1215 agreement limiting the English king’s power is called this.",
+          "answer": "What is the Magna Carta? ⚖️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Plants & Pollinators",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which part of a flower develops into a fruit after fertilisation?",
+          "answer": "What is the ovary? 🌼",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Bees transfer pollen between flowers in this process.",
+          "answer": "What is pollination? 🐝",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What do we call plants that grow in water?",
+          "answer": "What are aquatic plants? 🪷",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The banyan tree’s hanging roots can grow down to become this.",
+          "answer": "What are supporting trunks? 🌳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian tree produces the fruit used to make tamarind chutney?",
+          "answer": "What is the tamarind tree? 🥭",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Plants that survive in very dry climates, such as cacti, are called this.",
+          "answer": "What are xerophytes? 🌵",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Songs We Know",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who composed the music for the song “Jai Ho” from Slumdog Millionaire?",
+          "answer": "Who is A. R. Rahman? 🎹",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which playback singer is famously known as “The Nightingale of India”?",
+          "answer": "Who is Lata Mangeshkar? 🎤",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The song “Vande Mataram” was written by this Bengali author.",
+          "answer": "Who is Bankim Chandra Chattopadhyay? 🎶",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which instrument did Ustad Bismillah Khan make famous around the world?",
+          "answer": "What is the shehnai? 🎺",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which composer created the song “Mile Sur Mera Tumhara,” celebrating India’s unity in diversity?",
+          "answer": "Who is Ashok Patki? 🇮🇳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The Grammy-winning album Shankar Family & Friends was led by this sitar maestro.",
+          "answer": "Who is Ravi Shankar? 🎸",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Everyday Physics",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A straw works because liquid is pushed up by this pressure difference.",
+          "answer": "What is air pressure? 🥤",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Sound travels fastest through solids, liquids or gases?",
+          "answer": "What are solids? 🔊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A mirror forms an image because light does this when it hits a smooth surface.",
+          "answer": "What is reflection? 🪞",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which simple machine is a seesaw an example of?",
+          "answer": "What is a lever? ⚖️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Why does a metal spoon feel colder than a wooden spoon at the same room temperature?",
+          "answer": "Because metal conducts heat away from your hand faster. 🥄",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The energy stored in a stretched rubber band is this type of energy.",
+          "answer": "What is elastic potential energy? 🪀",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Landmarks Around the World",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Colosseum is a famous ancient amphitheatre in this city.",
+          "answer": "What is Rome? 🏟️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Christ the Redeemer statue overlooks this Brazilian city.",
+          "answer": "What is Rio de Janeiro? 🌆",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The ancient Parthenon stands on the Acropolis in this city.",
+          "answer": "What is Athens? 🏛️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Indian monument in Hyderabad is known for its four minarets?",
+          "answer": "What is the Charminar? 🕌",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The moai statues were carved by the Rapa Nui people on this Pacific island.",
+          "answer": "What is Easter Island? 🗿",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which landmark in Agra is also called the “Baby Taj”?",
+          "answer": "What is the Tomb of I’timad-ud-Daulah? 🕌",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "The Sporting World",
+      "questions": [
+        {
+          "value": 100,
+          "question": "How many rings appear on the Olympic flag?",
+          "answer": "What are five? 🏅",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Davis Cup is a major international team competition in this sport.",
+          "answer": "What is tennis? 🎾",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which Indian woman won the 2019 World Badminton Championships singles title?",
+          "answer": "Who is P. V. Sindhu? 🏸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A marathon race is approximately this many kilometres long.",
+          "answer": "What is 42.195 kilometres? 🏃",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "In which sport does a “hat-trick” mean scoring three times in one match?",
+          "answer": "What is football (soccer)? ⚽",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which country won the first men’s Cricket World Cup in 1975?",
+          "answer": "What is the West Indies? 🏏",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

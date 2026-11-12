@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-08",
+  "name": "India Family Mix — Board 8",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "Scripts & Symbols",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which script is used to write Hindi?",
+          "answer": "What is Devanagari? 🔤",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Braille system represents letters using raised arrangements of this many dots.",
+          "answer": "What are six? 🖐️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which ancient script was deciphered with help from the Rosetta Stone?",
+          "answer": "What are Egyptian hieroglyphs? 🪶",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Japanese writing system that uses Chinese-derived characters is called this.",
+          "answer": "What is kanji? 🈶",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What is the name of the punctuation mark “¿” used at the start of Spanish questions?",
+          "answer": "What is the inverted question mark? ❓",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "The Indus Valley script has not yet been conclusively this.",
+          "answer": "What is deciphered? 🧩",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Tech for Everyone",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What does the “www” in a website address stand for?",
+          "answer": "What is World Wide Web? 🌐",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which type of computer memory loses its contents when power is switched off?",
+          "answer": "What is RAM? 💾",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A QR code is short for this kind of code.",
+          "answer": "What is a Quick Response code? 📱",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What does GPS stand for?",
+          "answer": "What is Global Positioning System? 📍",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which Indian digital payment system commonly lets people pay by scanning a QR code and using a UPI app?",
+          "answer": "What is Unified Payments Interface (UPI)? 💳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A secure website address usually begins with these letters before the colon.",
+          "answer": "What is HTTPS? 🔒",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Oceans & Weather",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the largest ocean on Earth?",
+          "answer": "What is the Pacific Ocean? 🌊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A rotating tropical storm in the Bay of Bengal is commonly called this.",
+          "answer": "What is a cyclone? 🌀",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which ocean lies to the west of India?",
+          "answer": "What is the Arabian Sea? 🗺️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What instrument measures atmospheric pressure?",
+          "answer": "What is a barometer? 🌦️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The seasonal winds that bring much of India’s rain are called this.",
+          "answer": "What is the monsoon? 🌧️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "What is the name for a large mass of floating ice that has broken off a glacier?",
+          "answer": "What is an iceberg? 🧊",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "India’s Freedom Journey",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who led the Salt March from Sabarmati to Dandi in 1930?",
+          "answer": "Who is Mahatma Gandhi? 🧂",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Jallianwala Bagh tragedy happened in this year.",
+          "answer": "What is 1919? 🕊️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who was the first Indian woman president of the Indian National Congress?",
+          "answer": "Who is Sarojini Naidu? 🌺",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The slogan “Inquilab Zindabad” is strongly associated with this revolutionary.",
+          "answer": "Who is Bhagat Singh? ✊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Quit India movement began in this year.",
+          "answer": "What is 1942? 🇮🇳",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Who was the commander of the Indian National Army and gave the “Give me blood, and I shall give you freedom” call?",
+          "answer": "Who is Subhas Chandra Bose? 🪖",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Indian Cinema Classics",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which 1957 film starring Nargis was nominated for the Academy Award for Best Foreign Language Film?",
+          "answer": "What is Mother India? 🎞️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Who directed the 1955 classic Pyaasa?",
+          "answer": "Who is Guru Dutt? 🎬",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Amitabh Bachchan played Jai in which 1975 film about friendship and bandits?",
+          "answer": "What is Sholay? 🤠",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which actress played the title role in the 1959 film Sujata?",
+          "answer": "Who is Nutan? 🎥",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "“Mera joota hai Japani” is a famous song from this Raj Kapoor film.",
+          "answer": "What is Shree 420? 🎶",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which 1960 epic film starred Dilip Kumar as Prince Salim?",
+          "answer": "What is Mughal-e-Azam? 👑",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Riddles & Reasoning",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What comes next: 2, 6, 12, 20, 30, __?",
+          "answer": "What is 42? 🧠",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A farmer has 17 sheep; all but 9 run away. How many remain?",
+          "answer": "What are 9? 🐑",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "How many months have at least 28 days?",
+          "answer": "What are 12? 📅",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What is the angle between the hands of a clock at exactly 6:00?",
+          "answer": "What is 180 degrees? 🕕",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "If you rearrange the letters “EARTH,” you can spell this body part.",
+          "answer": "What is heart? ❤️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A number is doubled, then 10 is added to make 30. What was the number?",
+          "answer": "What is 10? 🔍",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

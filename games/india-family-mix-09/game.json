@@ -1,0 +1,289 @@
+{
+  "id": "india-family-mix-09",
+  "name": "India Family Mix — Board 9",
+  "createdAt": "2026-11-08T00:00:00Z",
+  "categories": [
+    {
+      "name": "Travel & Traditions",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The annual camel fair at Pushkar is held in this Indian state.",
+          "answer": "What is Rajasthan? 🐪",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The living root bridges are a famous community-made landmark of this state.",
+          "answer": "What is Meghalaya? 🌉",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which Indian state is home to the backwaters around Alleppey?",
+          "answer": "What is Kerala? 🚣",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The traditional Kumbh Mela rotates among this many main pilgrimage cities in India.",
+          "answer": "What are four? 🙏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The blue-painted old city of Jodhpur is nicknamed this.",
+          "answer": "What is the Blue City? 💙",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which Indian Union Territory includes the islands of Minicoy and Kavaratti?",
+          "answer": "What is Lakshadweep? 🏝️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Inside Living Things",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the basic structural and functional unit of living organisms?",
+          "answer": "What is a cell? 🧫",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which molecule carries inherited genetic instructions?",
+          "answer": "What is DNA? 🧬",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What is the process by which a caterpillar changes into a butterfly?",
+          "answer": "What is metamorphosis? 🦋",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which organ filters waste from the blood to make urine?",
+          "answer": "What are the kidneys? 🫘",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What is the name for an organism that makes its own food, often using sunlight?",
+          "answer": "What is a producer? 🌿",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "What do we call the movement of water through a plant and its evaporation from leaves?",
+          "answer": "What is transpiration? 🍃",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Money & Markets",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the official currency of India?",
+          "answer": "What is the Indian rupee? 💸",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "If demand stays the same but the supply of a product falls, its price often does this.",
+          "answer": "What is rise? 📈",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What is the term for the extra amount paid to borrow money?",
+          "answer": "What is interest? 🏦",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Reserve Bank of India is India’s central bank; its short form is this.",
+          "answer": "What is RBI? 🪙",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What do we call a plan for how to earn, save and spend money?",
+          "answer": "What is a budget? 📊",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "When prices across an economy rise over time, the process is called this.",
+          "answer": "What is inflation? 📈",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "People Who Changed Things",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who founded the Indian Space Research Organisation and served as its first chairman?",
+          "answer": "Who is Vikram Sarabhai? 🚀",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which social reformer campaigned against sati and founded the Brahmo Sabha?",
+          "answer": "Who is Raja Ram Mohan Roy? 📚",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Who was the first Indian to win an individual Olympic gold medal?",
+          "answer": "Who is Abhinav Bindra? 🥇",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which Indian jurist chaired the Constitution’s Drafting Committee?",
+          "answer": "Who is B. R. Ambedkar? ⚖️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The “Missile Man of India” later served as India’s president; who was he?",
+          "answer": "Who is A. P. J. Abdul Kalam? 🚀",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Who was the first Indian woman to climb Mount Everest?",
+          "answer": "Who is Bachendri Pal? 🏔️",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Cooking Chemistry",
+      "questions": [
+        {
+          "value": 100,
+          "question": "When onions brown and become sweeter in a hot pan, this reaction is at work.",
+          "answer": "What is caramelisation? 🧅",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Yeast makes bread rise by releasing this gas.",
+          "answer": "What is carbon dioxide? 🍞",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Adding lemon juice to milk can make it separate into curds and whey through this change.",
+          "answer": "What is coagulation? 🍋",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Why does salt help ice melt on a road?",
+          "answer": "It lowers the freezing point of water. 🧂",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The bubbles in sparkling water are mostly this gas dissolved under pressure.",
+          "answer": "What is carbon dioxide? 🫧",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Which ingredient in baking powder reacts to release gas and help cakes rise?",
+          "answer": "What is a weak acid, such as cream of tartar? 🧁",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Patterns & Problem Solving",
+      "questions": [
+        {
+          "value": 100,
+          "question": "What is the next number: 1, 1, 2, 3, 5, 8, __?",
+          "answer": "What is 13? 🌀",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A square has a perimeter of 48 cm. What is the length of one side?",
+          "answer": "What is 12 cm? 📏",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A fair coin is flipped twice. How many possible sequences of heads and tails are there?",
+          "answer": "What are four? 🪙",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What is three-quarters of 80?",
+          "answer": "What is 60? 🍰",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A clock gains 5 minutes every hour. How many minutes will it gain in 6 hours?",
+          "answer": "What are 30 minutes? ⏱️",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "If 5 machines make 5 toys in 5 minutes, how long do 100 machines take to make 100 toys at the same rate?",
+          "answer": "What is 5 minutes? 🤖",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}
