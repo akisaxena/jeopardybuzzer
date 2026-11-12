@@ -35,6 +35,12 @@ body {
   box-shadow: 0 2px 0 #8a0000, 0 4px 8px rgba(0, 0, 0, 0.3);
   transform: translateY(4px);
 }
+.buzz-button:disabled { background: #697080; box-shadow: none; cursor: default; transform: none; }
+.buzz-button { height: 35vh; margin: 1rem auto; touch-action: manipulation; }
+.game-status { font-size: 1.3rem; min-height: 2rem; }
+.double { color: #8a5700; font-weight: bold; }
+.standings { background: #edf0fa; padding: 1rem; border-radius: .6rem; line-height: 1.8; }
+button:not(.buzz-button):not(.team-pick) { padding: .6rem 1rem; font: inherit; }
 
 .team-pick {
   display: block;

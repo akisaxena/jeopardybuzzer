@@ -4,7 +4,6 @@ let uiMode = 'setup';
 let selectedGameId = null;
 let seenFirstState = false;
 let timerInterval;
-let frozenElapsed = {};
 
 const client = createWsClient({
   role: 'host',
@@ -32,17 +31,27 @@ fetch('/api/bulbs').then((r) => r.json()).then((data) => {
 let gamesList = [];
 
 async function loadGamesList() {
-  gamesList = await fetch('/api/games').then((r) => r.json());
-  const list = document.getElementById('games-list');
-  list.innerHTML = gamesList.map((g) =>
-    `<button class="game-card" data-id="${g.id}">${g.name}${g.hasSavedSession ? ' <span class="saved-badge">saved</span>' : ''}</button>`
-  ).join('');
-  list.querySelectorAll('.game-card').forEach((btn) => {
-    btn.addEventListener('click', () => selectGame(btn.dataset.id));
-  });
-  highlightSelectedGame();
+  try {
+    const response = await fetch('/api/game-library');
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || 'Request failed.');
+    if (!Array.isArray(data.games)) throw new Error('Server returned an invalid game list.');
+    gamesList = data.games;
+    renderLibraryStatus(data);
+    const list = document.getElementById('games-list');
+    list.innerHTML = gamesList.map((g) =>
+      `<button class="game-card" data-id="${escapeHtml(g.id)}">${escapeHtml(g.name)}<small>${escapeHtml(g.source)}</small>${g.hasSavedSession ? ` <span class="saved-badge">saved</span><small> ${escapeHtml(g.savedAt ? new Date(g.savedAt).toLocaleString() : '')} · ${escapeHtml(g.teams?.map(t => `${t.name}: ${t.score}`).join(', '))}</small>` : ''}</button>`
+    ).join('');
+    list.querySelectorAll('.game-card').forEach((btn) => {
+      btn.addEventListener('click', () => selectGame(btn.dataset.id));
+    });
+    highlightSelectedGame();
+  } catch (error) {
+    document.getElementById('games-list').textContent = `Could not load games: ${error.message}`;
+  }
 }
 loadGamesList();
+document.getElementById('refresh-games').addEventListener('click', loadGamesList);
 
 function highlightSelectedGame() {
   document.querySelectorAll('.game-card').forEach((btn) => {
@@ -51,6 +60,8 @@ function highlightSelectedGame() {
 }
 
 function selectGame(gameId) {
+  if (currentState?.game && currentState.gameId !== gameId &&
+      !confirm('Switch games? Current progress is saved and can be resumed.')) return;
   selectedGameId = gameId;
   highlightSelectedGame();
   const game = gamesList.find((g) => g.id === gameId);
@@ -64,6 +75,8 @@ function selectGame(gameId) {
     resumeBlock.style.display = 'none';
     client.send('load_game', { gameId });
     teamBlock.style.display = 'block';
+    document.getElementById('teams-setup').innerHTML = '';
+    loadTeamPreset();
   }
 }
 
@@ -74,50 +87,50 @@ document.getElementById('resume-game-btn').addEventListener('click', () => {
 });
 
 document.getElementById('start-fresh-btn').addEventListener('click', () => {
+  if (!confirm('Start a new game? Saved scores and progress for this game will be replaced.')) return;
   client.send('load_game', { gameId: selectedGameId });
   document.getElementById('resume-block').style.display = 'none';
   document.getElementById('team-setup-block').style.display = 'block';
+  document.getElementById('teams-setup').innerHTML = '';
+  loadTeamPreset();
 });
 
 document.getElementById('add-team-btn').addEventListener('click', () => addTeamRow());
 
-function addTeamRow(prefillName, prefillBulbId) {
+function addTeamRow(prefillName, prefillBulbId, teamId) {
   const container = document.getElementById('teams-setup');
   const row = document.createElement('div');
   row.className = 'team-row';
+  if (teamId) row.dataset.teamId = teamId;
   row.innerHTML = `
-    <input type="text" class="team-name" placeholder="Team name" value="${prefillName || ''}" />
-    <select class="team-bulb">${bulbs.map((b) => `<option value="${b.id}" ${b.id === prefillBulbId ? 'selected' : ''}>${b.id}</option>`).join('')}</select>
-    <button type="button" class="test-bulb-btn">Test Bulb</button>
+    <input type="text" class="team-name" placeholder="Team name" value="${escapeHtml(prefillName || '')}" />
+    <select class="team-bulb" ${bulbs.length ? '' : 'hidden'}><option value="">No bulb</option>${bulbs.map((b) => `<option value="${escapeHtml(b.id)}" ${b.id === prefillBulbId ? 'selected' : ''}>${escapeHtml(b.id)}</option>`).join('')}</select>
+    <button type="button" class="test-bulb-btn" ${bulbs.length ? '' : 'hidden'}>Test Bulb</button>
+    <button type="button" class="remove-team-btn" aria-label="Remove team">×</button>
   `;
+  row.querySelector('.remove-team-btn').addEventListener('click', () => row.remove());
   row.querySelector('.test-bulb-btn').addEventListener('click', () => {
     client.send('test_bulb', { bulbId: row.querySelector('.team-bulb').value });
   });
   container.appendChild(row);
 }
 
-function isBoardComplete(state) {
-  return Boolean(state && state.board && state.board.length &&
-    state.board.every((col) => col.every((cell) => cell === 'answered')));
-}
-
 document.getElementById('start-game-btn').addEventListener('click', () => {
   const rows = document.querySelectorAll('.team-row');
   const teams = Array.from(rows)
     .map((row) => ({
-      name: row.querySelector('.team-name').value,
+      id: row.dataset.teamId || undefined,
+      name: row.querySelector('.team-name').value.trim(),
       bulbId: row.querySelector('.team-bulb').value
-    }))
-    .filter((t) => t.name);
-  // Only force a fresh reload if the board was already fully played through —
-  // otherwise this would wipe out an in-progress game just for reopening
-  // settings (e.g. to tweak a bulb) and clicking Start Game again.
-  if (selectedGameId && isBoardComplete(currentState)) {
-    client.send('load_game', { gameId: selectedGameId });
+    }));
+  if (!teams.length || teams.some(t => !t.name) ||
+      new Set(teams.map(t => t.name.toLowerCase())).size !== teams.length) {
+    alert('Add at least one team. Use unique, non-blank names.');
+    return;
   }
-  if (teams.length) {
-    client.send('setup_teams', { teams });
-  }
+  if (!client.send('setup_teams', { teams })) return;
+  client.send('set_auto_open', { enabled: document.getElementById('auto-open').checked });
+  try { localStorage.setItem('jeopardy-team-preset', JSON.stringify(teams.map(({ name, bulbId }) => ({ name, bulbId })))); } catch (_) {}
   uiMode = 'play';
   render(currentState);
 });
@@ -128,13 +141,15 @@ document.getElementById('settings-btn').addEventListener('click', () => {
   const container = document.getElementById('teams-setup');
   container.innerHTML = '';
   if (currentState && currentState.teams.length) {
-    currentState.teams.forEach((t) => addTeamRow(t.name, t.bulbId));
+    currentState.teams.forEach((t) => addTeamRow(t.name, t.bulbId, t.id));
     document.getElementById('team-setup-block').style.display = 'block';
   }
   if (currentState && currentState.gameId) {
     selectedGameId = currentState.gameId;
   }
   highlightSelectedGame();
+  document.getElementById('auto-open').checked = currentState?.autoOpen || false;
+  loadGamesList();
   render(currentState);
 });
 
@@ -145,11 +160,41 @@ document.getElementById('reset-buzzer-btn').addEventListener('click', () => clie
 document.getElementById('close-question-btn').addEventListener('click', () => client.send('close_question'));
 document.getElementById('reveal-answer-btn').addEventListener('click', () => client.send('reveal_answer'));
 document.getElementById('qr-toggle-btn').addEventListener('click', () => client.send('toggle_qr'));
+document.getElementById('open-buzzers-btn').addEventListener('click', () => client.send('open_buzzers'));
+document.getElementById('undo-btn').addEventListener('click', () => client.send('undo'));
+document.getElementById('mute-sound').addEventListener('change', (event) => client.send('set_sound_muted', { muted: event.target.checked }));
+document.getElementById('test-sound').addEventListener('click', () => client.send('test_sound'));
+document.getElementById('cancel-question-btn').addEventListener('click', () => {
+  if (confirm('Return this clue to the board and reverse its correct/wrong points?')) client.send('cancel_question');
+});
+document.getElementById('back-to-game').addEventListener('click', () => { uiMode = 'play'; render(currentState); });
+document.getElementById('load-preset-btn').addEventListener('click', () => {
+  if (currentState?.teams.length && !confirm('Replace these rows with saved team names? Matching names retain their existing identities.')) return;
+  document.getElementById('teams-setup').innerHTML = '';
+  loadTeamPreset(true);
+});
+function loadTeamPreset(preserveIds = false) {
+  let teams = [{ name: 'Team 1' }, { name: 'Team 2' }];
+  try { teams = JSON.parse(localStorage.getItem('jeopardy-team-preset')) || teams; } catch (_) {}
+  teams.forEach(t => addTeamRow(t.name, t.bulbId, preserveIds ? currentState?.teams.find(old => old.name === t.name)?.id : undefined));
+}
 
 function render(state) {
   document.getElementById('setup-overlay').style.display = uiMode === 'setup' ? 'flex' : 'none';
   document.querySelector('.layout').style.display = uiMode === 'play' ? 'flex' : 'none';
   if (!state) return;
+  document.getElementById('back-to-game').hidden = !state.game || !state.teams.length;
+  document.getElementById('start-game-btn').disabled = !state.game || state.gameId !== selectedGameId;
+  document.getElementById('undo-btn').disabled = !state.undoLabel;
+  document.getElementById('undo-btn').textContent = state.undoLabel ? `Undo: ${state.undoLabel}` : 'Nothing to undo';
+  document.getElementById('save-status').textContent = state.saveError || (state.savedAt ? `Saved ${new Date(state.savedAt).toLocaleTimeString()}` : '');
+  document.getElementById('mute-sound').checked = Boolean(state.soundMuted);
+  const active = state.phase === 'question';
+  document.getElementById('open-buzzers-btn').disabled = !active || state.buzzOpen;
+  document.getElementById('reveal-answer-btn').disabled = !active;
+  document.getElementById('reset-buzzer-btn').disabled = !active || !state.buzzWinner;
+  document.getElementById('close-question-btn').disabled = !state.currentQuestion;
+  document.getElementById('cancel-question-btn').disabled = !state.currentQuestion;
   document.getElementById('qr-toggle-btn').textContent = state.showQr ? 'Hide QR Codes' : 'Show QR Codes';
   renderBoardGrid(state);
   renderQuestionPanel(state);
@@ -162,10 +207,11 @@ function renderScoreAdjust(state) {
   const root = document.getElementById('score-adjust');
   root.innerHTML = state.teams.map((t) => `
     <div class="score-adjust-row">
-      <span class="team-name">${t.name}</span>
+      <span class="team-name">${escapeHtml(t.name)}</span>
       <span class="score-value">${t.score}</span>
       <button class="score-minus-btn" data-team="${t.id}">-100</button>
       <button class="score-plus-btn" data-team="${t.id}">+100</button>
+      <button class="score-set-btn" data-team="${t.id}">Set</button>
     </div>
   `).join('');
 
@@ -173,6 +219,13 @@ function renderScoreAdjust(state) {
     btn.addEventListener('click', () => client.send('adjust_score', { teamId: btn.dataset.team, delta: 100 })));
   root.querySelectorAll('.score-minus-btn').forEach((btn) =>
     btn.addEventListener('click', () => client.send('adjust_score', { teamId: btn.dataset.team, delta: -100 })));
+  root.querySelectorAll('.score-set-btn').forEach((btn) => btn.addEventListener('click', () => {
+    const team = currentState.teams.find(t => t.id === btn.dataset.team);
+    const value = prompt(`Set ${team.name}'s score to:`, team.score);
+    if (value === null) return;
+    if (!value.trim() || !Number.isSafeInteger(Number(value))) return alert('Enter a whole-number score.');
+    client.send('adjust_score', { teamId: team.id, delta: Number(value) - team.score });
+  }));
 }
 
 function renderBoardGrid(state) {
@@ -180,10 +233,10 @@ function renderBoardGrid(state) {
   if (!state.game) { root.innerHTML = ''; return; }
   let html = '';
   state.game.categories.forEach((category, cIdx) => {
-    html += `<div class="column"><div class="header">${category.name}</div>`;
+    html += `<div class="column"><div class="header">${escapeHtml(category.name)}</div>`;
     category.questions.forEach((q, qIdx) => {
       const answered = state.board[cIdx][qIdx] === 'answered';
-      html += `<button class="cell" data-c="${cIdx}" data-q="${qIdx}" ${answered ? 'disabled' : ''}>${q.value}</button>`;
+      html += `<button class="cell" data-c="${cIdx}" data-q="${qIdx}" ${answered || state.currentQuestion ? 'disabled' : ''}>${q.value}</button>`;
     });
     html += '</div>';
   });
@@ -207,16 +260,17 @@ function renderQuestionPanel(state) {
 
   root.innerHTML = `
     ${state.phase === 'answer' ? '<div class="status-badge">Answer Revealed</div>' : ''}
-    <div class="q-text">${question.question}</div>
-    <div class="a-text">Answer: ${question.answer}</div>
+    ${state.currentQuestion.isDailyDouble ? `<div class="status-badge">Daily Double · ${question.value} × 2 = ${question.value * 2} points</div>` : ''}
+    <div class="q-text">${escapeHtml(question.question)}</div>
+    <div class="a-text">Answer: ${escapeHtml(question.answer)}</div>
     ${question.answerImage ? `<img class="answer-image-preview" src="/games/${state.gameId}/${question.answerImage}" title="Shown to players on reveal" />` : ''}
     <div class="timer" id="host-timer">0s</div>
-    <div class="buzz-winner">${state.buzzWinner ? teamName(state, state.buzzWinner) : 'No buzz yet'}</div>
+    <div class="buzz-winner">${state.buzzWinner ? escapeHtml(teamName(state, state.buzzWinner)) : state.buzzOpen ? 'Buzzers open' : 'Buzzers closed'}</div>
   `;
 
   const shouldFreeze = Boolean(state.buzzWinner) || state.phase === 'answer';
   const freezeKey = `${questionStartedAt}:${state.buzzWinner || 'none'}`;
-  renderTimerFor('host-timer', questionStartedAt, shouldFreeze, freezeKey);
+  renderTimerFor('host-timer', questionStartedAt, shouldFreeze, freezeKey, state.currentQuestion.frozenAt);
 }
 
 function renderSidebarAnswer(state) {
@@ -229,14 +283,14 @@ function renderSidebarAnswer(state) {
   const question = state.game.categories[categoryIdx].questions[questionIdx];
 
   root.innerHTML = `
-    <div class="a-text">${question.answer}</div>
-    <div class="buzz-winner">${state.buzzWinner ? teamName(state, state.buzzWinner) : 'No buzz yet'}</div>
+    <div class="a-text">${escapeHtml(question.answer)}</div>
+    <div class="buzz-winner">${state.buzzWinner ? escapeHtml(teamName(state, state.buzzWinner)) : 'No buzz yet'}</div>
     <div class="team-buttons">
       ${state.teams.map((t) => `
         <span>
-          <span class="team-name">${t.name}</span>
-          <button class="correct-btn" data-team="${t.id}">Correct</button>
-          <button class="wrong-btn" data-team="${t.id}">Wrong</button>
+          <span class="team-name">${escapeHtml(t.name)}</span>
+          <button class="correct-btn" data-team="${t.id}" ${state.phase !== 'question' || state.answeredBy.includes(t.id) || (state.buzzWinner && state.buzzWinner !== t.id) ? 'disabled' : ''}>Correct</button>
+          <button class="wrong-btn" data-team="${t.id}" ${state.phase !== 'question' || state.answeredBy.includes(t.id) || (state.buzzWinner && state.buzzWinner !== t.id) ? 'disabled' : ''}>Wrong</button>
         </span>`).join('')}
     </div>
   `;
@@ -252,16 +306,13 @@ function setTimerDisplay(el, seconds) {
   el.classList.toggle('late', seconds > 15);
 }
 
-function renderTimerFor(elementId, startedAt, shouldFreeze, freezeKey) {
+function renderTimerFor(elementId, startedAt, shouldFreeze, freezeKey, frozenAt) {
   clearInterval(timerInterval);
   const el = document.getElementById(elementId);
   if (!el) return;
 
   if (shouldFreeze) {
-    if (frozenElapsed[freezeKey] === undefined) {
-      frozenElapsed[freezeKey] = Math.floor((Date.now() - startedAt) / 1000);
-    }
-    setTimerDisplay(el, frozenElapsed[freezeKey]);
+    setTimerDisplay(el, Math.floor(((frozenAt || Date.now()) - startedAt) / 1000));
     return;
   }
 
@@ -280,5 +331,5 @@ function teamName(state, teamId) {
 
 function renderTeamScores(state) {
   const root = document.getElementById('team-scores');
-  root.innerHTML = state.teams.map((t) => `<div>${t.name}: ${t.score}</div>`).join('');
+  root.innerHTML = state.teams.map((t) => `<div>${escapeHtml(t.name)}: ${t.score}</div>`).join('');
 }

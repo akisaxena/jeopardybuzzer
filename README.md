@@ -1,15 +1,14 @@
 # Jeopardy Buzzer
 
-A self-hosted, local-network Jeopardy-style quiz night app with physical light
-feedback via Philips Wiz smart bulbs. One Node.js server, four browser pages,
-no accounts, no internet dependency (besides fonts/CDNs your browser may
-already have cached) — everyone just opens a URL on their phone.
+A self-hosted, local-network Jeopardy-style quiz night and study app.
+One Node.js server, no accounts, no internet dependency — everyone just
+opens a URL on their phone. Smart bulbs are optional; no hardware setup is needed.
 
 ## Requirements
 
 - A Mac (or any machine) to run the server, on the same Wi-Fi as your players
 - [Node.js](https://nodejs.org/) installed (v18+ recommended)
-- Philips Wiz smart bulbs, one per team, on the **same network** the server
+- Optional Philips Wiz smart bulbs, one per team, on the **same network** the server
   can reach (see [Bulb setup](#bulb-setup) if they're on a separate/IoT
   network)
 
@@ -19,7 +18,7 @@ already have cached) — everyone just opens a URL on their phone.
 npm install
 ```
 
-Copy `bulbs.json.example` to `bulbs.json` and fill in your bulbs' real IP
+**Skip this step if you don't use bulbs.** Copy `bulbs.json.example` to `bulbs.json` and fill in your bulbs' real IP
 addresses:
 
 ```bash
@@ -38,7 +37,7 @@ Tip: set a DHCP reservation for each bulb in your router so the IP doesn't
 change later. The server reads this file once at startup — restart it after
 editing `bulbs.json`.
 
-Copy `wifi.json.example` to `wifi.json` and fill in your real network name
+Optionally copy `wifi.json.example` to `wifi.json` and fill in your real network name
 and password — this powers the join-QR-codes screen (see
 [QR codes for joining](#qr-codes-for-joining)).
 
@@ -62,13 +61,11 @@ You'll see:
 Jeopardy buzzer server running at http://localhost:3000
 ```
 
-Find your Mac's local IP (players need this, not `localhost`):
-
-```bash
-ifconfig | grep "inet " | grep -v 127.0.0.1
-```
-
-Then share `http://<that-ip>:3000/<page>` with everyone on the same Wi-Fi.
+The server also prints its home-network URL. Open that URL for a landing page
+with links to every screen and a selectable player join link.
+Players need the LAN address, not `localhost`.
+If automatic detection picks a VPN or the wrong network adapter, start with
+`LAN_IP=192.168.1.20 npm start` (using your machine's actual LAN address).
 
 ## The four pages
 
@@ -85,19 +82,114 @@ Then share `http://<that-ip>:3000/<page>` with everyone on the same Wi-Fi.
 2. Open `/editor` ahead of time to create your game (or use the included
    sample game, "Jiya Jale Jeopardy").
 3. On your host device (phone/laptop), open `/host`. Pick the game, add team
-   names, assign each a bulb, hit **Test Bulb** to confirm it lights up, then
-   **Start Game**.
+   names, then **Save Teams & Play**. Team names are remembered on that browser
+   for next time. Bulb controls are hidden when no bulbs are configured.
 4. Project/cast `/board` onto the TV.
 5. On `/host`, click **Show QR Codes** — the board switches to a two-step
    join screen (scan to join WiFi, then scan to join `/buzz`) that players can
    scan straight off the TV. Click it again to hide and return to the game.
 6. Run the category intro (**Start** → **Next** → auto-advances to the board
-   after the last one), then click cells to reveal questions. Use the
+   after the last one), then click cells to reveal questions. Click **Open Buzzers**
+   when you finish reading, or enable automatic opening in setup. Use the
    **Answer & Buzz** panel in the host sidebar to mark Correct/Wrong without
    scrolling.
 7. If a bulb, a player's connection, or the board itself ever seems stuck,
    refreshing that page is safe — everything resyncs from the server
    automatically within a second or two.
+
+## Game-night comforts
+
+- **Daily Double:** one clue is picked randomly when a new game starts.
+  Its location stays hidden until selected, and resumes keep the same location.
+  Everyone buzzes normally. Correct earns twice the advertised value; wrong
+  subtracts twice the value. No wagers or special team ownership.
+- **Teams:** renaming preserves IDs, scores, members and connected phones.
+  Players can change/leave teams on the same device. Refresh remembers their
+  choice for that game session; a removed team or new session returns to the picker.
+- **Phone feedback:** own score, all-team scores, waiting/open/answered/locked-out
+  states, Daily Double indicator and last scoring result. Successful buzzes can
+  vibrate where supported. Screen wake lock is optional; many browsers require
+  HTTPS for it, so it may be unavailable on a plain home-LAN HTTP URL.
+- **Host recovery:** Undo keeps the last 30 supported actions (including rulings,
+  team edits, score changes, clue selection and finishing). **Return Clue to Board**
+  reverses that clue's rulings and makes it available again. **Finish Clue** consumes
+  it. Use **Set** for an exact score correction.
+- **Saving:** progress saves after gameplay actions, including completed results.
+  Resume from the saved game card after restarting the server. Save failures and
+  disconnected clients show a message. Offline actions, especially buzzes, are
+  not queued for replay.
+- **Sound and display:** host mute and sound test controls; fullscreen on the TV.
+  Sound still plays on the server Mac via `afplay`, not on player phones.
+- **Editor:** visible save status, warnings for incomplete clues, editable values,
+  clue preview, image removal/replacement, duplicate games, and JSON import/export including
+  question and answer images. Save clue edits before copying/exporting.
+  Imports are limited to 32 MB of JSON (base64 images count toward that limit).
+
+## Tests
+
+```bash
+npm test
+```
+
+Tests cover state rules and an automated DOM-based host/TV/two-phone/editor
+workflow against a real HTTP/WebSocket server with temporary game/session storage.
+They do not replace checking mobile layouts, vibration, audio and TV fullscreen
+on physical devices.
+
+## Adding games by hand or with AI
+
+Games do **not** need to be created by the editor. The library scans JSON files
+under `games/`, including nested collections. Supported examples:
+
+```text
+games/movie-night/game.json
+games/Science_Quiz/game.json
+games/Study Packs/History 2026/questions.json
+games/Quick revision.json
+```
+
+Click **Refresh games folder** in the editor or host after adding files.
+Both screens show the actual directory being scanned and the source path of
+each game. This helps distinguish different clones or running servers.
+Malformed JSON and unsupported game structures are listed with their filename
+and an explanation; they do not prevent the other games from loading.
+Hidden files/folders and `images/` directories are not scanned, and symbolic
+links are reported rather than followed.
+
+Use this structure when asking an AI to generate a game:
+
+```json
+{
+  "name": "Quick revision",
+  "categories": [
+    {
+      "name": "Science",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which planet is known as the Red Planet?",
+          "answer": "Mars",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}
+```
+
+Use 1–12 categories and 1–12 questions per category, with the same question count
+in every category. Values must be positive whole numbers up to 1,000,000; question
+and answer fields must be strings. Images are optional and use paths such as
+`images/mars.jpg`, relative to the JSON file's directory. Standalone JSON files
+in the same directory share that directory's `images/` folder.
+
+An internal `id` is not required and does not need to match the filename.
+The server derives identity from the file's location, so duplicate AI-generated
+IDs do not collide. Reads never rewrite files; editor saves update the original
+JSON file. Keep file locations stable during a game to retain their association
+with saved sessions. A missing `name` falls back to `title`, then the filename
+(or containing folder for `game.json`).
 
 ## Bulb setup
 
@@ -140,8 +232,9 @@ experience layered on top.
 ## Notes
 
 - No accounts, no database — game content lives as JSON files under `games/`,
-  live session state (scores, buzz order) is in-memory only and resets if the
-  server restarts mid-round.
+  session snapshots under `state/`. Restart the server and choose Resume to
+  recover saved progress.
 - This is built for a trusted home network for one quiz night, not public
-  deployment — there's no authentication, and the game editor's REST API has
-  no input validation. Don't expose this server to the open internet.
+  deployment — there's no authentication. Host/player roles prevent accidental
+  misuse but are not access control: anyone on the network can open the host page.
+  Don't expose this server to the open internet.

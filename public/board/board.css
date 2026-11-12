@@ -7,6 +7,7 @@ body {
 }
 
 #root { display: flex; flex-direction: column; height: 100vh; }
+.daily-double, .game-complete { color: #ffcc33; font-size: clamp(1rem, 2vw, 2rem); font-weight: 800; text-align: center; padding: .5rem; }
 
 .grid {
   display: grid;

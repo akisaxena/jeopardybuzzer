@@ -8,3 +8,15 @@ body { font-family: sans-serif; margin: 2rem; }
 #question-modal label { display: block; font-size: 0.85rem; color: #555; margin-bottom: 0.25rem; }
 #question-modal input[type="file"] { display: block; margin-bottom: 0.5rem; }
 #question-modal img { display: block; margin-bottom: 0.75rem; }
+.grid { overflow-x: auto; padding: .5rem 0; }
+.column { flex-shrink: 0; }
+.toolbar { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1rem 0; }
+button, input { padding: .5rem; }
+#question-modal { max-height: 75vh; overflow: auto; z-index: 10; border-radius: .5rem; box-shadow: 0 0 0 100vmax #0008; }
+#save-status { font-weight: bold; }
+.clue-preview { background: #01010a; color: white; text-align: center; padding: 1rem; font-size: 1.5rem; }
+.clue-preview img { max-width: 100%; max-height: 30vh; margin: auto; }
+.preview-answer { color: #ffcc33; }
+.game-item small { display: block; margin-top: .3rem; }
+#library-status, #library-issues { font-size: .85rem; overflow-wrap: anywhere; }
+#library-issues { color: #9b2929; }

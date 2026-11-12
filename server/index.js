@@ -12,8 +12,11 @@ const state = require('./state');
 const wsHandlers = require('./wsHandlers');
 
 const PORT = process.env.PORT || 3000;
+const bulbsPath = path.join(__dirname, '..', 'bulbs.json');
+const bulbs = fs.existsSync(bulbsPath) ? JSON.parse(fs.readFileSync(bulbsPath, 'utf8')) : [];
 
 function getLanIp() {
+  if (process.env.LAN_IP) return process.env.LAN_IP;
   const interfaces = os.networkInterfaces();
   for (const name of Object.keys(interfaces)) {
     for (const iface of interfaces[name]) {
@@ -25,17 +28,23 @@ function getLanIp() {
   return 'localhost';
 }
 const app = express();
-app.use(express.json());
+app.use(express.json({ limit: '32mb' }));
+app.get('/', (req, res) => res.sendFile(path.join(__dirname, '..', 'public', 'index.html')));
 
 app.use('/board', express.static(path.join(__dirname, '..', 'public', 'board')));
 app.use('/host', express.static(path.join(__dirname, '..', 'public', 'host')));
 app.use('/buzz', express.static(path.join(__dirname, '..', 'public', 'buzz')));
 app.use('/editor', express.static(path.join(__dirname, '..', 'public', 'editor')));
 app.use('/shared', express.static(path.join(__dirname, '..', 'public', 'shared')));
+// Location-based IDs also support standalone JSON files and non-slug folders.
+app.get('/games/:id/images/:filename', (req, res, next) => {
+  res.sendFile(req.params.filename, { root: path.resolve(gameStore.imageDirectory(req.params.id)), dotfiles: 'deny' },
+    error => { if (error) next(error); });
+});
 app.use('/games', express.static(path.join(__dirname, '..', 'games')));
 
 app.get('/api/bulbs', (req, res) => {
-  res.json(require('../bulbs.json'));
+  res.json(bulbs);
 });
 
 app.get('/api/wifi', (req, res) => {
@@ -68,9 +77,33 @@ app.get('/api/qrcode', async (req, res) => {
 
 const upload = multer({ storage: multer.memoryStorage() });
 
+app.post('/api/games/import', (req, res) => {
+  res.json(gameStore.importGame(req.body));
+});
+app.get('/api/games/:id/export', (req, res) => {
+  res.attachment(`${req.params.id}.json`).json(gameStore.exportGame(req.params.id));
+});
+app.post('/api/games/:id/duplicate', (req, res) => {
+  const bundle = gameStore.exportGame(req.params.id);
+  bundle.game.name += ' (copy)';
+  res.json(gameStore.importGame(bundle));
+});
+
+function gameSummaries(games) {
+  return games.map((g) => {
+    const saved = sessionStore.load(g.id);
+    return { id: g.id, name: g.name, hasSavedSession: Boolean(saved),
+      source: g.source, savedAt: saved?.savedAt, teams: saved?.teams };
+  });
+}
+
+app.get('/api/game-library', (req, res) => {
+  const library = gameStore.scanGames();
+  res.json({ ...library, games: gameSummaries(library.games) });
+});
+
 app.get('/api/games', (req, res) => {
-  const games = gameStore.listGames();
-  res.json(games.map((g) => ({ ...g, hasSavedSession: sessionStore.hasSaved(g.id) })));
+  res.json(gameSummaries(gameStore.listGames()));
 });
 
 app.get('/api/games/:id', (req, res) => {
@@ -102,13 +135,18 @@ app.post('/api/games/:id/images', upload.single('image'), (req, res) => {
   res.json({ path: relativePath });
 });
 
+app.use((error, req, res, next) => {
+  res.status(error.status || 400).json({ error: error.message || 'Request failed.' });
+});
+
 const server = http.createServer(app);
 const wss = new WebSocketServer({ server, path: '/ws' });
 wsHandlers.attach(wss);
-state.loadBulbs(require('../bulbs.json'));
+state.loadBulbs(bulbs);
 
 server.listen(PORT, () => {
   console.log(`Jeopardy buzzer server running at http://localhost:${PORT}`);
+  console.log(`Open on your home network: http://${getLanIp()}:${PORT}`);
 });
 
 module.exports = { app, server };

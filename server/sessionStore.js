@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const STATE_DIR = path.join(__dirname, '..', 'state');
+const STATE_DIR = process.env.STATE_DIR || path.join(__dirname, '..', 'state');
 
 function sessionPath(gameId) {
   return path.join(STATE_DIR, `${gameId}.json`);
@@ -9,7 +9,9 @@ function sessionPath(gameId) {
 
 function save(gameId, sessionState) {
   fs.mkdirSync(STATE_DIR, { recursive: true });
-  fs.writeFileSync(sessionPath(gameId), JSON.stringify(sessionState));
+  const target = sessionPath(gameId);
+  fs.writeFileSync(`${target}.tmp`, JSON.stringify(sessionState));
+  fs.renameSync(`${target}.tmp`, target);
 }
 
 function load(gameId) {

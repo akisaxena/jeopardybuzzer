@@ -9,6 +9,7 @@ socket.on('error', (err) => {
 });
 
 socket.bind();
+socket.unref();
 
 function sendCommand(bulb, params) {
   const message = Buffer.from(JSON.stringify({ method: 'setPilot', params }));

@@ -7,15 +7,27 @@
 </head>
 <body>
   <h1>Game Editor</h1>
+  <p><a href="/">Home</a> · <a href="/host">Host</a></p>
   <div class="new-game">
     <input type="text" id="new-game-name" placeholder="Game name" />
     <input type="number" id="new-game-categories" placeholder="# categories" value="5" />
     <input type="number" id="new-game-questions" placeholder="# questions per category" value="5" />
     <button id="create-game-btn">Create Game</button>
   </div>
+  <button id="refresh-games">Refresh games folder</button>
+  <p id="library-status" role="status"></p>
+  <ul id="library-issues" aria-label="Game files that could not be loaded"></ul>
   <div id="games-list"></div>
+  <p id="save-status" role="status">Choose a game to edit.</p>
+  <div class="toolbar">
+    <button id="duplicate-game">Duplicate current game</button>
+    <button id="export-game">Export game with images</button>
+    <label>Import game <input id="import-game" type="file" accept=".json"></label>
+  </div>
+  <p id="game-check"></p>
   <div id="editor-grid"></div>
   <div id="question-modal" style="display:none;"></div>
+  <script src="/shared/ui.js"></script>
   <script src="editor.js"></script>
 </body>
 </html>

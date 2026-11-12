@@ -1,6 +1,7 @@
 function createWsClient({ role, onState, onBuzzRejected }) {
   let ws;
   let reconnectTimer;
+  let sessionId;
 
   function connect() {
     const protocol = location.protocol === 'https:' ? 'wss' : 'ws';
@@ -13,8 +14,14 @@ function createWsClient({ role, onState, onBuzzRejected }) {
 
     ws.addEventListener('message', (event) => {
       const msg = JSON.parse(event.data);
-      if (msg.type === 'state_update') onState(msg.state);
+      if (msg.type === 'state_update') {
+        sessionId = msg.state.sessionId;
+        onState(msg.state);
+      }
       if (msg.type === 'buzz_rejected' && onBuzzRejected) onBuzzRejected(msg.reason);
+      if (msg.type === 'action_error') {
+        document.dispatchEvent(new CustomEvent('action-error', { detail: msg.message }));
+      }
     });
 
     ws.addEventListener('close', () => {
@@ -27,10 +34,13 @@ function createWsClient({ role, onState, onBuzzRejected }) {
 
   function send(type, payload) {
     if (ws && ws.readyState === WebSocket.OPEN) {
-      ws.send(JSON.stringify({ type, ...(payload || {}) }));
+      ws.send(JSON.stringify({ type, sessionId, ...(payload || {}) }));
+      return true;
     }
+    document.dispatchEvent(new CustomEvent('action-error', { detail: 'Disconnected. Reconnect, then try again. No action was queued.' }));
+    return false;
   }
 
   connect();
-  return { send };
+  return { send, isConnected: () => ws?.readyState === WebSocket.OPEN };
 }

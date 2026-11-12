@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Jeopardy</title>
+  <style>
+    body { font: 1.15rem system-ui; max-width: 650px; margin: 4rem auto; padding: 1rem; background: #f2f3f7; color: #18204a; }
+    a { display: block; background: #0f1e8c; color: white; padding: 1.2rem; margin: 1rem 0; border-radius: .6rem; text-decoration: none; }
+    input { width: 100%; box-sizing: border-box; padding: .7rem; font: inherit; }
+  </style>
+</head>
+<body>
+  <h1>Home Jeopardy</h1>
+  <p>One host, a TV, and a phone for each player. No bulbs needed.</p>
+  <a href="/host">Host a game</a>
+  <a href="/board" target="_blank" rel="noopener">Open the TV board</a>
+  <a href="/buzz">Join as a player</a>
+  <a href="/editor">Create or edit games</a>
+  <label>Share this player link with everyone on your Wi-Fi:
+    <input id="join-url" readonly aria-label="Player join URL">
+  </label>
+  <p>Choose “Show QR Codes” on the host page to let players scan the TV.</p>
+  <script>
+    fetch('/api/server-info').then(r => r.json()).then(info => {
+      const input = document.getElementById('join-url');
+      input.value = info.buzzUrl;
+      input.addEventListener('click', () => input.select());
+    });
+  </script>
+</body>
+</html>

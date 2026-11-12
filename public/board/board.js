@@ -1,10 +1,16 @@
 let timerInterval;
-let frozenElapsed = {};
 let wifiInfo = null;
 let buzzUrl = null;
+let latestState;
 
-fetch('/api/wifi').then((r) => r.json()).then((data) => { wifiInfo = data; });
-fetch('/api/server-info').then((r) => r.json()).then((data) => { buzzUrl = data.buzzUrl; });
+fetch('/api/wifi').then((r) => r.json()).then((data) => { wifiInfo = data; if (latestState) render(latestState); });
+fetch('/api/server-info').then((r) => r.json()).then((data) => { buzzUrl = data.buzzUrl; if (latestState) render(latestState); });
+document.getElementById('fullscreen').addEventListener('click', async () => {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else await document.documentElement.requestFullscreen();
+  } catch (_) { /* Fullscreen is not supported on every TV/browser. */ }
+});
 
 const client = createWsClient({
   role: 'board',
@@ -12,6 +18,7 @@ const client = createWsClient({
 });
 
 function render(state) {
+  latestState = state;
   const root = document.getElementById('root');
 
   if (state.showQr) {
@@ -39,7 +46,7 @@ function render(state) {
   if ((state.phase === 'question' || state.phase === 'answer') && state.currentQuestion) {
     const shouldFreeze = Boolean(state.buzzWinner) || state.phase === 'answer';
     const freezeKey = `${state.currentQuestion.questionStartedAt}:${state.buzzWinner || 'none'}`;
-    renderTimerFor(state.currentQuestion.questionStartedAt, shouldFreeze, freezeKey);
+    renderTimerFor(state.currentQuestion.questionStartedAt, shouldFreeze, freezeKey, state.currentQuestion.frozenAt);
   } else {
     clearInterval(timerInterval);
   }
@@ -60,12 +67,12 @@ function renderQrScreen() {
       <div class="qr-step">
         <div class="qr-step-label">Step 1 — Join WiFi</div>
         ${wifiQrUrl ? `<img class="qr-image" src="${wifiQrUrl}" />` : '<p>WiFi not configured</p>'}
-        ${wifiInfo ? `<div class="qr-text">Network: <strong>${wifiInfo.ssid}</strong><br />Password: <strong>${wifiInfo.password}</strong></div>` : ''}
+        ${wifiInfo ? `<div class="qr-text">Network: <strong>${escapeHtml(wifiInfo.ssid)}</strong><br />Password: <strong>${escapeHtml(wifiInfo.password)}</strong></div>` : ''}
       </div>
       <div class="qr-step">
         <div class="qr-step-label">Step 2 — Join the Game</div>
         ${buzzQrUrl ? `<img class="qr-image" src="${buzzQrUrl}" />` : '<p>Loading...</p>'}
-        ${buzzUrl ? `<div class="qr-text">${buzzUrl}</div>` : ''}
+        ${buzzUrl ? `<div class="qr-text">${escapeHtml(buzzUrl)}</div>` : ''}
       </div>
     </div>
   `;
@@ -73,7 +80,7 @@ function renderQrScreen() {
 
 function renderIntro(state) {
   const category = state.game.categories[state.introCategoryIdx];
-  return `<div class="intro">${category.name}</div>`;
+  return `<div class="intro">${escapeHtml(category.name)}</div>`;
 }
 
 function renderGrid(state) {
@@ -81,7 +88,7 @@ function renderGrid(state) {
   const numRows = state.game.categories[0].questions.length;
   let html = `<div class="grid" style="grid-template-columns: repeat(${numCols}, 1fr); grid-template-rows: auto repeat(${numRows}, 1fr);">`;
   state.game.categories.forEach((category, cIdx) => {
-    html += `<div class="header" style="grid-column:${cIdx + 1}; grid-row:1;">${category.name}</div>`;
+    html += `<div class="header" style="grid-column:${cIdx + 1}; grid-row:1;">${escapeHtml(category.name)}</div>`;
   });
   state.game.categories.forEach((category, cIdx) => {
     category.questions.forEach((q, qIdx) => {
@@ -100,17 +107,19 @@ function renderQuestion(state) {
   const winnerTeam = state.teams.find((t) => t.id === state.buzzWinner);
 
   let html = '<div class="view">';
-  html += `<div class="question-meta"><span class="meta-category">${category.name}</span><span class="meta-value">${question.value}</span></div>`;
+  html += `<div class="question-meta"><span class="meta-category">${escapeHtml(category.name)}</span><span class="meta-value">${question.value}${state.currentQuestion.isDailyDouble ? ` × 2 = ${question.value * 2}` : ''}</span></div>`;
   html += `<div class="timer-corner" id="timer">0s</div>`;
-  html += `<div class="text">${question.question}</div>`;
+  if (state.currentQuestion.isDailyDouble) html += '<div class="daily-double">DAILY DOUBLE · DOUBLE POINTS</div>';
+  html += `<div class="text">${escapeHtml(question.question)}</div>`;
   if (question.image) html += `<img src="/games/${state.gameId}/${question.image}" />`;
   if (state.phase === 'answer' && question.answer) {
-    html += `<div class="answer">${question.answer}</div>`;
+    html += `<div class="answer">${escapeHtml(question.answer)}</div>`;
   }
   if (state.phase === 'answer' && question.answerImage) {
     html += `<img src="/games/${state.gameId}/${question.answerImage}" />`;
   }
-  if (winnerTeam) html += `<div class="winner">${winnerTeam.name}</div>`;
+  if (winnerTeam) html += `<div class="winner">${escapeHtml(winnerTeam.name)}</div>`;
+  if (state.phase === 'question' && !winnerTeam) html += `<div>${state.buzzOpen ? 'Buzzers open' : 'Host is reading — buzzers closed'}</div>`;
   html += '</div>';
   return html;
 }
@@ -120,16 +129,13 @@ function setTimerDisplay(el, seconds) {
   el.classList.toggle('late', seconds > 15);
 }
 
-function renderTimerFor(startedAt, shouldFreeze, freezeKey) {
+function renderTimerFor(startedAt, shouldFreeze, freezeKey, frozenAt) {
   clearInterval(timerInterval);
   const el = document.getElementById('timer');
   if (!el) return;
 
   if (shouldFreeze) {
-    if (frozenElapsed[freezeKey] === undefined) {
-      frozenElapsed[freezeKey] = Math.floor((Date.now() - startedAt) / 1000);
-    }
-    setTimerDisplay(el, frozenElapsed[freezeKey]);
+    setTimerDisplay(el, Math.floor(((frozenAt || Date.now()) - startedAt) / 1000));
     return;
   }
 
@@ -142,5 +148,7 @@ function renderTimerFor(startedAt, shouldFreeze, freezeKey) {
 }
 
 function renderScores(state) {
-  return `<div class="scores">${state.teams.map((t) => `<span>${t.name}: ${t.score}</span>`).join('')}</div>`;
+  const complete = state.board.length && state.board.every(col => col.every(cell => cell === 'answered'));
+  const highest = Math.max(...state.teams.map(t => t.score));
+  return `${complete && !state.currentQuestion ? `<div class="game-complete">Game complete! ${escapeHtml(state.teams.filter(t => t.score === highest).map(t => t.name).join(' & '))} wins!</div>` : ''}<div class="scores">${state.teams.map((t) => `<span>${escapeHtml(t.name)}: ${t.score}</span>`).join('')}</div>`;
 }

@@ -9,6 +9,9 @@ function connectionRole(req) {
 
 function redactedState(role) {
   const snapshot = JSON.parse(JSON.stringify(state.getState()));
+  snapshot.undoLabel = snapshot.history?.at(-1)?.label || null;
+  delete snapshot.history;
+  delete snapshot.dailyDouble;
   if (role === 'host' || !snapshot.game) return snapshot;
 
   snapshot.game.categories.forEach((category, cIdx) => {
@@ -37,6 +40,11 @@ function broadcast(wss) {
 }
 
 function handleMessage(ws, msg, wss) {
+  const playerActions = new Set(['join_team', 'buzz']);
+  if (ws.role !== 'host' && !playerActions.has(msg.type)) throw new Error('Use the host page for game controls.');
+  if (msg.sessionId && msg.sessionId !== state.getState().sessionId) {
+    throw new Error('The game changed. Please try again.');
+  }
   switch (msg.type) {
     case 'join_team':
       state.joinTeam(msg.teamId, msg.name);
@@ -58,11 +66,11 @@ function handleMessage(ws, msg, wss) {
       break;
     case 'load_game':
       state.loadGame(msg.gameId);
-      sessionStore.remove(msg.gameId);
       break;
     case 'resume_session': {
       const saved = sessionStore.load(msg.gameId);
-      if (saved) state.restoreState(saved);
+      if (!saved) throw new Error('No saved progress found for this game.');
+      state.restoreState(saved);
       break;
     }
     case 'start_intro':
@@ -92,6 +100,24 @@ function handleMessage(ws, msg, wss) {
     case 'reset_buzzer':
       state.resetBuzzer();
       break;
+    case 'open_buzzers':
+      state.openBuzzers();
+      break;
+    case 'set_auto_open':
+      state.setAutoOpen(msg.enabled);
+      break;
+    case 'set_sound_muted':
+      state.setSoundMuted(msg.muted);
+      break;
+    case 'test_sound':
+      state.testSound();
+      break;
+    case 'cancel_question':
+      state.cancelQuestion();
+      break;
+    case 'undo':
+      state.undo();
+      break;
     case 'toggle_qr':
       state.toggleQr();
       break;
@@ -108,10 +134,13 @@ function handleMessage(ws, msg, wss) {
 function persistOrCleanup() {
   const snapshot = state.getState();
   if (!snapshot.gameId) return;
-  if (state.isBoardComplete()) {
-    sessionStore.remove(snapshot.gameId);
-  } else {
+  try {
+    snapshot.savedAt = new Date().toISOString();
+    snapshot.saveError = null;
     sessionStore.save(snapshot.gameId, snapshot);
+  } catch (error) {
+    snapshot.saveError = 'Could not save progress to disk. Keep the server running.';
+    console.error('Session save failed:', error.message);
   }
 }
 
@@ -130,7 +159,12 @@ function attach(wss) {
       if (typeof msg !== 'object' || msg === null) {
         return;
       }
-      handleMessage(ws, msg, wss);
+      try {
+        handleMessage(ws, msg, wss);
+      } catch (error) {
+        ws.send(JSON.stringify({ type: 'action_error', message: error.message }));
+        sendState(ws);
+      }
     });
   });
 }

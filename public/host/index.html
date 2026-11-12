@@ -8,6 +8,7 @@
 <body>
   <header class="topbar">
     <h1>Jeopardy Host</h1>
+    <a href="/" style="color:white">Home</a>
     <div id="team-scores" class="scores-bar"></div>
     <button id="qr-toggle-btn" class="settings-btn" title="Show join QR codes on the board">Show QR Codes</button>
     <button id="settings-btn" class="settings-btn" title="Change game or teams">⚙ Game &amp; Teams</button>
@@ -16,7 +17,12 @@
   <div id="setup-overlay" class="overlay">
     <div class="overlay-panel">
       <h2>Choose a Game</h2>
+      <p><a href="/editor" target="_blank">Edit games</a> · <a href="/board" target="_blank">Open TV board</a></p>
+      <button id="refresh-games">Refresh games folder</button>
+      <p id="library-status" role="status"></p>
+      <ul id="library-issues" aria-label="Game files that could not be loaded"></ul>
       <div id="games-list" class="games-list"></div>
+      <button id="back-to-game">Back to current game</button>
 
       <div id="resume-block" style="display:none;">
         <h2>Saved Progress Found</h2>
@@ -32,14 +38,23 @@
         <div id="teams-setup"></div>
         <div class="row">
           <button id="add-team-btn">Add Team</button>
+          <button id="load-preset-btn">Use saved team names</button>
         </div>
-        <button id="start-game-btn" class="primary big">Start Game</button>
+        <p><label><input type="checkbox" id="auto-open"> Open buzzers automatically when a clue appears</label></p>
+        <p>Each new game has one randomly placed Daily Double: correct +2×, wrong −2×. No wagers.</p>
+        <button id="start-game-btn" class="primary big">Save Teams &amp; Play</button>
       </div>
     </div>
   </div>
 
   <div class="layout">
     <aside class="sidebar">
+      <section class="panel">
+        <button id="undo-btn">Undo</button>
+        <p id="save-status" role="status"></p>
+        <label><input id="mute-sound" type="checkbox"> Mute server sounds</label>
+        <button id="test-sound">Test sound</button>
+      </section>
       <section class="panel">
         <h2>Category Intro</h2>
         <div class="row">
@@ -59,7 +74,9 @@
         <div id="sidebar-answer"></div>
         <div class="row question-controls">
           <button id="reveal-answer-btn">Reveal Answer</button>
-          <button id="close-question-btn">Close Question</button>
+          <button id="close-question-btn">Finish Clue</button>
+          <button id="cancel-question-btn">Return Clue to Board</button>
+          <button id="open-buzzers-btn" class="primary">Open Buzzers</button>
           <button id="reset-buzzer-btn">Reset Buzzer</button>
         </div>
       </section>
@@ -78,6 +95,7 @@
     </main>
   </div>
 
+  <script src="/shared/ui.js"></script>
   <script src="/shared/ws-client.js"></script>
   <script src="host.js"></script>
 </body>
