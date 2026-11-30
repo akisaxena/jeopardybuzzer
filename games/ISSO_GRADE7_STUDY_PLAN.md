@@ -1,7 +1,6 @@
-# Arya's ISSO Grade 7 Study Plan (30 Nov 2026 → mid-January 2027)
+# Arya's ISSO Grade 7 Study Plan (30 Nov 2026 → exam on Tue 19 January 2027)
 
-**Confirm the exact exam date with the school** (SOF lets schools pick a date).
-This plan assumes the exam is around 14–16 January and has ~5 sessions a week of 40–45 minutes.
+The exam is on **Tuesday 19 January 2027**. The plan uses ~5 sessions a week of 40–45 minutes.
 
 ## What the exam rewards (from the 2025 paper in the workbook + SOF/MTG guides)
 
@@ -91,12 +90,12 @@ Edit it there if dates or the order change.
 | 4 | 21 – 27 Dec | Government & Constitution (Ch 10–11) + Class 6 civics | 9, 13, 18 | Rescue: Wk 3 · holiday family game night with any 2 played boards |
 | 5 | 28 Dec – 3 Jan | Money, markets, infrastructure (Ch 12–14) | 10, 14, 15 | Rescue: Wk 4 · Board 16 (Class 6 geography) |
 | 6 | 4 – 10 Jan | **Exam mode** | 19 (past paper), 21 (Mock B) | Replay Board 20 with the timer · **full timed paper: the 2025 ISSO paper in the workbook (pp. 57–63), 60 min** · Rescue: everything still on the miss list |
-| Final days | 11 Jan → exam | Taper | none | 15–20 min/day of miss-list clues and 🧠 hooks only. A light day before the exam, and sleep. |
+| Final stretch | 11 – 18 Jan | Consolidate, then taper | none | 20–30 min/day of review rounds for everything due. Around 14 Jan, replay Mock B (Board 21) with the timer. From 16 Jan, only 15-minute review rounds and 🧠 hooks. 18 Jan is a light day with an early night. |
 
 **Checkpoint rule (after Board 20 and the full paper):** if a section scores under 70%,
 spend the next free session replaying that section's boards, only the 400–600 clues.
 `/progress` checks this for you ("Strength by section") and adds a "Strengthen" item to Next up.
-Change `examDate` in `plans/isso-grade7.json` once the school confirms the date.
+The exam date (19 Jan 2027) is set in `plans/isso-grade7.json` and drives the countdown on `/progress`.
 
 ## Board map (21 boards, 756 clues)
 

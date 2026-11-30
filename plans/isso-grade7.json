@@ -1,8 +1,8 @@
 {
   "id": "isso-grade7",
   "name": "Arya — ISSO Grade 7 plan",
-  "examDate": "2027-01-15",
-  "examDateNote": "Approximate: confirm the exact date with school.",
+  "examDate": "2027-01-19",
+  "examDateNote": "Confirmed exam date (Tuesday).",
   "sectionTarget": 70,
   "sections": {
     "History": ["isso-grade7-05", "isso-grade7-06", "isso-grade7-07", "isso-grade7-08", "isso-grade7-11", "isso-grade7-12", "isso-grade7-17", "isso-grade7-19"],
@@ -23,7 +23,7 @@
       "steps": ["isso-grade7-10", "isso-grade7-14", "isso-grade7-15", "isso-grade7-16"] },
     { "label": "Week 6", "start": "2027-01-04", "end": "2027-01-10", "focus": "Exam mode: past paper, Mock B, Mock A again with timer, full 2025 paper (workbook pp. 57–63, 60 min)",
       "steps": ["isso-grade7-19", "isso-grade7-21", { "game": "isso-grade7-20", "replay": true, "note": "replay with 30/60-second timer" }] },
-    { "label": "Final days", "start": "2027-01-11", "end": "2027-01-15", "focus": "Taper: review rounds of due clues only, 15–20 min a day. Light day before the exam.",
+    { "label": "Final stretch", "start": "2027-01-11", "end": "2027-01-18", "focus": "Review rounds of everything due (20–30 min a day). Around 14 Jan: replay Mock B with the timer. From 16 Jan: only 15-minute review rounds and 🧠 hooks. 18 Jan: light day and early night.",
       "steps": [] }
   ]
 }
