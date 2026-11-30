@@ -29,6 +29,63 @@ fetch('/api/bulbs').then((r) => r.json()).then((data) => {
 });
 
 let gamesList = [];
+const naturalOrder = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+
+// "ISSO Grade 7 — Board 3: Agriculture" → series "ISSO Grade 7", title "Board 3: Agriculture".
+function splitSeries(name) {
+  const at = name.indexOf(' — ');
+  return at > 0 ? { series: name.slice(0, at), title: name.slice(at + 3) } : { series: '', title: name };
+}
+
+function groupGames(games) {
+  const sorted = [...games].sort((a, b) => naturalOrder.compare(a.name, b.name));
+  const saved = sorted.filter((g) => g.hasSavedSession)
+    .sort((a, b) => String(b.savedAt || '').localeCompare(String(a.savedAt || '')));
+  const seriesCount = new Map();
+  sorted.forEach((g) => { const { series } = splitSeries(g.name); if (series) seriesCount.set(series, (seriesCount.get(series) || 0) + 1); });
+  const groups = new Map();
+  if (saved.length) groups.set('In progress', saved.map((g) => ({ game: g, label: g.name })));
+  for (const g of sorted) {
+    if (g.hasSavedSession) continue;
+    const { series, title } = splitSeries(g.name);
+    const isSeries = series && seriesCount.get(series) > 1;
+    const key = isSeries ? series : 'Other games';
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push({ game: g, label: isSeries ? title : g.name });
+  }
+  // Keep "In progress" first, series alphabetically, "Other games" last.
+  return [...groups.entries()].sort(([a], [b]) =>
+    (a === 'In progress' ? -1 : b === 'In progress' ? 1 : a === 'Other games' ? 1 : b === 'Other games' ? -1 : naturalOrder.compare(a, b)));
+}
+
+function savedSummary(g) {
+  const when = g.savedAt ? new Date(g.savedAt).toLocaleString() : '';
+  const scores = g.teams?.map((t) => `${t.name}: ${t.score}`).join(', ') || '';
+  return [when, scores].filter(Boolean).join(' · ');
+}
+
+function renderGamesList() {
+  const list = document.getElementById('games-list');
+  const query = document.getElementById('game-search').value.trim().toLowerCase();
+  const matches = (g) => !query || `${g.name} ${g.source}`.toLowerCase().includes(query);
+  const groups = groupGames(gamesList.filter(matches));
+  document.getElementById('games-count').textContent = query
+    ? `${groups.reduce((n, [, items]) => n + items.length, 0)} of ${gamesList.length}`
+    : `${gamesList.length} game${gamesList.length === 1 ? '' : 's'}`;
+  if (!groups.length) {
+    list.innerHTML = `<p class="games-empty">${gamesList.length ? 'No games match that search.' : 'No games found in the games folder.'}</p>`;
+    return;
+  }
+  list.innerHTML = groups.map(([name, items]) => `
+    <details class="game-group" open>
+      <summary>${escapeHtml(name)}<span class="group-count">${items.length}</span></summary>
+      ${items.map(({ game: g, label }) => `<button class="game-card" data-id="${escapeHtml(g.id)}" title="${escapeHtml(g.source)}">${escapeHtml(label)}${g.hasSavedSession ? ` <span class="saved-badge">saved</span><span class="card-sub">${escapeHtml(savedSummary(g))}</span>` : ''}</button>`).join('')}
+    </details>`).join('');
+  list.querySelectorAll('.game-card').forEach((btn) => {
+    btn.addEventListener('click', () => selectGame(btn.dataset.id));
+  });
+  highlightSelectedGame();
+}
 
 async function loadGamesList() {
   try {
@@ -38,14 +95,7 @@ async function loadGamesList() {
     if (!Array.isArray(data.games)) throw new Error('Server returned an invalid game list.');
     gamesList = data.games;
     renderLibraryStatus(data);
-    const list = document.getElementById('games-list');
-    list.innerHTML = gamesList.map((g) =>
-      `<button class="game-card" data-id="${escapeHtml(g.id)}">${escapeHtml(g.name)}<small>${escapeHtml(g.source)}</small>${g.hasSavedSession ? ` <span class="saved-badge">saved</span><small> ${escapeHtml(g.savedAt ? new Date(g.savedAt).toLocaleString() : '')} · ${escapeHtml(g.teams?.map(t => `${t.name}: ${t.score}`).join(', '))}</small>` : ''}</button>`
-    ).join('');
-    list.querySelectorAll('.game-card').forEach((btn) => {
-      btn.addEventListener('click', () => selectGame(btn.dataset.id));
-    });
-    highlightSelectedGame();
+    renderGamesList();
   } catch (error) {
     document.getElementById('games-list').textContent = `Could not load games: ${error.message}`;
   }
@@ -53,10 +103,54 @@ async function loadGamesList() {
 loadGamesList();
 document.getElementById('refresh-games').addEventListener('click', loadGamesList);
 
+const gameSearch = document.getElementById('game-search');
+gameSearch.addEventListener('input', renderGamesList);
+gameSearch.addEventListener('keydown', (event) => {
+  if (event.key === 'Enter') {
+    const first = document.querySelector('#games-list .game-card');
+    if (first) selectGame(first.dataset.id);
+  } else if (event.key === 'Escape') {
+    gameSearch.value = '';
+    renderGamesList();
+  }
+});
+
+// The overlay starts below the top bar so every page link stays reachable while choosing a game.
+function positionOverlay() {
+  document.getElementById('setup-overlay').style.top = `${document.querySelector('.topbar').offsetHeight}px`;
+}
+window.addEventListener('resize', positionOverlay);
+
+let joinUrl = '';
+fetch('/api/server-info').then((r) => r.json()).then((info) => {
+  joinUrl = info.buzzUrl || '';
+  document.getElementById('copy-join-btn').title = joinUrl ? `Copy ${joinUrl}` : 'Copy the player join link';
+}).catch(() => {});
+document.getElementById('copy-join-btn').addEventListener('click', async () => {
+  const btn = document.getElementById('copy-join-btn');
+  const url = joinUrl || new URL('/buzz', location.href).href;
+  let copied = false;
+  try { await navigator.clipboard.writeText(url); copied = true; } catch (_) {
+    // Clipboard API needs HTTPS or localhost; fall back to a hidden text field.
+    const field = Object.assign(document.createElement('textarea'), { value: url });
+    document.body.appendChild(field);
+    field.select();
+    try { copied = document.execCommand('copy'); } catch (_) {}
+    field.remove();
+  }
+  btn.textContent = copied ? 'Copied!' : url;
+  setTimeout(() => { btn.textContent = 'Copy player link'; }, copied ? 1500 : 6000);
+});
+
 function highlightSelectedGame() {
   document.querySelectorAll('.game-card').forEach((btn) => {
     btn.classList.toggle('selected', btn.dataset.id === selectedGameId);
   });
+  const game = gamesList.find((g) => g.id === selectedGameId);
+  const title = document.getElementById('detail-title');
+  title.hidden = !game;
+  title.textContent = game ? game.name : '';
+  document.getElementById('detail-empty').hidden = Boolean(game);
 }
 
 function selectGame(gameId) {
@@ -70,6 +164,8 @@ function selectGame(gameId) {
 
   showReviewOption(gameId);
   if (game && game.hasSavedSession) {
+    document.getElementById('resume-summary').textContent =
+      `This game has an in-progress session saved${savedSummary(game) ? ` (${savedSummary(game)})` : ''}. Continue where you left off, or start over?`;
     resumeBlock.style.display = 'block';
     teamBlock.style.display = 'none';
   } else {
@@ -78,6 +174,10 @@ function selectGame(gameId) {
     teamBlock.style.display = 'block';
     document.getElementById('teams-setup').innerHTML = '';
     loadTeamPreset();
+  }
+  // On narrow screens the setup sits below the list; bring it into view.
+  if (window.matchMedia?.('(max-width: 760px)').matches) {
+    document.querySelector('.game-detail').scrollIntoView?.({ behavior: 'smooth', block: 'start' });
   }
 }
 
@@ -182,7 +282,9 @@ document.getElementById('settings-btn').addEventListener('click', () => {
   }
   highlightSelectedGame();
   document.getElementById('auto-open').checked = currentState?.autoOpen || false;
-  loadGamesList();
+  loadGamesList().then(() => {
+    document.querySelector('.game-card.selected')?.scrollIntoView?.({ block: 'nearest' });
+  });
   render(currentState);
 });
 
@@ -214,6 +316,7 @@ function loadTeamPreset(preserveIds = false) {
 
 function render(state) {
   document.getElementById('setup-overlay').style.display = uiMode === 'setup' ? 'flex' : 'none';
+  if (uiMode === 'setup') positionOverlay();
   document.querySelector('.layout').style.display = uiMode === 'play' ? 'flex' : 'none';
   if (!state) return;
   document.getElementById('back-to-game').hidden = !state.game || !state.teams.length;

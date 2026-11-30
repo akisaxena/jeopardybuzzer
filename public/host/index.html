@@ -8,8 +8,14 @@
 <body>
   <header class="topbar">
     <h1>Jeopardy Host</h1>
-    <a href="/" style="color:white">Home</a>
-    <a href="/progress" target="_blank" rel="noopener" style="color:white">Study progress</a>
+    <nav class="quick-links" aria-label="All pages">
+      <a href="/" title="Home page">Home</a>
+      <a href="/board" target="_blank" rel="noopener" title="Open on the TV">TV board ↗</a>
+      <a href="/buzz" target="_blank" rel="noopener" title="Player buzzer page">Player buzzer ↗</a>
+      <a href="/editor" target="_blank" rel="noopener" title="Create or edit games">Game editor ↗</a>
+      <a href="/progress" target="_blank" rel="noopener" title="Study tracker and plan">Study progress ↗</a>
+      <button type="button" id="copy-join-btn" class="link-btn" title="Copy the player join link">Copy player link</button>
+    </nav>
     <div id="team-scores" class="scores-bar"></div>
     <button id="qr-toggle-btn" class="settings-btn" title="Show join QR codes on the board">Show QR Codes</button>
     <button id="settings-btn" class="settings-btn" title="Change game or teams">⚙ Game &amp; Teams</button>
@@ -17,40 +23,50 @@
 
   <div id="setup-overlay" class="overlay">
     <div class="overlay-panel">
-      <h2>Choose a Game</h2>
-      <p><a href="/editor" target="_blank">Edit games</a> · <a href="/board" target="_blank">Open TV board</a></p>
-      <button id="refresh-games">Refresh games folder</button>
-      <p id="library-status" role="status"></p>
-      <ul id="library-issues" aria-label="Game files that could not be loaded"></ul>
-      <div id="games-list" class="games-list"></div>
-      <button id="back-to-game">Back to current game</button>
-
-      <div id="review-block" style="display:none;">
-        <h2>Review Round</h2>
-        <p id="review-summary"></p>
-        <button id="review-round-btn">Play review round</button>
-      </div>
-
-      <div id="resume-block" style="display:none;">
-        <h2>Saved Progress Found</h2>
-        <p>This game has an in-progress session saved. Continue where you left off, or start over?</p>
-        <div class="row">
-          <button id="resume-game-btn" class="primary">Resume Saved Game</button>
-          <button id="start-fresh-btn">Start New Game</button>
+      <section class="picker" aria-label="Game library">
+        <div class="picker-head">
+          <h2>Choose a Game</h2>
+          <span id="games-count" class="games-count"></span>
+          <button id="refresh-games" class="small" title="Rescan the games folder">↻ Refresh</button>
         </div>
-      </div>
+        <input type="search" id="game-search" placeholder="Search games… (Enter picks the first match)" aria-label="Search games" autocomplete="off" />
+        <p id="library-status" role="status"></p>
+        <ul id="library-issues" aria-label="Game files that could not be loaded"></ul>
+        <div id="games-list" class="games-list"></div>
+        <button id="back-to-game">← Back to current game</button>
+      </section>
 
-      <div id="team-setup-block" style="display:none;">
-        <h2>Teams</h2>
-        <div id="teams-setup"></div>
-        <div class="row">
-          <button id="add-team-btn">Add Team</button>
-          <button id="load-preset-btn">Use saved team names</button>
+      <section class="game-detail" aria-live="polite">
+        <p id="detail-empty" class="detail-empty">Pick a game from the list to set up teams and play.</p>
+        <h3 id="detail-title" class="detail-title" hidden></h3>
+
+        <div id="review-block" style="display:none;">
+          <h2>Review Round</h2>
+          <p id="review-summary"></p>
+          <button id="review-round-btn">Play review round</button>
         </div>
-        <p><label><input type="checkbox" id="auto-open"> Open buzzers automatically when a clue appears</label></p>
-        <p>Each new game has one randomly placed Daily Double: correct +2×, wrong −2×. No wagers.</p>
-        <button id="start-game-btn" class="primary big">Save Teams &amp; Play</button>
-      </div>
+
+        <div id="resume-block" style="display:none;">
+          <h2>Saved Progress Found</h2>
+          <p id="resume-summary">This game has an in-progress session saved. Continue where you left off, or start over?</p>
+          <div class="row">
+            <button id="resume-game-btn" class="primary">Resume Saved Game</button>
+            <button id="start-fresh-btn">Start New Game</button>
+          </div>
+        </div>
+
+        <div id="team-setup-block" style="display:none;">
+          <h2>Teams</h2>
+          <div id="teams-setup"></div>
+          <div class="row">
+            <button id="add-team-btn">Add Team</button>
+            <button id="load-preset-btn">Use saved team names</button>
+          </div>
+          <p><label><input type="checkbox" id="auto-open"> Open buzzers automatically when a clue appears</label></p>
+          <p class="hint">Each new game has one randomly placed Daily Double: correct +2×, wrong −2×. No wagers.</p>
+          <button id="start-game-btn" class="primary big">Save Teams &amp; Play</button>
+        </div>
+      </section>
     </div>
   </div>
 

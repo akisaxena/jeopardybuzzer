@@ -77,7 +77,9 @@ function scanGames() {
     }
   }
   visit('');
-  games.sort((a, b) => a.name.localeCompare(b.name) || a.source.localeCompare(b.source));
+  // Natural order, so "Board 2" comes before "Board 10" and "-02" before "-11".
+  const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+  games.sort((a, b) => collator.compare(a.name, b.name) || collator.compare(a.source, b.source));
   return { games, issues, directory: path.resolve(GAMES_DIR) };
 }
 

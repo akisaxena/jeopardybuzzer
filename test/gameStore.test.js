@@ -119,3 +119,8 @@ test('location IDs cannot escape the games directory', () => {
   assert.throws(() => store.readGame('../secret'), /Invalid game ID/);
   assert.throws(() => store.readGame('~source~garbage'), /Invalid game ID/);
 });
+
+test('sorts games in natural number order, not string order', () => {
+  ['Board 10', 'Board 2', 'Board 1', 'board 11', 'Another'].forEach((name, i) => put(`g${i}.json`, { ...game, name }));
+  assert.deepEqual(store.scanGames().games.map(g => g.name), ['Another', 'Board 1', 'Board 2', 'Board 10', 'board 11']);
+});
