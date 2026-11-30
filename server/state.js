@@ -4,6 +4,7 @@ const { readGame } = require('./gameStore');
 const { randomUUID, randomInt } = require('crypto');
 
 let bulbs = [];
+let resetSoundPlaying = false;
 
 function loadBulbs(bulbList) {
   bulbs = bulbList;
@@ -223,6 +224,7 @@ function buzz(teamId) {
 
   state.buzzWinner = teamId;
   state.currentQuestion.frozenAt = Date.now();
+  sound.stopWaitingMusic();
   const team = state.teams.find((t) => t.id === teamId);
   if (team) {
     const bulb = getBulb(team.bulbId);
@@ -299,7 +301,15 @@ function closeQuestion() {
 }
 
 function resetBuzzer() {
+  const hadWinner = Boolean(state.buzzWinner);
   state.buzzWinner = null;
+  if (hadWinner && !state.soundMuted) {
+    resetSoundPlaying = true;
+    sound.play('reset', () => {
+      resetSoundPlaying = false;
+      syncWaitingMusic();
+    });
+  }
   if (state.phase === 'question' && state.currentQuestion) delete state.currentQuestion.frozenAt;
   state.teams.forEach((team) => {
     const bulb = getBulb(team.bulbId);
@@ -350,6 +360,16 @@ function cancelQuestion() {
   return resetBuzzer();
 }
 
+// Thinking music loops while buzzers are open and some team can still try.
+// Called after every host/player action, so it follows undo, resume and mute too.
+function syncWaitingMusic() {
+  const shouldPlay = !state.soundMuted && !resetSoundPlaying && state.phase === 'question' &&
+    Boolean(state.currentQuestion) && state.buzzOpen && !state.buzzWinner &&
+    state.answeredBy.length < state.teams.length;
+  if (shouldPlay) sound.startWaitingMusic();
+  else sound.stopWaitingMusic();
+}
+
 function openBuzzers() {
   if (state.phase !== 'question' || state.buzzWinner) return state;
   state.buzzOpen = true;
@@ -377,5 +397,5 @@ module.exports = {
   markCorrect, markWrong, revealAnswer, closeQuestion, resetBuzzer, getCurrentQuestion,
   toggleQr, adjustScore, restoreState, isBoardComplete,
   undo, cancelQuestion, openBuzzers, setAutoOpen, setSoundMuted, testSound,
-  flagForReview, clueKey
+  flagForReview, clueKey, syncWaitingMusic
 };

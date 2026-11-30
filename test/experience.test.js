@@ -20,6 +20,7 @@ test('home game workflow across host, TV, two phones, editor and saved sessions'
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'jeopardy-test-'));
   process.env.GAMES_DIR = path.join(temp, 'games');
   process.env.STATE_DIR = path.join(temp, 'state');
+  process.env.SOUNDS_DIR = path.join(temp, 'no-sounds'); // keep test runs silent
   process.env.PORT = '0';
   const { server } = require('../server/index');
   const state = require('../server/state');

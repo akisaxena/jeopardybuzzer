@@ -134,6 +134,7 @@ function handleMessage(ws, msg, wss) {
     default:
       return;
   }
+  state.syncWaitingMusic();
   persistOrCleanup();
   broadcast(wss);
 }
