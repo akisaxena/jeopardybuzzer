@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-14",
+  "name": "ISSO Grade 7 — Board 14: Deep Dive: Money, Banks & Markets",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Money Around the World",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Tevau, coils of bright red feathers, were used as money on these Pacific islands.",
+          "answer": "What are the Solomon Islands? 🪶\n\n💡 Tevau feather money was made from tiny red bird feathers. The book's analogy pairs Tevau with the Solomon Islands. 🧠 'Feathers for Solomon.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Tevau : Solomon Islands :: copper Tajadero (axe-shaped money) : ______",
+          "answer": "What is Central Mexico? 🪓\n\n💡 Axe-shaped copper pieces were used as money in ancient Mexico. 🧠 Tajadero = Mexican copper axe-money.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Cowrie shells, once used as money in India, come from these sea creatures.",
+          "answer": "What are sea snails (cowries)? 🐚\n\n💡 Cowries were small, durable and hard to fake, which is good for money. 🧠 Cowrie = shell coin.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Barter still happens today at the Junbeel Mela in this state.",
+          "answer": "What is Assam? 🔄\n\n💡 At the Junbeel Mela, hill tribes swap goods with plains people without money. 🧠 Junbeel = barter fair.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Modern Indian coins are made largely of this metal (in alloys like stainless steel).",
+          "answer": "What is iron? 🪙\n\n💡 Old coins used silver and copper alloys. Today's coins are mostly ferritic stainless steel (iron-based). The book says 'all of these' are correct. 🧠 Steel is mostly iron.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Good money should be (A) easy to carry and (B) easy to split into smaller parts. Name these two properties.",
+          "answer": "What are portability and divisibility? 👜\n\n💡 Money also needs durability and acceptability. 🧠 Portable = pocket-able; divisible = can make change.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Banking Basics",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A bank's two main jobs.",
+          "answer": "What are accepting deposits and giving loans? 🏦\n\n💡 Banks use savers' deposits to lend to borrowers and earn the difference in interest. 🧠 Take in, lend out.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The extra money a bank pays you for keeping savings with it.",
+          "answer": "What is interest? 💹\n\n💡 Interest is a reward for saving, and a cost for borrowing. 🧠 Save → earn interest; borrow → pay interest.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This account suits businesses with many daily transactions but usually pays no interest.",
+          "answer": "What is a current account? 🔁\n\n💡 'Current' = money constantly flowing in and out. 🧠 Current like a river, so no time to grow interest.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Money locked in for a fixed time to earn higher interest.",
+          "answer": "What is a fixed deposit (FD)? 🔒\n\n💡 FDs pay more interest because you can't withdraw freely. 🧠 Fixed = frozen for a time.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The post office's Sukanya Samriddhi scheme is a savings scheme for this group.",
+          "answer": "What is the girl child? 👧\n\n💡 Post offices offer NSC, Kisan Vikas Patra and Sukanya Samriddhi, so the answer is 'all of these'. 🧠 Sukanya = good daughter.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: RBI statements: (i) Set up in 1935 (ii) Fixes benchmark interest rates (iii) Stayed private until 1951. Which are correct?",
+          "answer": "What is (i) and (ii) only? ✅\n\n💡 The RBI was nationalised in 1949, not 1951. 🧠 RBI: born '35, nationalised '49.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Digital & Share Money",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Digital money is called this form of money, because you can't touch or feel it.",
+          "answer": "What is intangible? 📲\n\n💡 Coins and notes are tangible, while UPI or bank balances are intangible. 🧠 In-tangible = not touchable.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This regulator watches over India's stock markets.",
+          "answer": "What is SEBI (Securities and Exchange Board of India)? 🔍\n\n💡 SEBI protects investors. The RBI handles currency and banks. 🧠 SEBI = Shares; RBI = Rupees.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The Bombay Stock Exchange was established in this year, making it Asia's oldest.",
+          "answer": "What is 1875? 📈\n\n💡 The BSE began in 1875, the same year as the IMD! 🧠 1875: weather office AND stock exchange.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A collection of shares is called this.",
+          "answer": "What is a stock? 📊\n\n💡 Shares = units of ownership, stock = your total holding. 🧠 Stock = stack of shares.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What does ATM stand for?",
+          "answer": "What is Automated Teller Machine? 🏧\n\n💡 A 'teller' is a bank cashier, and an ATM is a robot teller. 🧠 Automated Teller.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: ₹5,000 is deposited at 5% simple interest per year for 2 years. What is the final amount?",
+          "answer": "What is ₹5,500? 🧮\n\n💡 Interest each year = 5% of 5,000 = ₹250, so 2 years = ₹500, and 5,000 + 500 = ₹5,500. 🧠 Find 1% (₹50), ×5 = ₹250 a year.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Market Players",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The person who buys goods for their own use.",
+          "answer": "What is a consumer? 🛍️\n\n💡 Consumers are at the end of the chain. They don't always buy in bulk (a trap in the book). 🧠 Consumer = consumes.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Buys in bulk from manufacturers and sells in large quantities to retailers.",
+          "answer": "What is a wholesaler? 📦\n\n💡 Wholesale = whole lots. 🧠 Wholesaler = big boxes, low price per piece.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Someone who sells goods to other countries.",
+          "answer": "What is an exporter? 🚢\n\n💡 EX-port = goods go OUT. IM-port = goods come IN. 🧠 Exit = export.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A large warehouse for storing goods is a godown. What special storage is used for perishable goods like fruit?",
+          "answer": "What is cold storage? 🧊\n\n💡 Cold storage keeps perishables fresh longer and reduces waste. 🧠 Perishable → keep it cold.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Match: Manufacturer, Exporter, Importer, Wholesaler ↔ makes goods; sells abroad; buys from abroad; sells in bulk at low prices.",
+          "answer": "What is Manufacturer–makes, Exporter–sells abroad, Importer–buys from abroad, Wholesaler–bulk? 🧩\n\n💡 Read the prefix: manu = hand-made, ex = out, im = in, whole = bulk. 🧠 The word gives the job away.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Order the online-shopping steps: consumer orders; manufacturer sends bulk stock to the aggregator's warehouse; aggregator packs; aggregator delivers.",
+          "answer": "What is: manufacturer → warehouse → consumer orders → packing → delivery? 📦\n\n💡 The stock sits in the warehouse BEFORE you click 'buy'. That's how delivery can be fast. 🧠 Stock first, click second.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Kinds of Markets",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A market where buying and selling happen within a country's borders.",
+          "answer": "What is a domestic market? 🏠\n\n💡 Domestic = home. International markets are across borders. 🧠 Domestic = desh ke andar (inside the country).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which is a PHYSICAL market: an online app, a mall, a website, an online class platform?",
+          "answer": "What is a mall? 🏬\n\n💡 A physical market is a real place you can walk into. The rest are online. 🧠 Physical = you can visit it.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Bargaining is common in this kind of market.",
+          "answer": "What are informal markets (weekly haats, street markets)? 🗣️\n\n💡 In haats and street markets prices aren't fixed, so you can bargain. Malls have fixed price tags. 🧠 Haat = haggle.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Erode's huge twice-weekly cloth market is in this state.",
+          "answer": "What is Tamil Nadu? 🧵\n\n💡 This came up in the 2025 ISSO paper. Erode is a major textile hub in Tamil Nadu. 🧠 Erode → TN cloth.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Statement 1: Markets have ONLY economic importance. Statement 2: Markets connect people and build social relationships. Which option?",
+          "answer": "What is 'Statement 1 false, Statement 2 true'? 🤝\n\n💡 Markets are also social places for meeting, exchanging ideas and traditions. 'Only' makes S1 false. 🧠 Markets = money + meeting.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: True/False. (i) Online shopping is not a market (ii) Bargaining is common in informal markets (iii) The main role of economic activity is social activity (iv) Markets work through buyers' demand and sellers' supply",
+          "answer": "What is F, T, F, T? ✅\n\n💡 Online shopping IS a market, and the main role of economic activity is economic. 🧠 Demand + supply = how markets run.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Trade Map (HOTS)",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Buying, selling or exchanging goods and services between people or countries.",
+          "answer": "What is trade? 🌐\n\n💡 Trade can be domestic or international (exports and imports). 🧠 Trade = exchange.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "India imports most of its crude petroleum from this region.",
+          "answer": "What is West Asia? 🛢️\n\n💡 Oil-rich Gulf countries supply much of India's crude oil. 🧠 Oil = Gulf = West Asia.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "India imports most of its vegetable (palm) oil from this region.",
+          "answer": "What is Southeast Asia (Indonesia, Malaysia)? 🌴\n\n💡 Indonesia and Malaysia are the world's top palm oil producers. 🧠 Palm trees in Southeast Asia.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "In the book's matching, India's main export of pharmaceuticals (medicines) goes to this region.",
+          "answer": "What is Africa? 💊\n\n💡 India is called the 'pharmacy of the world', and affordable Indian medicines are big in Africa. 🧠 Pharma → Africa.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "In the book's matching, engineering goods like food-processing machinery and boilers mostly go to this region.",
+          "answer": "What is Europe? ⚙️\n\n💡 The book's matching: South America – chemicals, Europe – engineering goods, West Asia – refined petroleum, Africa – pharmaceuticals. 🧠 'Chemicals, Engines, Refined, Remedies' = S America, Europe, W Asia, Africa.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: How many are correctly matched (India's imports)? Diamonds – Africa; Copper ores – South America; Vegetable oils – West Asia; Crude petroleum – Southeast Asia.",
+          "answer": "What is 2? 🔢\n\n💡 Diamonds–Africa and copper–South America are right. Vegetable oils come from SOUTHEAST Asia and crude oil from WEST Asia, so those two are swapped. 🧠 Spot the swap.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

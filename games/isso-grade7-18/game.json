@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-18",
+  "name": "ISSO Grade 7 — Board 18: Foundations: Governance, Work & Media (Class 6 & Past-Paper)",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Rural Local Government",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Name the three tiers of Panchayati Raj, from village to district.",
+          "answer": "What are Gram Panchayat → Panchayat Samiti (block) → Zila Parishad (district)? 🏘️\n\n💡 The 73rd Amendment (1992) made this three-tier system constitutional. 🧠 Village → Block → District.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The elected head of the Gram Panchayat.",
+          "answer": "Who is the Sarpanch (Pradhan)? 🧑‍🌾\n\n💡 The Sarpanch is directly elected by villagers. 🧠 Sar = head.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This body is made up of ALL adult voters of a village.",
+          "answer": "What is the Gram Sabha? 🙋\n\n💡 The Gram Sabha meets to approve plans and question the Panchayat. 🧠 Sabha = everyone gathers.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "This GOVERNMENT-APPOINTED official calls Gram Panchayat meetings and keeps records.",
+          "answer": "Who is the Panchayat Secretary? 🗂️\n\n💡 The Secretary is appointed, not elected. 2025 ISSO answer: B. 🧠 Secretary = records keeper.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The village official who keeps land records.",
+          "answer": "Who is the Patwari (Lekhpal)? 📐\n\n💡 The Patwari measures land and keeps ownership records. 🧠 Patwari = land paperwork.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which official is ELECTED: Sarpanch, Panchayat Secretary, Patwari, Collector?",
+          "answer": "Who is the Sarpanch? 🗳️\n\n💡 The other three are appointed government officials. 🧠 Elected by people vs appointed by government.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Urban Local Government",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A big city like Mumbai or Delhi is run by this local body.",
+          "answer": "What is a Municipal Corporation? 🏙️\n\n💡 Smaller towns have Municipal Councils, and areas changing from rural to urban have Nagar Panchayats. 🧠 Big city = Corporation.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The elected head of a Municipal Corporation.",
+          "answer": "Who is the Mayor? 🎖️\n\n💡 The Mayor is the city's first citizen. 🧠 Mayor = city's head.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A city is divided into wards. Each elects one of these.",
+          "answer": "What is a ward councillor (corporator)? 📍\n\n💡 Councillors raise their ward's problems: water, garbage, roads. 🧠 Ward → councillor.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The appointed administrative head (often an IAS officer) of a Municipal Corporation.",
+          "answer": "Who is the Municipal Commissioner? 🧑‍💼\n\n💡 The Commissioner carries out decisions. Councillors and the Mayor decide. 🧠 Elected decide, appointed implement.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Urban local bodies got constitutional status through this amendment.",
+          "answer": "What is the 74th Amendment (1992)? 📜\n\n💡 73rd = Panchayats (rural), 74th = Municipalities (urban). 🧠 73 village, 74 city.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. Large city, smaller town, area changing from rural to urban ↔ Municipal Corporation, Municipal Council, Nagar Panchayat.",
+          "answer": "What is: large city–Corporation, smaller town–Council, transitional area–Nagar Panchayat? 🧩\n\n💡 Size decides the type of urban body. 🧠 Big → medium → small.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Elections & Majority",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Lok Sabha and state assembly elections are normally held every ___ years.",
+          "answer": "What is 5? 🗓️\n\n💡 Fixed terms keep governments accountable. 🧠 Five-year check-up for governments.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This body conducts elections in India.",
+          "answer": "What is the Election Commission of India? 🗳️\n\n💡 It is an independent constitutional body set up in 1950. 🧠 ECI = election referee.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The minimum voting age in India.",
+          "answer": "What is 18 years? 🎂\n\n💡 It was lowered from 21 to 18 by the 61st Amendment (1988). This is universal adult franchise. 🧠 18 = adult = vote.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Every adult citizen gets the right to vote, regardless of wealth, caste, religion or gender. What is this called?",
+          "answer": "What is universal adult franchise? ✋\n\n💡 India gave this right from the very first election in 1951–52. 🧠 Universal = everyone.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "An assembly has 68 seats. What is the minimum a party needs for a majority?",
+          "answer": "What is 35? 🔢\n\n💡 Majority = more than half: 68 ÷ 2 = 34, so 34 + 1 = 35. This was in the 2025 ISSO paper (Himachal 2017). 🧠 Half + one.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: The Lok Sabha has 543 elected seats. What is the majority mark?",
+          "answer": "What is 272? 🏛️\n\n💡 543 ÷ 2 = 271.5, so you need 272 (more than half). 🧠 For odd totals, round half up.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Value of Work",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Activities done to earn money or income.",
+          "answer": "What are economic activities? 💼\n\n💡 Examples: a farmer selling grain, a teacher's salary. 🧠 Economic = earn.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Activities done out of love, care or duty, without payment, like cooking for family.",
+          "answer": "What are non-economic activities? ❤️\n\n💡 They're unpaid but very valuable: caring, volunteering, household work. 🧠 Non-economic ≠ not important!",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Selfless service without expecting anything in return, like serving at a langar.",
+          "answer": "What is seva? 🍲\n\n💡 Seva is valued across Indian traditions. 🧠 Seva = serve with no reward.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The burden of unpaid housework and childcare often falls on this group, affecting their education and jobs.",
+          "answer": "Who are women and girls? 👩‍👧\n\n💡 Unequal sharing of housework limits women's opportunities. 🧠 Share the chores = share the chances.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Crèches at workplaces help in these two ways.",
+          "answer": "What are: more women can work outside, and more girls can attend school? 🧸\n\n💡 Childcare frees mothers and elder sisters. 🧠 Crèche = care for little ones.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which is INCORRECT? (A) The Constitution forbids discrimination based on sex (B) Housework burdens women and girls (C) The government believes housework is a private matter and won't get involved (D) Crèches help women work",
+          "answer": "What is (C)? ⚖️\n\n💡 The government supports equal sharing of domestic work for gender equality. 2025 ISSO answer: C. 🧠 Equality reaches inside the home too.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Economic Activities",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Farming, fishing, mining and raising livestock are this type of activity.",
+          "answer": "What are primary activities? 🐄\n\n💡 Primary activities take resources directly from nature. 2025 ISSO answer: raising livestock. 🧠 Primary = straight from nature.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Turning raw materials into products, like cotton into cloth.",
+          "answer": "What are secondary activities (manufacturing)? 🏭\n\n💡 Secondary activities add value by processing. 🧠 Secondary = second step: making things.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Services like transport, banking, teaching and healthcare.",
+          "answer": "What are tertiary activities (services)? 🚌\n\n💡 Tertiary activities support the other two. Indian Railways is a government-run service. 🧠 Tertiary = third: serving.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Classify: a fisherman, a car factory, a bank clerk.",
+          "answer": "What are primary, secondary and tertiary? 🔢\n\n💡 From nature → making → serving. 🧠 Catch → Build → Help.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A sugarcane farmer, a sugar mill, a sweet-shop owner: name their sectors in order.",
+          "answer": "What are primary → secondary → tertiary? 🍬\n\n💡 This shows how the three sectors depend on each other. 🧠 Grow → process → sell.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: If the monsoon fails badly, which sector is hit FIRST, and why do the others suffer too?",
+          "answer": "What is the primary sector (farming), and then the others because they depend on its output and income? 🌧️\n\n💡 Less harvest → less for mills to process → less to sell and transport. 🧠 Sectors are linked like a chain.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Media & Equality",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A live TV or radio programme transmitted widely.",
+          "answer": "What is a broadcast? 📺\n\n💡 Broad + cast = sending widely. 2025 ISSO answer: C. 🧠 Broadcast = cast it broadly.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Statement 1: Mass media needs a lot of money. Statement 2: It has high costs for technology, quality and many staff. Which option?",
+          "answer": "What is 'both true, and Statement 2 explains Statement 1'? 🎥\n\n💡 The costs (S2) are the reason media needs money (S1). 2025 ISSO answer: A. 🧠 'Because' fits, so choose A.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This Article of the Constitution abolishes untouchability.",
+          "answer": "What is Article 17? 🚫\n\n💡 Article 17 forbids untouchability in any form. Article 15 bans discrimination by religion, race, caste, sex or place of birth. 🧠 17 = untouchability ended.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Forcefully breaking a law or openly showing disrespect for a rule is called this.",
+          "answer": "What is a violation? ⚠️\n\n💡 2025 ISSO answer: A (violation). 🧠 Violate = break the rule.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which is a government-run service: a private school, a local market, Indian Railways, a shopping mall?",
+          "answer": "What is Indian Railways? 🚆\n\n💡 Indian Railways is owned and run by the Government of India. 🧠 Railways = public service.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Equality provisions: (i) everyone is equal before the law (ii) no discrimination by religion, race, caste, birthplace or sex (iii) access to all public places (iv) untouchability is abolished. Which are in the Constitution?",
+          "answer": "What is all four? ✅\n\n💡 2025 ISSO answer: D (all). 🧠 Equality = law, no discrimination, public places, untouchability gone.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

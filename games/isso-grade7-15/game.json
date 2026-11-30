@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-15",
+  "name": "ISSO Grade 7 — Board 15: Deep Dive: Infrastructure – Lifeline of India",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Roads & Bridges",
+      "questions": [
+        {
+          "value": 100,
+          "question": "India's longest national highway, running from Srinagar to Kanyakumari.",
+          "answer": "What is NH44? 🛣️\n\n💡 NH44 is about 4,000 km long and runs north to south. 🧠 '44 runs top to toe.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "India's huge umbrella road-development programme under the Ministry of Road Transport and Highways.",
+          "answer": "What is the Bharatmala Pariyojana? 🗺️\n\n💡 Bharatmala ('garland of India') builds highways, economic corridors and border roads. Both statements in the book are correct. 🧠 Mala = garland of roads.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "India's road network ranks this in the world (after the USA).",
+          "answer": "What is second? 🥈\n\n💡 India is 2nd after the USA, not after China. 🧠 USA 1, India 2.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "India's longest sea bridge, Atal Setu, links Mumbai to this area.",
+          "answer": "What is Navi Mumbai? 🌉\n\n💡 Atal Setu (Mumbai Trans Harbour Link, about 21.8 km) crosses Mumbai harbour. 🧠 Atal Setu = sea bridge, Mumbai.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Dhola–Sadiya Bridge : Assam :: ______ : Meghalaya",
+          "answer": "What is the living root bridge? 🌳\n\n💡 Each bridge is paired with its state. Khasi and Jaintia people grow living root bridges from rubber-tree roots. 🧠 Steel in Assam, roots in Meghalaya.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Dhola–Sadiya Bridge: (i) connects Assam and Arunachal Pradesh (ii) crosses the Lohit River (iii) is also called Bhupen Hazarika Setu. Which are correct?",
+          "answer": "What is all three? ✅\n\n💡 Every statement is true. It's about 9.15 km long. 🧠 Assam–Arunachal, Lohit, Bhupen Hazarika.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Railways",
+      "questions": [
+        {
+          "value": 100,
+          "question": "India's first passenger train (1853) ran between Bombay (Bori Bunder) and this town.",
+          "answer": "What is Thane? 🚂\n\n💡 On 16 April 1853 it covered about 34 km. 🧠 1853: Bombay to Thane.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Indian Railways is the ___-largest railway system in the world.",
+          "answer": "What is fourth? 🌍\n\n💡 After the USA, China and Russia. 🧠 Railways 4th, roads 2nd.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Indian Railways had about this many employees in 2024.",
+          "answer": "What is about 1.21 million? 👷\n\n💡 It's one of India's largest employers: engineers, ticket checkers, staff and more. 🧠 1-2-1 million.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "India's semi-high-speed train, launched in 2019.",
+          "answer": "What is the Vande Bharat Express? 🚄\n\n💡 Vande Bharat is India's first indigenous semi-high-speed train, made at ICF Chennai. 🧠 2019 = Vande Bharat.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Konkan Railway runs along this coast.",
+          "answer": "What is the western coast (Maharashtra–Goa–Karnataka)? 🌴\n\n💡 It's an engineering marvel with many tunnels and bridges through the Western Ghats. 🧠 Konkan = west coast.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which are correct? (i) Indian Railways is the 4th-largest railway system (ii) Air transport is the fastest (iii) India's road network is 2nd largest after China",
+          "answer": "What is (i) and (ii) only? ✅\n\n💡 India is 2nd after the USA, not China. 🧠 One country swapped makes the whole statement false.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Ports & Power",
+      "questions": [
+        {
+          "value": 100,
+          "question": "TEU, used to measure container shipping, stands for this.",
+          "answer": "What is Twenty-foot Equivalent Unit? 📦\n\n💡 1 TEU = one standard 20-foot shipping container (about 33 m³). 🧠 T-E-U = Twenty-foot.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Visakhapatnam Port is in this state.",
+          "answer": "What is Andhra Pradesh? ⚓\n\n💡 'Vizag' is a natural deep-water harbour on the east coast. 🧠 Vizag = AP.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Kandla Port in Gujarat has been renamed this.",
+          "answer": "What is Deendayal Port? 🏷️\n\n💡 Deendayal (Kandla) Port is a major port in the Gulf of Kutch. 🧠 Kandla → Deendayal.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Bhakra Nangal Dam is built on this river.",
+          "answer": "What is the Sutlej? 💧\n\n💡 Bhakra Dam (in Himachal Pradesh) provides irrigation and hydroelectric power. 🧠 Bhakra = Sutlej = HP.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "TEU: (i) 1 TEU ≈ 33 m³ of cargo space (ii) TEU is used to calculate shipping schedules (iii) 1 TEU = a 20-foot container (iv) TEU measures container capacity and port activity. Which are correct?",
+          "answer": "What is (i), (iii) and (iv)? ✅\n\n💡 TEU is a unit of SIZE or CAPACITY, not time. 🧠 TEU measures 'how much', not 'when'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. Bhakra Nangal Dam, Visakhapatnam Port, Muppandal Wind Farm ↔ Himachal Pradesh, Andhra Pradesh, Tamil Nadu.",
+          "answer": "What is Bhakra–HP, Visakhapatnam–AP, Muppandal–TN? 🧩\n\n💡 Muppandal near Kanyakumari is one of India's biggest wind farms. 🧠 Water power (HP), sea port (AP), wind power (TN).",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Airports",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Kushok Bakula Rimpochee Airport is in this place.",
+          "answer": "What is Leh (Ladakh)? ✈️\n\n💡 It's one of the world's highest commercial airports. The book's 'incorrect match' trap puts it in the wrong place. 🧠 Kushok Bakula = Leh.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Kempegowda International Airport, with bamboo structures and green 'garden city' design, serves this city.",
+          "answer": "What is Bengaluru? 🎋\n\n💡 Terminal 2 is called a 'terminal in a garden'. 🧠 Garden city airport = Bengaluru.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Rajiv Gandhi International Airport is in this state.",
+          "answer": "What is Telangana (Hyderabad)? 🛫\n\n💡 A map question in the book asks you to locate it. 🧠 RGIA = Hyderabad.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Swami Vivekananda Airport serves this city.",
+          "answer": "What is Raipur (Chhattisgarh)? 🛬\n\n💡 Raipur is Chhattisgarh's capital. Don't confuse it with other Vivekananda landmarks. 🧠 Vivekananda Airport = Raipur.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "India ranks ___ in the world for domestic air traffic.",
+          "answer": "What is third? 🥉\n\n💡 About 376 million passengers in 2024–25, after the USA and China. 🧠 Air = 3rd, roads = 2nd, rail = 4th.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which are correctly matched? Kandla Airport–Gujarat; Maharana Pratap Airport–Rajasthan; Pakyong Airport–Sikkim; Pantnagar Airport–Uttarakhand; Tezu Airport–Arunachal Pradesh.",
+          "answer": "What is all five? ✅\n\n💡 All are correct. Maharana Pratap Airport is in Udaipur, and Pakyong is near Gangtok. 🧠 Sometimes every option is right!",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Communication Through Time",
+      "questions": [
+        {
+          "value": 100,
+          "question": "India's first printed newspaper (1780), started by James Augustus Hicky.",
+          "answer": "What is the Bengal Gazette (Hicky's Bengal Gazette)? 📰\n\n💡 It was printed in Calcutta in 1780. 🧠 '1780 Bengal'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Alexander Graham Bell invented the telephone in this year.",
+          "answer": "What is 1876? ☎️\n\n💡 It was 1876, not 1907 (the book's trap). Television came in the 1920s. 🧠 1876 = 'hello' year.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Samuel Morse sent the first telegraph message in this year.",
+          "answer": "What is 1844? 📡\n\n💡 Morse code's dots and dashes travelled by wire in 1844. 🧠 Morse = 1844.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "This Indian scientist pioneered wireless transmission using microwaves and invented a new kind of coherer.",
+          "answer": "Who is Jagadish Chandra Bose? 🔬\n\n💡 J. C. Bose also showed that plants respond to stimuli (the crescograph). 🧠 Bose = Bose-waves (microwaves) + plants.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Match: personal computer, first fax machine, India's first newspaper, Facebook ↔ 1970, 1843, 1780, 2004 (as in the book).",
+          "answer": "What is PC–1970, fax–1843, newspaper–1780, Facebook–2004? 🧩\n\n💡 Surprise: the fax idea (1843) is older than the telephone! 🧠 Fax is the grandparent of the phone.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which describes a patent? (A) A temporary free licence for anyone (B) Permanent control for an institution (C) A free-for-all licence (D) An exclusive government-granted right for an inventor for a set number of years",
+          "answer": "What is (D)? 📜\n\n💡 A patent protects an inventor for a limited time (usually 20 years). 🧠 Patent = protect the inventor, for a while.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Infrastructure & Citizens",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Odd one out from physical infrastructure: transport, energy, communication networks, social networks.",
+          "answer": "What are social networks? 🎯\n\n💡 Physical infrastructure = roads, power, telecom. Social networks are relationships, not hardware. 🧠 Can you build it with concrete or cables?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Why is defacing public property (litter, stains, graffiti) a burden on every citizen?",
+          "answer": "What is: it reduces ease of living and devalues shared assets? 🧹\n\n💡 Public property is paid for by everyone's taxes. 🧠 Public = ours, so damage hurts all of us.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The Muppandal wind farm, one of India's largest, is in this state.",
+          "answer": "What is Tamil Nadu? 🌬️\n\n💡 Strong winds through the Aralvaimozhi pass near Kanyakumari power it. 🧠 Muppandal = TN wind.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Schools, hospitals and water supply are called this type of infrastructure.",
+          "answer": "What is social infrastructure? 🏥\n\n💡 Physical = roads, power, ports. Social = health, education, housing. 🧠 Social = serves people's well-being.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "When the government uses digital technology to deliver services to citizens, it's called this.",
+          "answer": "What is e-governance? 💻\n\n💡 Examples include online certificates, DigiLocker and UPI-based payments. 🧠 e-governance = government online.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Assertion: Infrastructure is called the 'lifeline of development'. Reason: It connects people, markets and services, enabling economic growth. Which option?",
+          "answer": "What is 'both true, and the Reason explains the Assertion'? 🔗\n\n💡 Without roads, power and ports, farms can't sell and factories can't run, so the reason explains the 'lifeline'. 🧠 Lifeline = what keeps the economy alive.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

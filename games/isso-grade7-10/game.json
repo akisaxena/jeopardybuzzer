@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-10",
+  "name": "ISSO Grade 7 — Board 10: Money, Markets & Infrastructure",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Barter to UPI",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Exchanging goods directly without money, like rice for cloth.",
+          "answer": "What is the barter system? 🔄\n\n💡 Barter needs a 'double coincidence of wants': each person must want what the other has. It still happens at Assam's Junbeel Mela! 🧠 Barter = swap.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Paper money was first used in this country.",
+          "answer": "What is China? 💴\n\n💡 China used paper money over 1,000 years ago (Tang–Song era), NOT Egypt. 🧠 China invented paper, so paper money too.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Huge Rai stones were used as money on this island.",
+          "answer": "What is Yap Island (Micronesia)? 🪨\n\n💡 Rai stones could be over 3 m wide. Ownership changed without moving the stone! 🧠 'Yap = Yikes, a pebble the size of a car.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "What does UPI stand for?",
+          "answer": "What is Unified Payments Interface? 📱\n\n💡 UPI lets you send money instantly from your phone between bank accounts. 🧠 U-P-I = Unified Payments Interface.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Arrange the evolution of money in India: cowrie shells, barter, metal coins, paper currency, digital money.",
+          "answer": "What is barter → cowrie shells → metal coins → paper currency → digital money? ⏳\n\n💡 First swaps, then shells as tokens, then coins, then notes, then digital money. 🧠 Swap, shell, silver, sheet, screen.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: The two horizontal lines at the top of the ₹ symbol represent what?",
+          "answer": "What are the national flag and the 'equal to' sign? ₹\n\n💡 Designed by D. Udaya Kumar (2010), the ₹ mixes Devanagari 'र' and Roman 'R'. The two lines suggest the tricolour and equality (balance). 🧠 Two lines = flag + equals.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Banks & Savings",
+      "questions": [
+        {
+          "value": 100,
+          "question": "This central bank controls the issue of currency in India.",
+          "answer": "What is the Reserve Bank of India (RBI)? 🏦\n\n💡 The RBI is the 'banker's bank'. It was set up in 1935 and nationalised in 1949. 🧠 RBI prints money; SEBI watches shares.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "When money is taken out of your account it's a ___ transaction; when it's added, it's a ___ transaction.",
+          "answer": "What are debit and credit? ➖\n\n💡 Debit = money out, credit = money in. 🧠 'Debit Departs, Credit Comes.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A paper instrument that lets you pay someone directly from your bank account.",
+          "answer": "What is a cheque? 🧾\n\n💡 You write a cheque and the bank pays that amount from your account. A passbook only RECORDS transactions. 🧠 Cheque = signed paper payment.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "You deposit ₹2,000 in an account paying 4% interest per year. How much is there after one year?",
+          "answer": "What is ₹2,080? 🧮\n\n💡 Interest = 4% of 2,000 = 4/100 × 2,000 = ₹80, so the total is 2,000 + 80 = ₹2,080. 🧠 Find the 1%, then multiply: 1% = 20, 4% = 80.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "This 2014 scheme aimed to give every Indian, especially low-income earners, a zero-balance bank account.",
+          "answer": "What is the Pradhan Mantri Jan Dhan Yojana (PMJDY)? 🏧\n\n💡 Jan Dhan = people's wealth. No minimum balance is needed. 🧠 Jan Dhan = an account for every 'jan' (person).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which accounts earn interest: savings, fixed deposit, current?",
+          "answer": "What are savings and fixed deposit (not current)? ⭕\n\n💡 Current accounts (for businesses with many transactions) usually earn NO interest. FDs earn the most. 🧠 Current = constant use, zero interest.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Shares & Big Money",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A share means this.",
+          "answer": "What is part-ownership of a company? 📈\n\n💡 Owning more shares = owning more of the company. A collection of shares is called a stock. 🧠 Share = a slice of the company pie.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Why do companies issue shares?",
+          "answer": "What is to raise money (funds) for their business? 💼\n\n💡 Companies sell shares to raise capital, NOT to 'hide savings' (the book's trap). 🧠 Shares raise money.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A rapid, big fall in share prices of many companies is called this.",
+          "answer": "What is a stock market crash? 📉\n\n💡 A boom = prices rise, a crash = prices fall sharply. 🧠 Crash = prices crash down.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "India's FIRST stock exchange to introduce electronic trading was this (not BSE).",
+          "answer": "What is the National Stock Exchange (NSE)? 💻\n\n💡 The BSE (1875) is Asia's oldest stock exchange, but the NSE started screen-based trading in India. 🧠 BSE = oldest, NSE = first electronic.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Odd one out on the basis of withdrawing money: ATM, debit card, PIN, share.",
+          "answer": "What is a share? 🎯\n\n💡 ATM, debit card and PIN help you take out money. A share is ownership in a company. 🧠 Which one won't give you cash?",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: NABARD helps rural development in all these ways EXCEPT: (A) funding banks to lend for farming (B) financing rural roads and irrigation (C) directly giving personal loans to farmers (D) financing banks for village industries",
+          "answer": "What is (C)? 🌾\n\n💡 NABARD is a 'bank for banks' in rural areas. It refinances banks and projects and does not lend directly to individual farmers. 🧠 NABARD funds the lenders, not the farmer directly.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Understanding Markets",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The trader who finally sells goods to the consumer.",
+          "answer": "What is a retailer? 🛒\n\n💡 The chain is producer → wholesaler → retailer → consumer. 🧠 Retail = sell to the end user.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Sohan buys clothes from a big trader and sells in six different markets each week. What kind of market does he work in?",
+          "answer": "What is a weekly market (haat)? 📅\n\n💡 Weekly markets meet on a fixed day, so traders move from place to place. 🧠 Six markets a week = weekly market circuit.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Ima Keithel, run entirely by around 3,000 women, is in this city.",
+          "answer": "What is Imphal (Mother's Market, Manipur)? 👩\n\n💡 Ima = mother, Keithel = market. It is one of the world's largest all-women markets. 🧠 Ima Keithel = Mothers' Market.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Hampi Bazaar was a prosperous market in this empire.",
+          "answer": "What is the Vijayanagara Empire? 🏛️\n\n💡 Hampi was Vijayanagara's capital, famous for trading horses, spices and gems. 🧠 Hampi → Vijayanagara.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A website or app that combines offers from many sellers and sells to consumers in one place.",
+          "answer": "What is an aggregator? 📦\n\n💡 Aggregators gather many sellers on one platform. Distributors move goods from manufacturers to retailers. 🧠 Aggregate = collect together.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Surat on the map. Which is INCORRECT? (A) Famous textile market (B) Diamond cutting and polishing (C) Asia's oldest textile market (D) World's largest diamond-MINING centre",
+          "answer": "What is (D)? 💎\n\n💡 Surat CUTS and POLISHES most of the world's diamonds but doesn't MINE them. Mining happens in Africa and elsewhere. 🧠 Surat shapes diamonds; it doesn't dig them.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Quality Marks",
+      "questions": [
+        {
+          "value": 100,
+          "question": "This certification mark is found on agricultural products.",
+          "answer": "What is AGMARK? 🌾\n\n💡 AG = agriculture. Honey, spices and ghee carry AGMARK. 🧠 AGMARK = AGriculture MARK.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "What does FSSAI stand for?",
+          "answer": "What is the Food Safety and Standards Authority of India? 🍱\n\n💡 The FSSAI logo means the food meets safety standards. 🧠 'Food Safety and STANDARDS', not 'security'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "FSSAI : Food safety :: ISI mark : ______",
+          "answer": "What is safety and quality of (electrical and industrial) products? 🔌\n\n💡 The ISI mark (from BIS) appears on electrical appliances, helmets, cement and more. 🧠 ISI = Indian Standards Institute.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "BEE star ratings appear on fridges and ACs. What does BEE stand for?",
+          "answer": "What is the Bureau of Energy Efficiency? ⭐\n\n💡 BEE stars show energy efficiency. 🧠 BEE = Bureau of Energy Efficiency.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A higher BEE star rating means the appliance does this.",
+          "answer": "What is uses less energy? 🔋\n\n💡 More stars = more efficient = lower electricity bill. 🧠 5 stars = saves the most power.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which is true about public goods? (A) Made by private firms for profit (B) Provided by the government for citizens' welfare (C) Sold for profit (D) Provided only by NGOs",
+          "answer": "What is (B)? 🏞️\n\n💡 Parks, roads, street lights and policing are public goods, provided by the government and not for profit. The government also regulates markets. 🧠 Public goods = for everyone, from the government.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Lifelines: Roads, Rails, Bridges & Ports",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Golden Quadrilateral highway connects these four metro cities.",
+          "answer": "What are Delhi, Mumbai, Chennai and Kolkata? 🛣️\n\n💡 It forms a quadrilateral (4-sided shape) linking the four biggest metros. 🧠 The four metros = four corners.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Dhola–Sadiya (Bhupen Hazarika Setu) bridge across the Lohit River connects these two states.",
+          "answer": "What are Assam and Arunachal Pradesh? 🌉\n\n💡 At about 9.15 km, it is one of India's longest river bridges and is named after singer Bhupen Hazarika. 🧠 Dhola (Assam) → Sadiya, toward Arunachal.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This is the world's highest railway bridge, in Jammu & Kashmir.",
+          "answer": "What is the Chenab Rail Bridge? 🚆\n\n💡 It is about 359 m above the Chenab river, taller than the Eiffel Tower. India's longest sea bridge is Atal Setu (Mumbai). 🧠 Chenab = Champion height.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Why did the British start railways in India in 1853?",
+          "answer": "What is to carry raw materials (cotton, tea) to ports for export? 🚂\n\n💡 Railways helped the British carry raw materials out and British goods in. 🧠 Rails for British trade, not Indian travel.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Match ports to states: Haldia, New Mangalore, Kandla, Paradip ↔ West Bengal, Karnataka, Gujarat, Odisha.",
+          "answer": "What is Haldia–WB, New Mangalore–Karnataka, Kandla–Gujarat, Paradip–Odisha? ⚓\n\n💡 Haldia (near Kolkata), Mangalore (Karnataka coast), Kandla/Deendayal (Gujarat), Paradip (Odisha). 🧠 East coast: Haldia, Paradip; west coast: Kandla, Mangalore.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Arrange India's trains in order: electric locomotive, Vande Bharat, diesel locomotive, steam locomotive.",
+          "answer": "What is steam → diesel → electric → Vande Bharat? ⏳\n\n💡 Steam (1895 F-734) → diesel (1957 WDM-1) → electric (1970 WAM-4) → Vande Bharat (2019). 🧠 'Steam, Diesel, Electric, Vande' = 'Some Days Every Victory'.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

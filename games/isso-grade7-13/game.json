@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-13",
+  "name": "ISSO Grade 7 — Board 13: Deep Dive: Democracy & the Constitution",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Democracy Around the World",
+      "questions": [
+        {
+          "value": 100,
+          "question": "In the book's list, the USA established its democracy (constitution) in this year.",
+          "answer": "What is 1787? 🇺🇸\n\n💡 The US Constitution was written in 1787 and is the oldest written national constitution still in use. 🧠 '1787: the USA's rule-book.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The book pairs Germany with this year for establishing democracy.",
+          "answer": "What is 1949? 🇩🇪\n\n💡 West Germany's Basic Law came in 1949, after World War II. The trap option said 1964. 🧠 After the war, 1949.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Nepal ended its monarchy and became a democratic republic in this year.",
+          "answer": "What is 2008? 🇳🇵\n\n💡 Nepal's monarchy ended in 2008. It is now a federal democratic republic. 🧠 Nepal went republic in '08.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "An 1889 cartoon shows giant money-bag businessmen towering over lawmakers. What type of rule does it suggest?",
+          "answer": "What is oligarchy? 💰\n\n💡 'The Bosses of the Senate' cartoon shows a few rich monopolies controlling government, which is rule by a FEW. 🧠 Few fat money-bags = oligarchy.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Is India a direct or a representative democracy?",
+          "answer": "What is a representative democracy? 🗳️\n\n💡 Indians elect MPs and MLAs who make laws for them. Switzerland mixes in direct democracy. 🧠 Representative = we send representatives.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which are correct? (i) Equality means everyone is treated equally (ii) Freedom means citizens can choose and speak (iii) Representative participation means only elites can vote",
+          "answer": "What is (i) and (ii) only? ✅\n\n💡 Representative participation means EVERY adult can vote and choose representatives. 🧠 'Only elites' = undemocratic, so false.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Heads & Leaders",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Who actually heads India's executive (runs the government day to day)?",
+          "answer": "Who is the Prime Minister? 🧑‍💼\n\n💡 The President is the formal head, but real executive power lies with the PM and Council of Ministers. That's why the book's answer is 'none of these' (not the President). 🧠 President = ceremonial, PM = working head.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "India's head of state.",
+          "answer": "Who is the President? 🇮🇳\n\n💡 The President is India's first citizen and the supreme commander of the armed forces. 🧠 Head of STATE = President.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The UK's head of state.",
+          "answer": "Who is the monarch (King Charles III)? 👑\n\n💡 The UK is a constitutional monarchy. The monarch is ceremonial and the Prime Minister governs. 🧠 Crown for show, PM for work.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "In a presidential system like the USA, the President is both of these.",
+          "answer": "What are head of state and head of government? 🦅\n\n💡 In the USA one person holds both roles. In India they are split (President and PM). 🧠 Presidential = 2-in-1.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The President of India is elected by this body.",
+          "answer": "What is an electoral college of elected MPs and MLAs? 🗳️\n\n💡 It is an indirect election by elected members of Parliament and the state assemblies. 🧠 People → MPs/MLAs → President.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: What is a major similarity between India and the UK? (A) Both have a monarch (B) The head of state holds executive power (C) The government is accountable to Parliament (D) The head of state is directly elected",
+          "answer": "What is (C)? 🏛️\n\n💡 Both follow the parliamentary system: the cabinet answers to an elected Parliament. 🧠 Westminster model, shared by both.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Levels of Government",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Name India's three levels of government.",
+          "answer": "What are Union (central), state and local? 🏢\n\n💡 Each level has its own responsibilities. 🧠 Country → State → Town or village.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Parks and street lighting are handled by this level.",
+          "answer": "What is local government? 💡\n\n💡 Municipalities and panchayats look after nearby services. 🧠 Local = lamp-posts and parks.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Police and hospitals are mainly the job of this level of government.",
+          "answer": "What is the state government? 🚓\n\n💡 Police and public health are state subjects. So is agriculture! 🧠 State = police, hospitals, farms.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Defence, foreign affairs and currency are handled by this level.",
+          "answer": "What is the Union (central) government? 🛡️\n\n💡 Matters that affect the whole nation sit with the Union. 🧠 Whole-country issues = Centre.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Statement 1: India's education system relies on several levels of government. Statement 2: Their linked roles help ensure every child gets the right to education. Which option?",
+          "answer": "What is 'both true, and Statement 2 explains Statement 1'? 🎒\n\n💡 The levels work together (Centre makes policy, the state runs schools, local bodies help) BECAUSE that's how every child is reached. 🧠 Teamwork explains the multi-level system.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: How can citizens help government work and get grievances addressed? (i) Grievance redressal systems (ii) ONLY through civil society groups (iii) RTI requests",
+          "answer": "What is (i) and (iii) only? 📨\n\n💡 'Exclusively' makes (ii) wrong. Citizens can use the media, RTI, complaints AND civil society. 🧠 'Only' or 'exclusively' = a red flag.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Constituent Assembly Stories",
+      "questions": [
+        {
+          "value": 100,
+          "question": "We celebrate Constitution Day on this date.",
+          "answer": "What is 26 November (adopted in 1949)? 📜\n\n💡 It was adopted on 26 Nov 1949 and came into force on 26 Jan 1950. 🧠 November = signed, January = started.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "He chaired the very first (interim) meeting of the Constituent Assembly.",
+          "answer": "Who is Dr Sachchidananda Sinha? 👴\n\n💡 As the oldest member, he was interim chairman. Then Dr Rajendra Prasad was elected President of the Assembly. 🧠 Sinha Started, Prasad Presided.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The Constituent Assembly first met on this date.",
+          "answer": "What is 9 December 1946? 🗓️\n\n💡 The Assembly was formed in 1946, not 1945 (a trap in the book's matching question). It took about 3 years to write the Constitution. 🧠 Dec '46 → Nov '49 → Jan '50.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "How were Constituent Assembly members chosen?",
+          "answer": "What is indirect election by the provincial legislative assemblies? 🗳️\n\n💡 They were NOT directly elected by the public. Provincial assemblies elected them. 🧠 Indirect, like the President today.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "'We have prepared a democratic Constitution. But … requires … willingness to respect the viewpoint of others, capacity for compromise…' Who said it?",
+          "answer": "Who is Dr Rajendra Prasad? 🎤\n\n💡 Rajendra Prasad said this as President of the Constituent Assembly. 🧠 Respect + compromise = Prasad's advice.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which are correct? I. Members were elected by provincial assemblies. II. Initially 299 members, reduced to 150 after Partition. III. Members were directly elected by the people.",
+          "answer": "What is I only? ✅\n\n💡 It went from 389 to 299 (not 299 to 150), and members were indirectly elected. 🧠 Check the numbers: 389 → 299.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Rights in Real Life",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Free mid-day meals in schools to improve nutrition are an example of putting these into action.",
+          "answer": "What are the Directive Principles of State Policy (DPSP)? 🍛\n\n💡 DPSPs guide the government towards social and economic justice. Voting or court rulings are not DPSPs. 🧠 Government welfare schemes = DPSP in action.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "In 2004 the Supreme Court ruled that flying the national flag at home is part of this Fundamental Right.",
+          "answer": "What is freedom of speech and expression? 🇮🇳\n\n💡 The ruling came from the Naveen Jindal case. Both statements in the book are true. 🧠 Waving the flag = expressing yourself.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which can you take to court if violated: Fundamental Rights or DPSPs?",
+          "answer": "What are Fundamental Rights? ⚖️\n\n💡 Fundamental Rights are 'justiciable' (enforceable in court), and DPSPs are not. 🧠 Rights = enforceable; Directives = guidelines.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Article 21 protects this.",
+          "answer": "What is the right to life and personal liberty? ❤️\n\n💡 Article 21 is the broadest right. Courts have read into it the rights to dignity, privacy and a clean environment. 🧠 21 = Life.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Article 48A directs the state to do this.",
+          "answer": "What is protect and improve the environment, forests and wildlife? 🌳\n\n💡 Article 48A is a DPSP added by the 42nd Amendment. 🧠 48A = 'A' for Animals and Atmosphere.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match Articles 14, 21, 21A, 41 ↔ (i) welfare government (ii) life and personal liberty (iii) right to education (iv) equality before law.",
+          "answer": "What is 14–(iv), 21–(ii), 21A–(iii), 41–(i)? 🧩\n\n💡 14 = equality, 21 = life, 21A = education, 41 = welfare (work, education, public help). 🧠 '14 Equal, 21 Live, 21A Learn, 41 Welfare.'",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Preamble Words Decoded",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Preamble's opening words.",
+          "answer": "What is 'We, the People of India'? 📜\n\n💡 These words show that power comes from the PEOPLE. 🧠 'We the People' = we are the source.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "'Sovereign' in the Preamble means this.",
+          "answer": "What is: the people have the supreme right to decide internal and external matters (no foreign power controls India)? 👑\n\n💡 India decides its own laws and foreign policy. 🧠 Sovereign = self-ruling.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "'Secular' in the Indian Constitution means this.",
+          "answer": "What is: no official religion, and equal respect for all religions? ☮️\n\n💡 Citizens are free to follow any religion. 🧠 Secular ≠ against religion; it means equal to all.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Preamble promises these three kinds of justice.",
+          "answer": "What are social, economic and political justice? ⚖️\n\n💡 These three kinds of justice are inspired by the Russian Revolution. 🧠 'SEP justice': Social, Economic, Political.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "What's the difference between 'Democratic' and 'Republic' in the Preamble?",
+          "answer": "What is: Democratic = people elect the government; Republic = the head of state is elected, not hereditary? 🗳️\n\n💡 The UK is democratic but NOT a republic (it has a hereditary king). India is both. 🧠 Republic = no royal family.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Along with 'Socialist' and 'Secular', which word did the 42nd Amendment add to the Preamble?",
+          "answer": "What is 'Integrity' (as in 'unity and integrity of the Nation')? ➕\n\n💡 The 42nd Amendment (1976) added three words: Socialist, Secular, Integrity. 🧠 'S-S-I' added in '76.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

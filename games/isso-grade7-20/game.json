@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-20",
+  "name": "ISSO Grade 7 — Board 20: Mock Exam A: Achievers Mix",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Statement Sleuth",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which is correct? (A) Himadri is the lowest range (B) The Shivaliks are the outermost range (C) The Aravallis are young mountains",
+          "answer": "What is (B)? 🔍\n\n💡 Himadri is the highest, and the Aravallis are among the oldest. 🧠 Fix each wrong word: lowest→highest, young→old.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "About Bhutan: (i) landlocked (ii) a maritime neighbour of India (iii) created Gross National Happiness. Which are correct?",
+          "answer": "What is (i) and (iii)? 🐉\n\n💡 A landlocked country can't be a maritime neighbour, so (i) and (ii) contradict each other. 🧠 Contradictions mean one must be false.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which is INCORRECT? (A) Aryabhata said the Earth rotates (B) Kalidasa wrote Meghadutam (C) Harisena wrote the Rajatarangini (D) The Prayaga Prashasti praises Samudragupta",
+          "answer": "What is (C)? ❌\n\n💡 KALHANA wrote the Rajatarangini. Harisena wrote the Prayaga Prashasti. 🧠 Kalhana = Kashmir.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Kharif crops: (i) sown with the monsoon (ii) wheat is kharif (iii) cotton is kharif. Which are correct?",
+          "answer": "What is (i) and (iii)? 🌾\n\n💡 Wheat is RABI. 🧠 Wheat in winter.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Constitution: (i) adopted on 26 Nov 1949 (ii) DPSPs can be enforced in court (iii) Ambedkar chaired the Drafting Committee. Which are correct?",
+          "answer": "What is (i) and (iii)? 📜\n\n💡 DPSPs are NOT enforceable in court. 🧠 Fundamental Rights = court; DPSP = guide.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Money: (i) the RBI issues currency (ii) current accounts earn high interest (iii) UPI is real-time (iv) paper money began in Egypt. Which are correct?",
+          "answer": "What is (i) and (iii)? 💸\n\n💡 Current accounts usually pay no interest, and paper money began in CHINA. 🧠 Two traps: interest and Egypt.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Match Maker",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Match: rain gauge, wind vane, barometer ↔ wind direction, air pressure, rainfall.",
+          "answer": "What is rain gauge–rainfall, wind vane–wind direction, barometer–air pressure? 🌦️\n\n💡 Don't mix up the anemometer (speed) and the wind vane (direction). 🧠 Vane points the way.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Match soil to crop: black, alluvial, laterite ↔ wheat, cotton, cashew.",
+          "answer": "What is black–cotton, alluvial–wheat, laterite–cashew? 🌱\n\n💡 Laterite soil, found in coastal Karnataka, Kerala and Goa, suits cashew, tea and coffee. 🧠 Black cotton, alluvial grain, laterite cashew.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Match: Nepal, Bhutan, Indonesia, Cambodia ↔ Borobudur, Angkor Wat, Pashupatinath, Tiger's Nest.",
+          "answer": "What is Nepal–Pashupatinath, Bhutan–Tiger's Nest, Indonesia–Borobudur, Cambodia–Angkor Wat? 🛕\n\n💡 Borobudur and Angkor are the two big South-East Asian monuments. Don't swap them! 🧠 B with B: Borobudur–Bahasa (Indonesia).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Match ruler to dynasty: Kanishka, Gautamiputra Satakarni, Pushyamitra, Kharavela ↔ Shunga, Kushana, Chedi, Satavahana.",
+          "answer": "What is Kanishka–Kushana, Gautamiputra–Satavahana, Pushyamitra–Shunga, Kharavela–Chedi? 👑\n\n💡 This covers four dynasties from the Age of Reorganisation. 🧠 K-K, G-S, P-S, K-C.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Match text to author: Ashtadhyayi, Indika, Meghadutam, Rajatarangini ↔ Kalhana, Panini, Kalidasa, Megasthenes.",
+          "answer": "What is Ashtadhyayi–Panini, Indika–Megasthenes, Meghadutam–Kalidasa, Rajatarangini–Kalhana? 📚\n\n💡 Grammar, a Greek's account, poetry, history. 🧠 Megasthenes and Meghadutam both start with 'Meg', so don't mix them up!",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Match the mark to the product: AGMARK, ISI, FSSAI, BEE star ↔ air conditioner, honey, electric iron, packaged snack.",
+          "answer": "What is AGMARK–honey, ISI–electric iron, FSSAI–packaged snack, BEE–air conditioner? 🏷️\n\n💡 Agriculture, industrial safety, food safety, energy saving. 🧠 Read the letters: AG, I(ndustry), F(ood), E(nergy).",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Timeline Twister",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Arrange: Constitution in force; IMD founded; RBI set up.",
+          "answer": "What is IMD (1875) → RBI (1935) → Constitution (1950)? ⏳\n\n💡 Each event is about 60 and then 15 years apart. 🧠 '75 → '35 → '50.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Arrange: telephone invented; Bengal Gazette; first passenger train in India.",
+          "answer": "What is Bengal Gazette (1780) → first train (1853) → telephone (1876)? 📰\n\n💡 Newspaper, then rail, then telephone. 🧠 Print → rail → ring.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Arrange: Guptas, Harsha, Mahajanapadas, Mauryas.",
+          "answer": "What is Mahajanapadas → Mauryas → Guptas → Harsha? 🏛️\n\n💡 6th c. BCE → 4th c. BCE → 4th c. CE → 7th c. CE. 🧠 'My Mum Goes Hiking.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Arrange: Samudragupta; Kalinga war; Kanishka; Shunga takeover.",
+          "answer": "What is Kalinga war (~261 BCE) → Shunga takeover (185 BCE) → Kanishka (~2nd c. CE) → Samudragupta (4th c. CE)? ⚔️\n\n💡 Mauryas → after the Mauryas → Kushanas → Guptas. 🧠 BCE first, then CE.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Arrange: Angkor Wat; Kailasa temple; Rajendra's naval expedition; Harsha's reign.",
+          "answer": "What is Harsha → Kailasa → Rajendra's expedition → Angkor Wat? 🛕\n\n💡 7th → 8th → 11th → 12th century. 🧠 Put each in its century.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "Arrange: SAARC formed; Nepal becomes a republic; Bangladesh is born; Indian Ocean tsunami.",
+          "answer": "What is Bangladesh (1971) → SAARC (1985) → tsunami (2004) → Nepal republic (2008)? 🌏\n\n💡 These are all from the Neighbours chapter. 🧠 71, 85, 04, 08.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Analogy Ace",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Troposphere : weather :: Stratosphere : ______",
+          "answer": "What is the ozone layer? 🛡️\n\n💡 The ozone layer in the stratosphere absorbs harmful UV rays. 🧠 Strato = shield.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Wheat : rabi :: Watermelon : ______",
+          "answer": "What is zaid? 🍉\n\n💡 Zaid is the short summer season between rabi and kharif. 🧠 Watermelon = summer.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Bhutan : Land of the Thunder Dragon :: Singapore : ______",
+          "answer": "What is the Lion City? 🦁\n\n💡 Singa-pura = lion city. 🧠 Nickname ↔ country.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Alvar : Andal :: Nayanar : ______",
+          "answer": "Who is Karaikal Ammaiyar? 🔱\n\n💡 Each pairs the group with its famous woman saint. 🧠 Women saints: Andal (Vishnu), Karaikal Ammaiyar (Shiva).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Legislature : makes laws :: Judiciary : ______",
+          "answer": "What is interprets laws and settles disputes? ⚖️\n\n💡 The executive implements laws. 🧠 Make, Do, Judge.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "73rd Amendment : Panchayats :: 74th Amendment : ______",
+          "answer": "What are Municipalities (urban local bodies)? 🏙️\n\n💡 Both were passed in 1992. 🧠 73 village, 74 city.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Identify X",
+      "questions": [
+        {
+          "value": 100,
+          "question": "X is a state: the first 100% organic state; borders Nepal, Bhutan and China; capital Gangtok.",
+          "answer": "What is Sikkim? 🍃\n\n💡 Sikkim's Nathu La pass is on the China border. 🧠 Organic + Gangtok = Sikkim.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "X: a Jain king of Kalinga; called the monk-king; the Hathigumpha inscription praises him.",
+          "answer": "Who is Kharavela? 🐘\n\n💡 The inscription is at Udayagiri, Odisha. 🧠 Hathi-gumpha = elephant cave.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "X: daughter of Chandragupta II; married a Vakataka prince; ruled as regent.",
+          "answer": "Who is Prabhavati Gupta? 👸\n\n💡 She kept Gupta–Vakataka ties strong. 🧠 Prabhavati = Gupta princess, Vakataka queen.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "X: founded by Gopala; patrons of Buddhism; ruled Bengal and Bihar; part of the Tripartite Struggle.",
+          "answer": "Who are the Palas? 📚\n\n💡 Dharmapala founded Vikramashila. 🧠 Gopala → Palas.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "X: the 'banker's bank'; set up in 1935; nationalised in 1949; issues currency.",
+          "answer": "What is the Reserve Bank of India? 🏦\n\n💡 Every clue points to the RBI. 🧠 Currency issuer = RBI.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "X: a river; rises in Tibet near Kailash; enters India in Arunachal as the Siang; forms the world's largest delta with the Ganga.",
+          "answer": "What is the Brahmaputra? 🌊\n\n💡 It is called the Tsangpo in Tibet, the Siang in Arunachal and the Jamuna in Bangladesh. 🧠 One river, three names.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Assertion & Reason",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A: Mumbai has milder temperatures than Nagpur. R: The sea heats and cools slowly. Which option?",
+          "answer": "What is 'both true, and R explains A'? 🌊\n\n💡 The sea moderates coastal climate. 🧠 Ask: does R answer 'why A'? Yes → (A).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A: Bhutan is not a maritime neighbour of India. R: Bhutan is landlocked. Which option?",
+          "answer": "What is 'both true, and R explains A'? 🏔️\n\n💡 No coastline means no sea border. 🧠 Direct cause → (A).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A: Magadha became the most powerful Mahajanapada. R: It had fertile land and iron ore nearby. Which option?",
+          "answer": "What is 'both true, and R explains A'? ⚒️\n\n💡 Food surplus plus iron weapons and tools made Magadha strong. 🧠 Resources → power.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A: The President is India's head of state. R: The President is directly elected by the people. Which option?",
+          "answer": "What is 'A true, R false'? 🗳️\n\n💡 The President is INDIRECTLY elected by MPs and MLAs. 🧠 One false part makes R false.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A: Current accounts suit businesses. R: Current accounts pay high interest. Which option?",
+          "answer": "What is 'A true, R false'? 🏦\n\n💡 Businesses like them for unlimited transactions, not for interest (they usually pay none). 🧠 The reason must also be TRUE.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "A: The Cheras grew rich from trade with Rome. R: They controlled the spice-rich Kerala coast. Which option?",
+          "answer": "What is 'both true, and R explains A'? 🌶️\n\n💡 Rome wanted pepper, and the Cheras had it. 🧠 Spice coast → Roman gold.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

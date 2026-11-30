@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-16",
+  "name": "ISSO Grade 7 — Board 16: Foundations: Geography (Class 6 & Past-Paper)",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Maps & Directions",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Every map has these three components.",
+          "answer": "What are distance (scale), direction and symbols? 🗺️\n\n💡 The scale shows distance, the compass shows direction, and symbols show features. 🧠 'DDS': Distance, Direction, Symbols.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Name the four cardinal directions.",
+          "answer": "What are North, East, South and West? 🧭\n\n💡 Intermediate directions are NE, SE, SW and NW. 🧠 'Never Eat Soggy Waffles', clockwise from North.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The ratio between a distance on a map and the real distance on the ground.",
+          "answer": "What is the scale? 📏\n\n💡 For example, 1 cm = 10 km. A large-scale map shows a small area in detail. 🧠 Scale = shrinking rule.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "On physical maps, blue usually shows water. What do green and brown show?",
+          "answer": "What are plains/lowlands (green) and mountains/highlands (brown)? 🎨\n\n💡 Colours and symbols are conventions, so all map readers understand them. 🧠 Green ground, brown heights, blue water.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A large-scale drawing of a small area, like your classroom or house.",
+          "answer": "What is a plan? 🏠\n\n💡 Sketch = rough drawing from memory, plan = small area to scale, map = larger area. 🧠 Plan = Place-sized (room).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Arya walks 5 km north, turns right and walks 3 km, then turns right again. Which direction is she facing now?",
+          "answer": "What is South? 🚶‍♀️\n\n💡 Facing north, a right turn faces east, and another right faces south. 🧠 Each right turn moves you clockwise: N → E → S → W.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Latitude & Longitude",
+      "questions": [
+        {
+          "value": 100,
+          "question": "0° latitude is this line.",
+          "answer": "What is the Equator? 🌐\n\n💡 The Equator divides the Earth into the Northern and Southern Hemispheres. 🧠 Equator = equal halves.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "0° longitude, through Greenwich in London, is called this.",
+          "answer": "What is the Prime Meridian? 📍\n\n💡 It divides the Earth into the Eastern and Western Hemispheres. 🧠 Prime = first line of longitude.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Meridians of longitude are shaped like this.",
+          "answer": "What are half-circles from the North Pole to the South Pole? 🍊\n\n💡 Like the lines on an orange, they meet at the poles. Latitudes are full circles parallel to the Equator. 🧠 Longitude = Long lines pole to pole.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Long before Greenwich, Indian astronomers used a prime meridian passing through this ancient city.",
+          "answer": "What is Ujjayini (Ujjain)? 🔭\n\n💡 Ujjayini was a centre of astronomy and its meridian was the zero line for Indian time-keeping. 🧠 India's 'Greenwich' = Ujjain.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "One degree of longitude equals this much time.",
+          "answer": "What is 4 minutes? ⏱️\n\n💡 Earth turns 360° in 24 hours = 15° per hour = 1° every 4 minutes. 🧠 24 × 60 ÷ 360 = 4.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: IST is based on 82.5°E. When it's 12 noon at Greenwich, what time is it in India?",
+          "answer": "What is 5:30 pm? 🕠\n\n💡 82.5 × 4 minutes = 330 minutes = 5 hours 30 minutes AHEAD (east = ahead). 🧠 East is ahead because the Sun rises there first.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Oceans & Continents",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The largest ocean.",
+          "answer": "What is the Pacific Ocean? 🌊\n\n💡 Pacific > Atlantic > Indian > Southern > Arctic. 🧠 'Please Always Include Some Art.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The number of continents, and the largest one.",
+          "answer": "What are seven, with Asia the largest? 🌏\n\n💡 Asia, Africa, North America, South America, Antarctica, Europe, Australia. 🧠 Asia = biggest, Australia = smallest.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The smallest continent.",
+          "answer": "What is Australia? 🦘\n\n💡 Australia is also called the 'island continent'. 🧠 Small but a whole continent!",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The continent with no permanent human population.",
+          "answer": "What is Antarctica? 🐧\n\n💡 Only scientists live there for a time, at research stations like India's Maitri and Bharati. 🧠 Antarctica = Ice + research.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The regular rise and fall of sea water is mainly caused by this.",
+          "answer": "What is the gravitational pull of the Moon (and the Sun)? 🌕\n\n💡 These are TIDES. Waves are caused by wind, and currents are steady streams. 🧠 Moon pulls → tides.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: X = streams of water flowing steadily in set directions. Y = water rising and falling as wind blows. Z = periodic rise and fall due to the Sun and Moon. Identify X, Y, Z.",
+          "answer": "What is X = ocean currents, Y = waves, Z = tides? 🌀\n\n💡 This was in the 2025 ISSO Achievers section (answer D). 🧠 Currents flow, waves wiggle, tides follow the Moon.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Landforms & Life",
+      "questions": [
+        {
+          "value": 100,
+          "question": "An elevated, flat-topped land.",
+          "answer": "What is a plateau? 🏞️\n\n💡 A plateau is like a table-top. The Deccan is India's big plateau. 🧠 Plateau = plate on a table.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The highest plateau in the world, called the 'Roof of the World'.",
+          "answer": "What is the Tibetan Plateau? 🏔️\n\n💡 It is about 4,500 m high on average. 🧠 Roof of the World = Tibet.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The landform that gives the most suitable land for people to live and farm.",
+          "answer": "What are plains? 🌾\n\n💡 Flat, fertile land and easy transport make plains crowded. 🧠 Plains = people.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The world's highest peak.",
+          "answer": "What is Mount Everest (8,849 m)? ⛰️\n\n💡 It's on the Nepal–China (Tibet) border. In Nepal it's called Sagarmatha. 🧠 8,849, the roof of the roof.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Fine pashmina wool comes from goats raised in this cold desert region of India.",
+          "answer": "What is Ladakh (Changthang)? 🐐\n\n💡 Changpa herders raise pashmina goats on the high plateaus of Ladakh. 🧠 Cold place → warmest wool.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. Aravallis, Himalayas, Deccan, Indo-Gangetic region ↔ old fold mountains, young fold mountains, plateau, alluvial plain.",
+          "answer": "What is Aravallis–old fold, Himalayas–young fold, Deccan–plateau, Indo-Gangetic–alluvial plain? 🧩\n\n💡 The Himalayas are still rising because the Indian plate keeps pushing north. 🧠 Old = worn down (Aravallis), young = tall (Himalayas).",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Inside the Earth",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Rock formed when hot molten magma cools.",
+          "answer": "What is igneous rock? 🌋\n\n💡 Ignis = fire. Granite and basalt are igneous. 🧠 Igneous = 'ignite', from fire.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Rock formed from layers of deposited sand, mud and shells.",
+          "answer": "What is sedimentary rock? 🪨\n\n💡 Sediments settle in layers and harden, like sandstone. Fossils are found here. 🧠 Sediment = settled layers.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Rock changed by great heat and pressure, like limestone turning into marble.",
+          "answer": "What is metamorphic rock? 💎\n\n💡 Meta = change, morph = form. The Taj Mahal's marble is metamorphic! 🧠 Metamorphic = morphed.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Earth's outermost layer, where we live.",
+          "answer": "What is the crust? 🥧\n\n💡 The crust is thin, like the skin of an apple compared to the whole Earth. 🧠 Crust = Earth's pie crust.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Arrange the Earth's layers from the top inward: inner core, crust, outer core, mantle.",
+          "answer": "What is crust → mantle → outer core → inner core? 🎯\n\n💡 This was in the 2025 ISSO paper. The outer core is liquid and the inner core is solid. 🧠 'Cats Make Our Igloos' = Crust, Mantle, Outer, Inner.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match earthquake waves. P, S, L ↔ longitudinal, transverse, surface.",
+          "answer": "What is P–longitudinal, S–transverse, L–surface? 📈\n\n💡 P = Primary (fastest, push-pull), S = Secondary (side-to-side), L = surface (most damage). 2025 ISSO answer: B. 🧠 P pushes, S shakes sideways, L on the Land surface.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Air & Water",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Jet planes leave white trails in the sky because of this process.",
+          "answer": "What is condensation? ✈️\n\n💡 Hot, moist exhaust meets freezing air and the water vapour condenses into ice crystals (contrails). This was in the 2025 ISSO paper. 🧠 Same as breath on a cold mirror.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Rain caused when hot air rises, cools and condenses, common at the Equator in the afternoon.",
+          "answer": "What is convectional rainfall? ⛈️\n\n💡 Convection = heat rising. Orographic rain is caused by mountains, cyclonic rain by storms. 🧠 Convection = heat lifts the air.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "When wind blows away sand and underground water reaches the surface in the hollow, this forms.",
+          "answer": "What is an oasis? 🌴\n\n💡 An oasis gives desert travellers water and shade. This was in the 2025 ISSO paper. 🧠 Hollow + water = oasis.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Living things interacting with each other and with their physical surroundings form this.",
+          "answer": "What is an ecosystem? 🐸\n\n💡 Biotic (living) + abiotic (non-living) parts are linked by energy and nutrients. 🧠 Eco-SYSTEM = everything working together.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The dry side of a mountain, away from the rain-bearing winds.",
+          "answer": "What is the leeward (rain-shadow) side? 🏜️\n\n💡 The windward side gets rain and the leeward side stays dry, like the Deccan behind the Western Ghats. 🧠 Leeward = Less water.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which is INCORRECT? (A) Plains are most suitable for living (B) A plateau is an elevated flat land (C) The Tibetan plateau is the highest (D) Nohkalikai Falls are on the Chhotanagpur Plateau",
+          "answer": "What is (D)? 💦\n\n💡 Nohkalikai Falls are near Cherrapunji in the East Khasi Hills, MEGHALAYA. 🧠 Tall waterfalls + heavy rain = Meghalaya.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

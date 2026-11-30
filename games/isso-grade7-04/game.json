@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-04",
+  "name": "ISSO Grade 7 — Board 4: India and Its Neighbours",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Neighbours on the Map",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which is NOT a maritime neighbour of India: Pakistan, Bhutan, Myanmar, Thailand?",
+          "answer": "What is Bhutan? 🗺️\n\n💡 A maritime neighbour shares a sea border. Bhutan is landlocked and touches India only by land. 🧠 Bhutan has mountains, not beaches.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This neighbour shares the LONGEST land boundary with India.",
+          "answer": "What is Bangladesh? 🇧🇩\n\n💡 India–Bangladesh is India's longest border, about 4,096 km. Five states share it: West Bengal, Assam, Meghalaya, Tripura and Mizoram. 🧠 'WAMTM' = West Bengal, Assam, Meghalaya, Tripura, Mizoram.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "India is surrounded by sea on how many sides?",
+          "answer": "What is three? 🌊\n\n💡 Arabian Sea to the west, Bay of Bengal to the east, Indian Ocean to the south. That makes it a PENINSULA. The book's 'two sides' statement is false. 🧠 Peninsula = water on 3 sides.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Indian Ocean is the ___-largest ocean in the world.",
+          "answer": "What is third? 🥉\n\n💡 Pacific > Atlantic > Indian. It is the only ocean named after a country! 🧠 'Pacific is Positively first.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Nepal does NOT share a border with which: Uttarakhand, UP, Bihar, West Bengal, Madhya Pradesh?",
+          "answer": "What is Madhya Pradesh? 🏔️\n\n💡 Nepal touches Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim. MP is in central India. 🧠 MP = Middle, far from the Himalayas.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Name the four maritime neighbours of India to the east and south-east, across the Bay of Bengal and Andaman Sea.",
+          "answer": "What are Myanmar, Thailand, Malaysia and Indonesia? ⛵\n\n💡 The Andaman and Nicobar Islands sit close to Myanmar, Thailand and Indonesia (Indira Point, India's southernmost tip, is very close to Sumatra). 🧠 'My Tea Must be Indian' = Myanmar, Thailand, Malaysia, Indonesia.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Himalayan Friends",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which neighbour is called the 'Land of the Thunder Dragon'?",
+          "answer": "What is Bhutan? 🐉\n\n💡 Bhutan's own name for itself is Druk Yul, meaning Thunder Dragon land. A dragon is on its flag. 🧠 Druk = dragon = Bhutan.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This country invented the Gross National Happiness (GNH) index.",
+          "answer": "What is Bhutan? 😊\n\n💡 Bhutan measures progress by happiness, not only money (GDP). 🧠 Bhutan = Big Happiness.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The famous cliff-side Tiger's Nest monastery is in this country.",
+          "answer": "What is Bhutan (Paro)? 🐯\n\n💡 Paro Taktsang ('Tiger's Nest') clings to a cliff. Legend says Guru Padmasambhava flew there on a tigress. 🧠 Tiger + nest = flew there on a tiger.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Who introduced the Vajrayana school of Buddhism to Bhutan?",
+          "answer": "Who is Padmasambhava (Guru Rinpoche)? 🪷\n\n💡 Padmasambhava brought Vajrayana Buddhism to Bhutan in the 8th century. Bodhidharma went to China, not Bhutan. 🧠 Padma = lotus; he was the 'Lotus-born' guru.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Lord Shiva is worshipped as Pashupatinath, 'protector of animals', in this neighbouring country.",
+          "answer": "What is Nepal? 🛕\n\n💡 The Pashupatinath Temple is in Kathmandu, Nepal. Pashu = animal, pati = lord. 🧠 Pashu-pati = Lord of animals.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Buddhism reached here around the 1st century CE. Faxian and Xuanzang travelled from here to India. Bodhidharma and Kumarajiva carried Buddhism here. Identify the country.",
+          "answer": "What is China? 🏯\n\n💡 Faxian (5th century) and Xuanzang (7th century) were Chinese pilgrims to Nalanda and other centres. Bodhidharma is linked to Shaolin in China. 🧠 Faxian and Xuanzang = Chinese travellers.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "South Asia Stories",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Bangladesh was created in this year after an India–Pakistan war.",
+          "answer": "What is 1971? 🇧🇩\n\n💡 East Pakistan became Bangladesh in 1971. The war was India–PAKISTAN, not India–China (a trap in the book). 🧠 '71 = Bangladesh's birthday year.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This narrow strip of sea separates India and Sri Lanka.",
+          "answer": "What is the Palk Strait? 🌊\n\n💡 The Palk Strait lies between Tamil Nadu and northern Sri Lanka, and Ram Setu (Adam's Bridge) is nearby. 🧠 Palk = Path to Lanka.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Dhivehi is the official language of this island neighbour.",
+          "answer": "What are the Maldives? 🏝️\n\n💡 The Maldives speak Dhivehi. In 2009 its cabinet held an UNDERWATER meeting to warn about rising sea levels and global warming. 🧠 Low islands fear high seas.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Gurdwara Darbar Sahib at Kartarpur, Pakistan is special because it is this.",
+          "answer": "What is the final resting place of Guru Nanak Dev? 🙏\n\n💡 Guru Nanak spent his last years at Kartarpur. The Kartarpur Corridor lets Indian pilgrims visit WITHOUT a visa. His BIRTHPLACE is Nankana Sahib. 🧠 Kartarpur = final years; Nankana = born.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Katas Raj temple complex is in which province of Pakistan?",
+          "answer": "What is Punjab? 🛕\n\n💡 Katas Raj is in Pakistan's PUNJAB province, not Sindh. That is why 'Sindh' is the incorrect statement in the book. 🧠 Katas Raj is near Chakwal, Punjab.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Afghanistan T/F. (i) It was a centre of Buddhist and Hindu culture before the 7th century (ii) The Bamiyan Buddhas were destroyed in 2001 (iii) The Zaranj–Delaram highway is a symbol of friendship (iv) India helped write the Afghan constitution",
+          "answer": "What is T, T, T, F? 🏛️\n\n💡 India helped build Afghanistan's PARLIAMENT building and the Zaranj–Delaram road. It did not write their constitution. 🧠 India built the House, not the rule-book.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Beyond the Bay",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The world's largest Buddhist monument, the mandala-shaped Borobudur Stupa, is in this country.",
+          "answer": "What is Indonesia (Java)? ☸️\n\n💡 Borobudur is in Java, INDONESIA, not Cambodia. Cambodia has Angkor Wat. 🧠 'B-B': Borobudur is on Java; Angkor is in Cambodia.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The twin Petronas Towers stand in this capital city.",
+          "answer": "What is Kuala Lumpur, Malaysia? 🏙️\n\n💡 Kuala Lumpur is Malaysia's capital. About 9% of Malaysians are of Indian origin. 🧠 Petronas = petrol company of Malaysia.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Singapore was a British colony, became part of Malaysia, then became a separate nation in this year.",
+          "answer": "What is 1965? 🦁\n\n💡 Singapore left Malaysia in 1965. Its nickname is the 'Lion City' (Singa-pura). 🧠 Singa = lion, pura = city.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The ancient Dvaravati culture (6th–11th centuries) flourished in this country.",
+          "answer": "What is Thailand? 🐘\n\n💡 Dvaravati was a Mon-Buddhist culture in central Thailand, strongly shaped by Indian ideas. 🧠 'Dvara' = gateway, a gateway to Thailand.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The India–Myanmar–Thailand road project to revive old links.",
+          "answer": "What is the Trilateral Highway? 🛣️\n\n💡 Tri = three countries, connecting North-East India to Thailand through Myanmar. 🧠 Three countries, one road.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. (a) Dvaravati culture (b) Dhivehi (c) Palk Strait (d) Lion City ↔ (i) Maldives (ii) Thailand (iii) Singapore (iv) India and Sri Lanka",
+          "answer": "What is (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)? 🧩\n\n💡 Dvaravati = Thailand, Dhivehi = Maldives, Palk = India and Sri Lanka, Lion City = Singapore. 🧠 Language → land, strait → two lands, nickname → city.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Numbers & Dates",
+      "questions": [
+        {
+          "value": 100,
+          "question": "India's total land boundary is about this length.",
+          "answer": "What is about 15,100 km (15,106 km)? 📏\n\n💡 India's land border is about 15,106 km, shared with 7 countries. 🧠 '15-1-0-6': fifteen thousand plus.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "India's coastline, as re-measured in 2024, is approximately this long.",
+          "answer": "What is about 11,100 km (11,098 km)? 🏖️\n\n💡 New mapping methods counted more islands and curves, raising it from the old 7,516 km to about 11,098 km. 🧠 New measuring tape = longer coast.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "SAARC, the South Asian Association for Regional Cooperation, was formed in this year.",
+          "answer": "What is 1985? 🤝\n\n💡 SAARC was founded in Dhaka in 1985 by 7 countries (Afghanistan joined later). 🧠 East Pakistan : 1971 :: SAARC : 1985.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A huge undersea earthquake near Indonesia triggered the Indian Ocean tsunami on this date.",
+          "answer": "What is 26 December 2004? 🌊\n\n💡 The 2004 Boxing Day tsunami hit Indonesia, Sri Lanka, India (Tamil Nadu, Andamans), Thailand and more. 🧠 The day after Christmas, 2004.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Fill in: About ___% of Singapore's residents are of Indian origin, and Oman is rich in ___.",
+          "answer": "What is about 9%, and copper? 🪙\n\n💡 Indians are about 9% of Singapore's people, and Tamil is an official language there! Oman has ancient COPPER mines. 🧠 'Oman = Old copper Man.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Identify P, Q, R, S. P: Kapisha and Zabul kingdoms. Q: The Tiau river of Mizoram is its border. R: Shiva worshipped as protector of animals. S: India is developing Chabahar Port.",
+          "answer": "What is P = Afghanistan, Q = Myanmar, R = Nepal, S = Iran? 🕵️\n\n💡 Kapisha and Zabul were in ancient Afghanistan. The Tiau river is the Mizoram–Myanmar border. Pashupatinath is in Nepal. Chabahar is in Iran. 🧠 Chabahar = India's gateway to Iran and Afghanistan.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Temples & Traditions Abroad",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Motishwar Mandir, a Shiva temple over 100 years old, is in this Gulf country.",
+          "answer": "What is Oman (Muscat)? 🕉️\n\n💡 Gujarati traders who settled in Muscat built the Motishwar Mandir, one of the oldest Hindu temples in the Gulf. 🧠 'Moti in Muscat.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Lumbini, Buddha's birthplace, is in this country.",
+          "answer": "What is Nepal? 👶\n\n💡 The Buddha was born at Lumbini (Nepal), was enlightened at Bodh Gaya (India), and gave his first sermon at Sarnath. 🧠 'Born in Nepal, Bloomed in Bihar.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The giant Buddhas of Bamiyan, destroyed in 2001, were in this country.",
+          "answer": "What is Afghanistan? 🗿\n\n💡 The 6th-century Bamiyan statues were blown up by the Taliban in 2001. 🧠 Bamiyan valley = Afghanistan.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Sundarbans National Park is a UNESCO site managed by these two neighbours.",
+          "answer": "What are India and Bangladesh? 🐅\n\n💡 About TWO-THIRDS of the Sundarbans is in Bangladesh and one-third in India. Both statements in the book are true. 🧠 Big share with Bangladesh.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The 2018 Land Border Crossing Agreement was signed between India and this neighbour.",
+          "answer": "What is Myanmar? 🛂\n\n💡 The 2018 agreement lets people cross the India–Myanmar border with a valid passport and visa, helping trade and tourism. 🧠 2018 = Myanmar opening.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: The image shows the Maldives cabinet in scuba gear, meeting 4 m underwater in 2009. What issue were they highlighting?",
+          "answer": "What are rising sea levels and global warming? 🤿\n\n💡 Most of the Maldives is less than 2 m above sea level, so rising seas could drown the country. 🧠 Meeting underwater = 'this is our future if seas rise'.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

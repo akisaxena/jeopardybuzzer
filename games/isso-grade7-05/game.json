@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-05",
+  "name": "ISSO Grade 7 — Board 5: Cities, States & the Rise of Empires",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Janapadas & Mahajanapadas",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The term 'Janapada' literally means this.",
+          "answer": "What is 'where the people (jana) have set foot'? 👣\n\n💡 Jana = people or tribe, pada = foot. A janapada was where a jana settled. Bigger ones became Mahajanapadas ('great janapadas'). 🧠 Jana + pada = people's footprint.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "These two Mahajanapadas, ruled by assemblies instead of kings, are called 'early republics'.",
+          "answer": "What are Vajji and Malla? 🗳️\n\n💡 In Vajji and Malla, assembly members chose leaders and made decisions, which is a democratic-style system. Avanti and Gandhara had kings. 🧠 'V & M = Voting Members.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "In the varna system, which group mainly handled trade, business and agriculture?",
+          "answer": "Who are the Vaishyas? ⚖️\n\n💡 Brahmins = priests and teachers, Kshatriyas = rulers and warriors, Vaishyas = traders and farmers, Shudras = service. 🧠 Vaishya = Vyapar (business).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "India's first coins (punch-marked coins) were mostly made of this metal.",
+          "answer": "What is silver? 🪙\n\n💡 Early punch-marked coins (karshapanas) were mostly silver, stamped with symbols. 🧠 'First coins were silver-lined.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Match the capitals: Magadha, Anga, Kosala, Malla ↔ Rajagriha, Champa, Shravasti, Kushinara.",
+          "answer": "What is Magadha–Rajagriha, Anga–Champa, Kosala–Shravasti, Malla–Kushinara? 🏰\n\n💡 Rajagriha was Magadha's first capital (later Pataliputra). Kushinara is where the Buddha passed away, in Malla land. 🧠 'Real Cats Sleep Kindly' = Rajagriha, Champa, Shravasti, Kushinara.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Statement 1: Coins from neighbouring regions were used in a Mahajanapada. Statement 2: Generally, a Mahajanapada issued its own coins. Which option?",
+          "answer": "What is 'both true, but Statement 2 is not the explanation of Statement 1'? 🧠\n\n💡 Both facts are true, but issuing its own coins doesn't EXPLAIN why foreign coins were also used. Trade does. 🧠 Ask 'Does S2 tell me WHY S1 happens?' If not, choose (B).",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Magadha Rising",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Magadha was located in part of this modern state.",
+          "answer": "What is Bihar? 🗺️\n\n💡 Magadha covered south Bihar. Its capitals were Rajagriha (Rajgir), then Pataliputra (Patna). 🧠 Magadha = Bihar's ancient superpower.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which ruler played a crucial role in making Magadha a dominant centre of power?",
+          "answer": "Who is Ajatashatru? 👑\n\n💡 Ajatashatru (Bimbisara's son) conquered Vajji and Kosala lands and strengthened Magadha. Kanishka and Harsha came centuries later. 🧠 Ajata-shatru = 'one with no born enemy'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This highly unpopular Nanda king oppressed his people, which helped Chandragupta Maurya take over.",
+          "answer": "Who is Dhana Nanda? 💰\n\n💡 Dhana Nanda was rich ('dhana' = wealth) but hated for heavy taxes, so the Mauryas replaced him. 🧠 Dhana = money-greedy.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "According to legend, this king insulted Kautilya (Chanakya) and threw him out of his court.",
+          "answer": "Who is Dhana Nanda? 😤\n\n💡 The insulted Kautilya vowed revenge and guided Chandragupta Maurya to overthrow the Nandas. 🧠 Insult → Chanakya's vow → Maurya empire.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Odd one out on the basis of the Nanda Empire: Shravasti, Vaishali, Gandhara, Varanasi.",
+          "answer": "What is Gandhara? 🎯\n\n💡 Gandhara (in the north-west) was NOT part of the Nanda Empire. The others were in the Ganga plains. 🧠 Gandhara is too far north-west.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which statement about Magadha is INCORRECT? (i) Fertile Ganga plains (ii) Iron ore from nearby hills (iii) Surplus food freed people for crafts (iv) The Ganga and Satluj gave a trade advantage",
+          "answer": "What is (iv) only? ❌\n\n💡 It was the GANGA and SON rivers, not the Satluj, which is far away in Punjab. 🧠 Magadha's rivers: Ganga + Son.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Mauryas & Alexander",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Sanskrit grammarian who wrote the Ashtadhyayi and is honoured on an Indian postal stamp.",
+          "answer": "Who is Panini? ✍️\n\n💡 Panini's Ashtadhyayi ('eight chapters') set the rules of Sanskrit grammar. 🧠 Ashta = eight chapters of grammar.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Alexander defeated this king in Punjab at the Battle of the Hydaspes (Jhelum).",
+          "answer": "Who is Porus (Puru)? ⚔️\n\n💡 Alexander defeated Porus in 326 BCE but, impressed by him, let him keep ruling. 🧠 Porus lost but stood proud.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Alexander died at this age, and in this city.",
+          "answer": "What is age 32, in Babylon? 🏺\n\n💡 He died in Babylon (Mesopotamia), not Persia, aged 32, which is why '34 in Persia' is wrong. His empire was split among generals and satraps. 🧠 'B-32': Babylon at 32.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A life-size elephant rock sculpture stands at this site in Odisha, beside an Ashokan edict.",
+          "answer": "What is Dhauli? 🐘\n\n💡 Dhauli, near Bhubaneswar, is near the Kalinga war site, and its rock-cut elephant is one of India's oldest sculptures. 🧠 Dhauli = Dhauli-giri, where Ashoka turned peaceful.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Chandragupta Maurya kept diplomatic relations with this people (not the Romans!).",
+          "answer": "Who are the Greeks? 🏛️\n\n💡 Seleucus Nicator's ambassador Megasthenes stayed at Chandragupta's court and wrote Indika. 🧠 Greek ambassador → Megasthenes.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which is INCORRECT? (i) An empire is many kingdoms under one ruler (ii) Emperors expanded for fame, power and resources (iii) Alexander had limited political impact but opened Indo-Greek contacts (iv) The Mauryas didn't use coins for trade",
+          "answer": "What is (iv) only? 🪙\n\n💡 The Mauryas made EXTENSIVE use of coins, trade routes and a large administration. 🧠 An empire runs on money, so of course they used coins.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Urbanisation",
+      "questions": [
+        {
+          "value": 100,
+          "question": "India's FIRST urbanisation happened in this civilisation.",
+          "answer": "What is the Indus Valley (Harappan) Civilisation? 🏙️\n\n💡 Harappan cities like Mohenjo-daro and Dholavira flourished around the 3rd–2nd millennium BCE. 🧠 First cities = Harappa.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "India's 'Second Urbanisation' occurred in this region.",
+          "answer": "What are the Ganga plains? 🌾\n\n💡 From the 1st millennium BCE, new cities rose in the Ganga plains, helped by iron tools and surplus food. 🧠 Second wave = Ganga wave.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "First urbanisation : 2nd millennium BCE :: Second urbanisation : ______",
+          "answer": "What is the 1st millennium BCE? 🔗\n\n💡 The Harappan cities peaked in the 3rd–2nd millennium BCE. Ganga cities grew in the 1st millennium BCE. 🧠 The second wave came one millennium later.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "In the far south, cities began emerging from about 400 BCE. Name the three kingdoms that rose then.",
+          "answer": "What are the Cholas, Cheras and Pandyas? 👑\n\n💡 These three Tamil kingdoms are celebrated in Sangam literature. The Palas and Guptas were much later and in the north. 🧠 'CCP' = Chola, Chera, Pandya.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Powerful associations of traders, craftsmen, moneylenders or farmers.",
+          "answer": "What are guilds (shrenis)? 🤝\n\n💡 Guilds (shrenis) set rules and quality, and sometimes acted like banks. 🧠 Guild = group of the same trade.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Statement 1: Urbanisation does not happen without technologies. Statement 2: Techniques of extracting and shaping iron were perfected from early 2nd millennium BCE. Which option?",
+          "answer": "What is 'only Statement 1 is correct'? ⚒️\n\n💡 Cities need technology (tools, farming, crafts). But iron-working was perfected in the early 1st millennium BCE, not the 2nd. 🧠 The trap is a single wrong number.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Stupas, Inscriptions & Coins",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The big hemispherical dome in the centre of a stupa is called this.",
+          "answer": "What is the anda? 🥚\n\n💡 Anda means egg. The dome represents the universe and holds sacred relics, and people walk around it (pradakshina). 🧠 Anda = egg-shaped dome.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Ashoka built many of these Buddhist structures.",
+          "answer": "What are stupas, chaityas and viharas? ☸️\n\n💡 Stupa = relic mound, chaitya = prayer hall, vihara = monks' living quarters. 🧠 S-C-V: Store relics, Congregate, Visit to stay.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This Mauryan copper-plate inscription in Prakrit (Brahmi script) mentions granaries and is one of India's earliest administrative records.",
+          "answer": "What is the Sohagaura copper plate inscription? 📜\n\n💡 Found in Gorakhpur (UP), it talks of storehouses for famine relief. It is linked to the MAURYAN period, not Samudragupta. 🧠 Sohagaura = storehouse record.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The script used for Ashoka's edicts and most early inscriptions.",
+          "answer": "What is Brahmi? 🔤\n\n💡 Brahmi is the ancestor of most Indian scripts (Devanagari, Tamil, Bengali…). It was decoded by James Prinsep in 1837. 🧠 Brahmi = Grandmother of Indian scripts.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which is NOT a feature of an empire? (A) An army to control states (B) Makes laws and issues currency (C) Encourages revolt and rebellion (D) Controls access to resources",
+          "answer": "What is (C)? 🚫\n\n💡 Empires PREVENT revolts. They do encourage art, literature and religions, but never rebellion against themselves. 🧠 No emperor says 'please rebel!'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: On a map of Mahajanapadas, one is in the far north-west (near Taxila), one in western-central India (Ujjain), one around Delhi–Kurukshetra, and one in south Bihar. Name them in that order.",
+          "answer": "What are Gandhara, Avanti, Kuru and Magadha? 🗺️\n\n💡 Gandhara = Taxila (north-west), Avanti = Ujjain (Malwa), Kuru = Indraprastha region, Magadha = Bihar. 🧠 Go NW→W→N→E: Gandhara, Avanti, Kuru, Magadha.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Words to Know",
+      "questions": [
+        {
+          "value": 100,
+          "question": "A large territory made up of many smaller kingdoms under one supreme ruler.",
+          "answer": "What is an empire? 👑\n\n💡 An empire unites many kingdoms. Its ruler is an emperor ('king of kings'). 🧠 Empire = many kingdoms in one.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Fortified settlements built at strategic places.",
+          "answer": "What are forts (fortified cities)? 🏰\n\n💡 Walls and moats protected cities like Rajagriha and Pataliputra. 🧠 Fort = fortified.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Ancient Indian coins made of precious metals were called this.",
+          "answer": "What are karshapanas? 🪙\n\n💡 Karshapanas were punch-marked coins, mainly silver, in use from the Mahajanapada period. 🧠 Karsha = a weight; it's a coin by weight.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The ambition to rule the whole known world is called this.",
+          "answer": "What is chakravartin (universal rule)? 🌍\n\n💡 A chakravartin is a 'wheel-turning' universal ruler, the dream of ambitious kings. 🧠 Chakra = wheel that rolls everywhere.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Tribute-paying kingdoms that accept an emperor's authority but keep their own kings.",
+          "answer": "What are tributary (vassal) states? 📦\n\n💡 They pay tribute (gifts or taxes) to the emperor in exchange for peace. 🧠 Tribute = 'pay to stay'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Arrange in order: Harappan cities, Mahajanapadas, Nanda empire, Maurya empire.",
+          "answer": "What is Harappan → Mahajanapadas → Nandas → Mauryas? ⏳\n\n💡 Harappans (~2600–1900 BCE) → Mahajanapadas (~600 BCE) → Nandas (~4th century BCE) → Mauryas (from ~321 BCE). 🧠 'Happy Monkeys Never Mope.'",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

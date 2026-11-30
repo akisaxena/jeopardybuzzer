@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-02",
+  "name": "ISSO Grade 7 — Board 2: Understanding the Weather & Climate",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Layers of the Air",
+      "questions": [
+        {
+          "value": 100,
+          "question": "In which layer of the atmosphere do all land plants and animals live and breathe?",
+          "answer": "What is the troposphere? 🌬️\n\n💡 The troposphere is the lowest layer, about 8–18 km high, and ALL weather happens here. 🧠 'Tropo' = turning or changing, which is where weather keeps changing.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The boundary between the troposphere and the stratosphere is called this.",
+          "answer": "What is the tropopause? ⛔\n\n💡 '-pause' means a stop, so the tropopause is where the troposphere ends. 🧠 Tropo + PAUSE = the troposphere takes a pause.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Arrange from top to bottom: troposphere, tropopause, stratosphere.",
+          "answer": "What is stratosphere → tropopause → troposphere? ⬇️\n\n💡 The troposphere is at the bottom, its 'pause' sits on top of it, and the stratosphere is above that. 🧠 Sandwich: strato (top bread), pause (filling), tropo (bottom bread).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "True or False: The troposphere extends up to 50 km from the ground.",
+          "answer": "What is FALSE? ❌\n\n💡 The troposphere is only about 8–18 km thick (higher over the Equator). 50 km is roughly the top of the stratosphere. 🧠 You could almost drive across the troposphere in 15 minutes!",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "As you climb a mountain, what happens to air pressure and to the air itself?",
+          "answer": "What is: the pressure falls and the air gets thinner? 🧗\n\n💡 There is less air above you pressing down, so pressure drops and there's less oxygen. That's why soldiers at high posts need to acclimatise. 🧠 Higher = lighter (less air on your head).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Statement 1: Air pressure is influenced by air temperature. Statement 2: Air always moves from high-pressure to low-pressure areas. Which option fits?",
+          "answer": "What is 'both true, but Statement 2 does not explain Statement 1'? 🧠\n\n💡 Both facts are true, but wind direction (S2) doesn't explain WHY temperature affects pressure (S1). Warm air expands and rises, which is the real reason. 🧠 In assertion–reason, ask: does S2 answer 'why' for S1?",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Weather Gadgets",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which instrument has 3 or 4 metal cups that spin on a vertical shaft to measure wind speed?",
+          "answer": "What is an anemometer? 🌀\n\n💡 Anemos means wind in Greek, so an anemometer measures wind speed. A wind VANE shows wind DIRECTION. 🧠 Spinning cups = speed.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which instrument measures atmospheric pressure, usually in millibars?",
+          "answer": "What is a barometer? 📟\n\n💡 Baros means weight. Air pressure is the weight of the air above us, and it is shown in millibars (mb). 🧠 BAR-ometer → milliBAR.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which instrument measures humidity?",
+          "answer": "What is a hygrometer? 💧\n\n💡 'Hygro' means wet or moist. 🧠 Hygro = H₂O in the air.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A cylinder with a funnel collects rain, and a scale measures the depth of the water. Name it.",
+          "answer": "What is a rain gauge? 🌧️\n\n💡 A rain gauge measures rainfall amount (in mm). It does NOT use coloured liquid (that's a thermometer) or measure humidity. 🧠 Gauge = measure the rain in a jar.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "This self-operating system uses sensors to record weather data without human help. In 2023 the NDMA set one up at a glacial lake in Sikkim.",
+          "answer": "What is an Automatic Weather Station (AWS)? 🤖\n\n💡 An AWS works automatically, so the statement 'it needs human intervention' is FALSE. It is used in agriculture, aviation, navigation and environment monitoring. 🧠 Automatic = no human needed.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. (a) Barometer (b) Hygrometer (c) Anemometer (d) Thermometer ↔ (i) Wind (ii) Humidity (iii) Temperature (iv) Atmospheric pressure",
+          "answer": "What is (a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)? 🧩\n\n💡 Barometer = pressure, Hygrometer = humidity, Anemometer = wind, Thermometer = temperature. 🧠 'Big Hippos Ate Turnips' = Barometer, Hygrometer, Anemometer, Thermometer → Pressure, Humidity, Wind, Temperature.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Pressure & Humidity",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Normal atmospheric pressure at sea level is about this many millibars.",
+          "answer": "What is 1013 mb? 🌊\n\n💡 Sea-level pressure is about 1013 millibars. It is highest at sea level and lower up in the mountains. 🧠 '10-13': ten-thirteen at the sea.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Humidity of the air is usually measured and reported as this type of humidity, as a percentage.",
+          "answer": "What is relative humidity? 📊\n\n💡 Relative humidity = actual water vapour ÷ the maximum the air can hold at that temperature, shown as a %. 🧠 'Relative' = compared with the maximum.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which of these cities experiences the highest humidity: Delhi, Kochi, Bhopal or Nagpur?",
+          "answer": "What is Kochi? 🥥\n\n💡 Kochi is on the Kerala coast. Sea breezes keep its air full of moisture. 🧠 Coastal = humid; inland = drier.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Pine cones open and close naturally depending on this.",
+          "answer": "What is environmental humidity? 🌲\n\n💡 In damp air pine cones CLOSE to protect their seeds, and in dry air they OPEN to release them. 🧠 Nature's hygrometer!",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A sudden fall in pressure over the plains can create a 'depression'. What can a depression lead to?",
+          "answer": "What are storms and cyclones (both A and B)? 🌪️\n\n💡 A low-pressure 'depression' pulls in winds and can grow into a storm or cyclone. Earthquakes are NOT caused by weather. 🧠 Depression in weather = low pressure that can spin up.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Humidity depends on which factors? Temperature, wind, pressure, location. Which ones?",
+          "answer": "What are all four: temperature, wind, pressure and location? 🧠\n\n💡 Warm air holds more moisture, wind moves moist air, pressure changes condensation, and location (coast or inland) matters. The book's answer is 'all of these'. 🧠 When every factor makes sense, pick 'all'.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Nature's Forecasters",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The scientific study of weather and its changes, used for forecasting.",
+          "answer": "What is meteorology? 🛰️\n\n💡 Meteorology is the science of weather. A meteorologist predicts weather. Don't confuse it with astrology (stars and fate) or petrology (rocks). 🧠 Meteor = things in the sky.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The India Meteorological Department (IMD) was set up in this year.",
+          "answer": "What is 1875? 📅\n\n💡 The IMD was founded in 1875, after deadly cyclones and monsoon failures showed India needed weather records. 🧠 '18-75: weather's been watched since 1875.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Ants are seen moving their eggs to higher ground. Traditional wisdom says this signals what?",
+          "answer": "What is heavy rain? 🐜\n\n💡 Ants sense rising humidity and move their eggs away from possible flooding. Many such signs are part of traditional weather knowledge. 🧠 Ants move up = rain coming down.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which weather feature has the greatest influence on flying and sailing?",
+          "answer": "What is wind? ⛵\n\n💡 Pilots and sailors check wind speed and direction for take-off, landing and navigation. 🧠 Sails and wings both ride the wind.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Odd one out on the basis of weather features: Temperature, Precipitation, Humidity, Rain gauge.",
+          "answer": "What is the rain gauge? 🎯\n\n💡 Temperature, precipitation and humidity are weather FEATURES. A rain gauge is an INSTRUMENT. 🧠 Ask 'which one is a different kind of thing?'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which statement is INCORRECT? (A) Thermometers use a liquid that expands with heat (B) Digital thermometers are precise (C) Mean daily temperature cannot be collected with a thermometer (D) Readings help find the temperature range",
+          "answer": "What is (C)? 🌡️\n\n💡 Thermometer readings CAN be used to work out the mean (average) daily temperature: add the max and min and divide by 2. 🧠 Mean = (max + min) ÷ 2.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Monsoon Mania",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The south-west monsoon brings rain to India during these months.",
+          "answer": "What is June to September? 🌦️\n\n💡 The south-west monsoon arrives in Kerala around 1 June and retreats by September. It is the main rainy season. 🧠 'J to S — June to September.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Moist monsoon winds hitting the Western Ghats or Meghalaya hills rise, cool and drop heavy rain. What type of rainfall is this?",
+          "answer": "What is orographic (relief) rainfall? ⛰️\n\n💡 'Oros' means mountain. Air forced up a mountain cools, and the water vapour condenses into rain. The far side stays dry (rain shadow). 🧠 Oro = mountain → mountain-made rain.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This climate type describes the Thar Desert.",
+          "answer": "What is arid? 🐪\n\n💡 Arid means very dry with very little rain. The Thar is India's great desert, mostly in Rajasthan. 🧠 Arid = Almost no Rain In Desert.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Climate vs weather: which one describes the AVERAGE conditions over a long time (about 30 years)?",
+          "answer": "What is climate? 📆\n\n💡 Weather is day-to-day. Climate is the long-term pattern. 🧠 'Climate is what you expect; weather is what you get.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Fill in: Moving west on India's map you see a yellow area, the Thar Desert. This arid region stretches across Rajasthan, ______, Punjab and Haryana.",
+          "answer": "What is Gujarat? 🟡\n\n💡 The Thar spreads mainly over Rajasthan and into Gujarat (the Rann of Kutch side), Punjab and Haryana. On physical maps deserts are yellow. 🧠 Workbook chain: Yellow, Thar Desert, Arid, Gujarat.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Our soldiers serve at very high posts in Ladakh where oxygen is low and pressure is far below 1013 mb. Why is breathing harder there?",
+          "answer": "What is: lower air pressure means less oxygen in each breath? 🪖\n\n💡 At high altitude the air is thin. Each lungful has fewer oxygen molecules because the pressure is low. 🧠 Pressure down → oxygen down → breathe harder.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Odd One Out",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Odd one out: Anemometer, Barometer, Hygrometer, Seismograph.",
+          "answer": "What is the seismograph? 🎯\n\n💡 The first three measure weather. A seismograph records EARTHQUAKES. 🧠 Seismo = shaking ground.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Odd one out: Rain, Snow, Hail, Water vapour.",
+          "answer": "What is water vapour? 💧\n\n💡 Rain, snow and hail are forms of PRECIPITATION (water falling down). Water vapour is a gas in the air, so it is humidity. 🧠 Precipitation falls; vapour floats.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Odd one out of these weather signs: snow melts quickly when it's warm, coconut oil turns solid in winter, curd sets slowly in the cold, the Moon is full.",
+          "answer": "What is 'the Moon is full'? 🌕\n\n💡 The first three show TEMPERATURE affecting things around us (all are correct statements in the workbook). The Moon's phase is not a weather effect. 🧠 Look for the 'odd category'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which is NOT correctly matched? (A) Meteorologist – weather prediction (B) Wind – speed and direction (C) Atmospheric pressure – weight of air above us (D) Wind vane – millibar",
+          "answer": "What is (D)? ❌\n\n💡 A wind vane shows wind DIRECTION. Millibars are the unit on a BAROMETER. 🧠 Vane = Very simple arrow pointing the way.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Odd one out: Cloudburst, Cyclone, Earthquake, Thunderstorm.",
+          "answer": "What is an earthquake? 🌋\n\n💡 The other three are WEATHER events in the troposphere. An earthquake comes from inside the Earth. 🧠 Sky disasters vs ground disasters.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: True/False. (i) All weather happens in the troposphere (ii) The troposphere is 50 km thick (iii) Pressure is the weight of air above us (iv) There are different types of barometers. Give the T/F pattern.",
+          "answer": "What is T, F, T, T? ✅\n\n💡 Only (ii) is false, since the troposphere is about 8–18 km thick. The others are true, and barometers come as mercury, aneroid and digital types. 🧠 Spot the one wrong number.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

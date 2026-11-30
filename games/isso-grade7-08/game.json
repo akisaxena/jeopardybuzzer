@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-08",
+  "name": "ISSO Grade 7 — Board 8: India – A Sacred Land",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Sacred Words",
+      "questions": [
+        {
+          "value": 100,
+          "question": "'Atithi devo bhava' means this.",
+          "answer": "What is 'the guest is like God'? 🙏\n\n💡 This Upanishadic line is why Indian homes treat guests with great respect. It is also the tourism slogan! 🧠 Atithi = guest, devo = god.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Atithi devo bhava : The guest is like God :: Sarve bhavantu sukhinah : ______",
+          "answer": "What is 'May all beings be happy'? 😊\n\n💡 Sarve = all, sukhinah = happy. It is a prayer for everyone's well-being. 🧠 'Sarve sukhi' = all smiling.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "'Vasudhaiva Kutumbakam' means this.",
+          "answer": "What is 'the whole world is one family'? 🌍\n\n💡 Vasudha = Earth, kutumbakam = family. It was India's G20 motto (2023). 🧠 Kutumb = family.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "A 'tirtha' is a sacred place where one can 'cross over' from ordinary life to the spiritual. What does 'tirtha' literally mean?",
+          "answer": "What is a crossing place (ford)? 🌉\n\n💡 A tirtha was a river ford. Spiritually it is where you cross from worldly life to a higher life. 🧠 Tirtha = crossing point.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "A journey to a sacred place important to a religion.",
+          "answer": "What is a pilgrimage (yatra)? 🚶\n\n💡 A pilgrimage (tirtha-yatra) can be to Char Dham, Mecca, Bodh Gaya, Amritsar and so on. 🧠 Pilgrim = traveller for faith.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: P = a place to cross to the spiritual life; Q = a holy place linked to the divine; R = a journey to a sacred place; S = a saint's body part or belonging kept with reverence. Identify P, Q, R, S.",
+          "answer": "What are tirtha, shrine, pilgrimage and relic? 🧩\n\n💡 Tirtha (crossing), shrine (holy place), pilgrimage (journey), relic (sacred remains, like the Buddha's in stupas). 🧠 'T-S-P-R: Travel Starts, Pray, Remember.'",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Pilgrim Places",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Sabarimala temple in Kerala's forested hills is dedicated to this deity.",
+          "answer": "Who is Lord Ayyappa? 🛕\n\n💡 Millions trek to Sabarimala, wearing black and following 41-day vows. 🧠 Sabari-mala = Ayyappa's hill.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Akal Takht is part of the Golden Temple complex in this city.",
+          "answer": "What is Amritsar? ✨\n\n💡 The Akal Takht ('throne of the timeless one') is the highest seat of Sikh authority. The Golden Temple is NOT a UNESCO World Heritage Site. 🧠 Golden Temple + Akal Takht = Amritsar.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The Pandharpur Wari, an 800-year-old walking pilgrimage to Lord Vitthal, is in this state.",
+          "answer": "What is Maharashtra? 🚶‍♂️\n\n💡 Warkaris walk to Pandharpur carrying the padukas of Sant Dnyaneshwar and Tukaram. 🧠 Wari = walk; Vitthal = Maharashtra.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Kumbh Mela, on UNESCO's Intangible Cultural Heritage list, is held at these four places.",
+          "answer": "What are Prayagraj, Haridwar, Nashik and Ujjain? 🪔\n\n💡 Legend says drops of amrit fell at these four places during the churning of the ocean (amrit manthan). It is NOT held at Varanasi or Mathura. 🧠 'PHNU': Prayag, Haridwar, Nashik, Ujjain.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Match: Vaishno Devi, Lord Balaji, Tiruvannamalai, Lord Shiva ↔ Katra, Tirumala Hills, Tamil Nadu, Mount Kailash.",
+          "answer": "What is Vaishno Devi–Katra, Balaji–Tirumala, Tiruvannamalai–Tamil Nadu, Shiva–Mount Kailash? 🧩\n\n💡 Katra is the base for Vaishno Devi (J&K). Tirumala is in Andhra Pradesh, Tiruvannamalai is in Tamil Nadu, and Kailash is Shiva's abode. 🧠 Don't mix up Tirumala (AP) and Tiruvannamalai (TN)!",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Odd one out on UNESCO World Heritage status: Mahabodhi Temple (Bodh Gaya), Sanchi Stupa, Golden Temple, Hampi.",
+          "answer": "What is the Golden Temple? 🏅\n\n💡 The Golden Temple is hugely important but is not (yet) a UNESCO World Heritage Site. The other three are. 🧠 Famous ≠ UNESCO-listed.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Communities Who Came",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Parsis follow this religion and came to India escaping persecution in Persia after the 7th-century Islamic conquest.",
+          "answer": "What is Zoroastrianism? 🔥\n\n💡 Parsis landed in Gujarat (Sanjan). Their holy fire burns at the Udvada Atash Behram. 🧠 Parsi = from Pars (Persia).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The ancient sacred text of the Parsis.",
+          "answer": "What is the Avesta (Zend Avesta)? 📕\n\n💡 Tripitaka = Buddhist, Torah = Jewish, Bible = Christian, Avesta = Zoroastrian. 🧠 'A' for Ahura Mazda and Avesta.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "India's oldest mosque, built by Arab merchants in Kerala.",
+          "answer": "What is the Cheraman Juma Masjid? 🕌\n\n💡 Arab merchants came as PEACEFUL TRADERS to the west coast from the 7th century, not as conquerors. 🧠 Cheraman (a Chera king's name) = Kerala.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "This community of African origin was brought to India as slaves by Arab, Portuguese and British traders.",
+          "answer": "Who are the Siddis? 🌍\n\n💡 Siddis live in Gujarat, Karnataka and other states, and some are listed as a Scheduled TRIBE, not Caste. 🧠 Siddi = African roots in India.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "After taking refuge in India in 1959, Tibetans spread this traditional system of medicine.",
+          "answer": "What is Sowa Rigpa? 🌿\n\n💡 Sowa Rigpa ('science of healing') is centred in Dharamshala, home of the Dalai Lama. 🧠 Sowa = healing; it came with the Tibetans.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. (a) Arab merchants (b) Bahais (c) Tibetans (d) Parsis ↔ (i) Dharamshala (ii) Udvada fire temple (iii) Lotus Temple (iv) Cheraman Juma Masjid",
+          "answer": "What is (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)? 🧩\n\n💡 Arabs = Cheraman mosque, Bahais = Lotus Temple (Delhi), Tibetans = Dharamshala, Parsis = Udvada. 🧠 Each community → its landmark.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Faith & Friendship",
+      "questions": [
+        {
+          "value": 100,
+          "question": "'I am proud to belong to a nation which has sheltered the persecuted…' Who said this, and where?",
+          "answer": "Who is Swami Vivekananda, at Chicago (1893)? 🎤\n\n💡 He said it at the World's Parliament of Religions in Chicago, 1893, starting with 'Sisters and brothers of America'. 🧠 Vivekananda + Chicago + 1893.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "He founded the Bahai faith in Persia in the mid-19th century, teaching the unity of all people.",
+          "answer": "Who is Baha'u'llah? ☮️\n\n💡 The Bahai Lotus Temple in Delhi is open to people of all faiths. 🧠 Baha'u'llah → Bahai.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "A Warsaw memorial honours this Indian king who sheltered Polish children during World War II.",
+          "answer": "Who is Jam Saheb Digvijaysinhji of Nawanagar? 🇵🇱\n\n💡 He gave a home to about 1,000 Polish children near Jamnagar. Poland calls him the 'Good Maharaja'. 🧠 Digvijay = victory of kindness.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Dalai Lama's commitments promote these two Indian values.",
+          "answer": "What are karuna (compassion) and ahimsa (non-violence)? 🕊️\n\n💡 The Dalai Lama often calls compassion and non-violence India's gifts to the world. 🧠 K + A = Kindness + Avoiding harm.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Abdul Hai, chief justice in Akbar's court, and Lady Juliana, a royal palace doctor, both belonged to this community.",
+          "answer": "What are the Armenians? ⚖️\n\n💡 Armenian Christians came as traders and served in the Mughal court. 🧠 Armenians in Akbar's court: a judge and a doctor.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Statement 1: In the 4th century CE, Syriac-speaking Christian groups faced persecution. Statement 2: Their beliefs differed from the official church, and they were suspected of helping Persia's enemies. Which option?",
+          "answer": "What is 'both true, and Statement 2 explains Statement 1'? 🧠\n\n💡 They were persecuted BECAUSE of their beliefs and suspected loyalties, so S2 explains S1. Many settled on the Malabar coast. 🧠 'Because' fits, so choose (A).",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Sacred Nature",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Niyam Dongar hill in the Niyamgiri range (Odisha) is sacred to this tribe.",
+          "answer": "Who are the Dongria Kondh? ⛰️\n\n💡 The Dongria Kondh worship Niyam Raja, the hill-god who provides everything. Niyamgiri is in ODISHA. 🧠 'Dongar' = hill, so the Dongria are hill people.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Mount Taranaki (Taranaki Maunga) in this country was granted 'legal personhood' in 2025.",
+          "answer": "What is New Zealand? 🗻\n\n💡 New Zealand's parliament gave the mountain the same legal rights as a person, honouring Māori beliefs. 🧠 A mountain with rights like a person!",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Both Zoroastrianism and the ancient Vedic tradition give great importance to this in their rituals.",
+          "answer": "What is fire (fire worship)? 🔥\n\n💡 Both share Indo-Iranian roots. Vedic yajnas and Parsi fire temples both honour fire. 🧠 Agni in the Vedas, Atash for the Parsis.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which is correct? (A) Rivers have been worshipped in India since Vedic times (B) Sacred geography exists only in India (C) Pilgrim routes never overlapped trade routes",
+          "answer": "What is (A)? 🏞️\n\n💡 Rivers have been sacred since the Rig Veda. Sacred geography exists worldwide, and pilgrim and trade routes often overlapped. 🧠 'Only' and 'never' = false.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Kumbh Mela's origin is linked to this legend.",
+          "answer": "What is the churning of the ocean (amrit manthan)? 🌊\n\n💡 Drops of amrit (nectar) fell at the four Kumbh sites as gods and demons fought over the pot (kumbh). 🧠 Kumbh = pot of nectar.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Find the error. 'The Yamuna in the North, the Mahanadi in the South and the Kaveri in the East are sacred rivers.'",
+          "answer": "What is: the Mahanadi is in the East and the Kaveri is in the South? 🧭\n\n💡 The Mahanadi flows through Odisha (east). The Kaveri flows through Karnataka and Tamil Nadu (south). 🧠 Kaveri = Karnataka → south.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Identify & Match (HOTS)",
+      "questions": [
+        {
+          "value": 100,
+          "question": "This Sikh holy site is NOT on the UNESCO World Heritage list, though tens of thousands of people eat at its free langar every day.",
+          "answer": "What is the Golden Temple (Harmandir Sahib)? 🍲\n\n💡 The Golden Temple's langar feeds everyone for free, regardless of religion. 🧠 Langar = community kitchen.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Udvada Atash Behram, where a sacred fire has burned for centuries, is in this state.",
+          "answer": "What is Gujarat? 🔥\n\n💡 Parsis first landed in Gujarat. Udvada holds their holiest fire. 🧠 Parsis + Gujarat = Sanjan, Udvada, Navsari.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Swami Vivekananda : Chicago :: Dalai Lama : ______",
+          "answer": "What is Dharamshala (McLeod Ganj)? 🔗\n\n💡 Each person is paired with the place linked to them. The Dalai Lama's exile home is Dharamshala, Himachal Pradesh. 🧠 'Little Lhasa' = Dharamshala.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Select the correct statements about the Siddis: (i) African origin (ii) Brought as slaves between the 7th and 19th centuries (iii) Designated a Scheduled Caste.",
+          "answer": "What is (i) and (ii) only? ✅\n\n💡 The Siddis are recognised as a Scheduled TRIBE in some states, not a Scheduled Caste. 🧠 Tribe ≠ Caste.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Arab merchants: (i) settled on the west coast from the 7th century (ii) came as conquerors (iii) Cheraman Juma Masjid is India's oldest mosque. Which are correct?",
+          "answer": "What is (i) and (iii) only? ⚓\n\n💡 They came as PEACEFUL TRADERS. 🧠 Merchants carry goods, not swords.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Name the four sacred sites in this order: Buddha's enlightenment (Bihar); Kashi on the Ganga; a Sufi dargah in Rajasthan; the Sikh shrine in Punjab.",
+          "answer": "What are Bodh Gaya, Varanasi, Ajmer Sharif and the Golden Temple (Amritsar)? 🗺️\n\n💡 Map questions often ask you to place shrines. Bodh Gaya (Bihar), Varanasi (UP), Ajmer Sharif (Rajasthan), Golden Temple (Punjab). 🧠 East to west: Bihar → UP → Rajasthan → Punjab.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

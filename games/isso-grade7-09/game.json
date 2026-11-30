@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-09",
+  "name": "ISSO Grade 7 — Board 9: The State, Governments & the Constitution",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "The State & Its Parts",
+      "questions": [
+        {
+          "value": 100,
+          "question": "This US President called democracy 'government of the people, by the people, for the people' in his Gettysburg Address.",
+          "answer": "Who is Abraham Lincoln? 🎩\n\n💡 Lincoln, the 16th US President, gave the speech in 1863 during the Civil War. 🧠 'Of, by, for' = Lincoln's three little words.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Name the four essential parts of a state.",
+          "answer": "What are people, territory (land), government and sovereignty? 🧱\n\n💡 A state needs all four. Sovereignty means freedom to decide without outside control. 🧠 'PLGS: People Live, Govern, Self-rule.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Which feature of a state means it can make decisions without outside interference?",
+          "answer": "What is sovereignty? 👑\n\n💡 A sovereign India can make its own laws and foreign policy. No foreign power can dictate to it. 🧠 Sovereign = the boss of itself.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "This branch of government IMPLEMENTS laws and policies.",
+          "answer": "What is the executive? ⚙️\n\n💡 Legislature = makes laws, executive = carries them out, judiciary = interprets them and settles disputes. 🧠 Execute = carry out.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which is NOT a job of the police? Maintaining law and order, ensuring safety, running awareness programmes, dispensing justice.",
+          "answer": "What is dispensing justice? ⚖️\n\n💡 Justice is given by COURTS (judiciary). Police are part of the executive. 🧠 Police catch; courts judge.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. Legislative, Judicial, Executive ↔ (i) creating rules (ii) ensuring rules are followed (iii) implementing rules and running the country",
+          "answer": "What is Legislative–(i), Judicial–(ii), Executive–(iii)? 🧩\n\n💡 The legislature creates, the judiciary checks rules are followed, and the executive implements. 🧠 Make → Check → Do.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Types of Government",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Government by a small, powerful group, from the Greek 'oligos' (few) and 'arkho' (rule).",
+          "answer": "What is oligarchy? 💼\n\n💡 Oligarchy = rule by a FEW (often wealthy families). Both book statements are true. 🧠 Oli-garchy = 'only a little group'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A government run by religious rules and religious leaders, like Vatican City.",
+          "answer": "What is theocracy? ⛪\n\n💡 Theos = god. A secular system is the OPPOSITE of a theocracy. 🧠 Theo = God-rule.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This country is famous for direct democracy, where citizens vote directly on issues through referendums.",
+          "answer": "What is Switzerland? 🇨🇭\n\n💡 The Swiss vote on many laws themselves. India is a REPRESENTATIVE democracy. 🧠 Swiss = citizens vote on everything.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "UK : Monarch :: India : ______",
+          "answer": "What is the President? 🔗\n\n💡 Both are the ceremonial HEAD OF STATE. Real power lies with the PM and cabinet. 🧠 Head of state ≠ head of government.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which statement about India's head of state is INCORRECT? (A) Not hereditary (B) Elected directly by the people (C) Elected by elected representatives",
+          "answer": "What is (B)? 🗳️\n\n💡 The President is elected INDIRECTLY by an electoral college of MPs and MLAs. 🧠 People elect MPs/MLAs → they elect the President.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. (a) Presidential (b) Constitutional monarchy (c) Parliamentary republic (d) Direct democracy ↔ (i) hereditary king or queen as head of state (ii) citizens vote directly on policies (iii) one person is head of state and government (iv) elected president as head of state",
+          "answer": "What is (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)? 🧩\n\n💡 Presidential (USA) = one person is both heads. Constitutional monarchy (UK) = hereditary monarch. Parliamentary republic (India) = elected president. Direct democracy (Switzerland) = citizens vote on policies. 🧠 Link each to a country first.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "How Government Works",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The permanent executive made of civil servants selected through exams like the UPSC.",
+          "answer": "What is the bureaucracy? 🗂️\n\n💡 Ministers (political executive) change after elections. Civil servants stay. BOTH implement laws. 🧠 Bureau = desk; bureaucrats run the desks.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A law that lets citizens ask the government for information about its policies and actions.",
+          "answer": "What is the Right to Information (RTI)? 📨\n\n💡 RTI (2005) lets citizens get answers within 30 days, making government transparent. 🧠 RTI = Right To Inquire.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "What do the political executive and the permanent executive have in common?",
+          "answer": "What is: both implement laws and policies? 🤝\n\n💡 Ministers are elected for 5 years and civil servants are selected through the UPSC, but both carry out laws. 🧠 Different entry, same job.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which is NOT a characteristic of a theocracy? (A) Ruled by religious rules (B) Religious leaders hold authority (C) The system is secular",
+          "answer": "What is (C)? 🚫\n\n💡 Secular means NOT based on religion, the opposite of a theocracy. 🧠 Secular vs theocracy = opposites.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Key functions of the bureaucracy: (i) link citizens and government (ii) implement laws and schemes (iii) keep records (iv) make laws (v) resolve disputes. Which ones?",
+          "answer": "What is (i), (ii) and (iii) only? 📋\n\n💡 Making laws = legislature. Resolving disputes = judiciary. 🧠 Bureaucrats DO, they don't make laws or judge.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: How many are correct? Agriculture & foreign affairs – Central; Police & hospitals – State; Parks & street lights – Local; Interpreting laws – Judiciary.",
+          "answer": "What is three pairs? 🔢\n\n💡 Agriculture is a STATE subject (foreign affairs is central). The other three are right. 🧠 Farms are a state matter.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Making the Constitution",
+      "questions": [
+        {
+          "value": 100,
+          "question": "He chaired the Drafting Committee of the Constitution.",
+          "answer": "Who is Dr B. R. Ambedkar? 📘\n\n💡 Dr Ambedkar is called the 'chief architect' of the Constitution. 🧠 Ambedkar = Architect (A-A).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "He was the (permanent) Chairman/President of the Constituent Assembly.",
+          "answer": "Who is Dr Rajendra Prasad? 🏛️\n\n💡 Rajendra Prasad presided over the Assembly and became India's first President. Dr Sachchidananda Sinha was the INTERIM chairman. 🧠 Prasad = President (both P).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Odd one out on the basis of Constituent Assembly membership: Sachchidananda Sinha, B. R. Ambedkar, Rajendra Prasad, Mahatma Gandhi.",
+          "answer": "Who is Mahatma Gandhi? 🎯\n\n💡 Gandhiji was NOT a member of the Constituent Assembly. 🧠 The Father of the Nation was not in the Assembly hall.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Constitution came into force on this date, now Republic Day.",
+          "answer": "What is 26 January 1950? 🇮🇳\n\n💡 It was adopted on 26 November 1949 (Constitution Day) and came into force on 26 January 1950. 🧠 Nov = adopted, Jan = started.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "The Constituent Assembly first had ___ members, reduced to ___ after Partition, with ___ women initially.",
+          "answer": "What are 389, 299 and 15? 🔢\n\n💡 389 → 299 after Partition, and 15 women members. Members were elected by PROVINCIAL ASSEMBLIES, not directly by the people. 🧠 '389 minus 90 = 299.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: The Declaration of the Rights of Man and of the Citizen (liberty, equality, fraternity) came from this revolution in this year.",
+          "answer": "What is the French Revolution, 1789? 🇫🇷\n\n💡 India's Preamble borrowed 'Liberty, Equality, Fraternity' from France. 🧠 '1789 = French ideals.'",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Preamble Power",
+      "questions": [
+        {
+          "value": 100,
+          "question": "The Preamble word meaning the head of state is ELECTED, not hereditary.",
+          "answer": "What is Republic? 🗳️\n\n💡 Republic = elected head of state, like India's President. A monarchy has a hereditary king. 🧠 Republic = Public chooses.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "A student writes a respectful blog criticising a new traffic rule. Which Preamble ideal is she using?",
+          "answer": "What is Liberty? ✍️\n\n💡 Liberty covers freedom of thought, expression and belief, within reasonable limits. 🧠 Liberty = freedom to speak your mind.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "'All of us should behave as if we are members of the same family.' Which Preamble ideal?",
+          "answer": "What is Fraternity? 🤗\n\n💡 Fraternity = brotherhood or sisterhood. No citizen treats another as inferior. 🧠 Frater = brother.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which amendment added 'Socialist' and 'Secular' to the Preamble?",
+          "answer": "What is the 42nd Amendment (1976)? ➕\n\n💡 The 42nd Amendment (1976) added 'Socialist', 'Secular' and 'Integrity'. The 44th (1978) undid some 42nd changes. 🧠 '42 added the S-words.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "USA : Independent judiciary :: Ireland : ______",
+          "answer": "What are the Directive Principles of State Policy? 🇮🇪\n\n💡 India borrowed from many places. USA = fundamental rights and judicial review, Ireland = DPSP, UK = parliamentary system, France = liberty, equality, fraternity. 🧠 Ireland → 'I Direct'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Identify. P: wealth is made by society and should be shared. Q: equal respect for all religions. R: behave like one family. S: no unreasonable limits on thought and expression.",
+          "answer": "What is P = Socialist, Q = Secular, R = Fraternity, S = Liberty? 🧩\n\n💡 Shared wealth = Socialist, equal respect for faiths = Secular, one family = Fraternity, free thought = Liberty. 🧠 Match each clue word: share, religion, family, freedom.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Articles & Facts",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Article 14 guarantees this.",
+          "answer": "What is equality before the law? ⚖️\n\n💡 Article 14 says everyone is equal before the law. 🧠 '14 = Equal for all.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Article 21A gives children aged 6–14 this right.",
+          "answer": "What is the Right to Education? 🎒\n\n💡 Article 21A was added in 2002 and enforced by the RTE Act, 2009. Article 21 itself = life and personal liberty. 🧠 21 = Life, 21A = Alphabet (school).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Article 41 : Welfare government :: ______ : Uniform Civil Code",
+          "answer": "What is Article 44? 🔗\n\n💡 Article 44 (a DPSP) asks the state to work towards a Uniform Civil Code. Article 48A = environment protection. 🧠 '44 = UCC.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Panchayati Raj system was not in the original Constitution. It was added in 1992 by this amendment.",
+          "answer": "What is the 73rd Amendment? 🏘️\n\n💡 The 73rd Amendment (1992) gave constitutional status to panchayats, and the 74th did so for municipalities. 🧠 '73 = villages, 74 = cities.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "When it came into effect in 1950, the Constitution had ___ parts and ___ schedules. Today it has 12 schedules.",
+          "answer": "What are 22 parts and 8 schedules? 📖\n\n💡 It started with 22 parts and 8 schedules and is the world's LONGEST written constitution. 🧠 '22-8' in 1950, now 12 schedules.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: True/False. (i) The Constitution can never be changed (ii) Citizens can go to court over Fundamental Rights violations (iii) Secularism means India has an official religion (iv) DPSPs are enforceable in court",
+          "answer": "What is F, T, F, F? ✅\n\n💡 It CAN be amended, India has NO official religion, and DPSPs are guidelines that courts can't enforce. Only (ii) is true. 🧠 Fundamental Rights = enforceable; DPSP = advisory.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

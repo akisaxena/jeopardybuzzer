@@ -114,6 +114,7 @@ body {
   color: #ffcc33;
   font-size: clamp(1.6rem, 3.6vw, 3rem);
   font-weight: 700;
+  white-space: pre-line;
 }
 
 .winner {

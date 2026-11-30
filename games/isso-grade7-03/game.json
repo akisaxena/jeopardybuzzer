@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-03",
+  "name": "ISSO Grade 7 — Board 3: India's Agricultural Journey",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Crop Seasons",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Crops sown with the monsoon (June–July) and harvested in autumn are called this.",
+          "answer": "What are kharif crops? 🌧️\n\n💡 Kharif = monsoon crops such as rice, maize, bajra, cotton and sugarcane. 🧠 'Kharif = Krops of the rainy season.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Crops sown in winter (Oct–Nov) and harvested in spring, like wheat, gram, mustard, peas and barley.",
+          "answer": "What are rabi crops? ❄️\n\n💡 Rabi means spring in Arabic, which is when these winter crops are harvested. 🧠 'Rabi = Rabbit in a winter coat.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Short summer-season crops grown between rabi and kharif, like watermelon, cucumber and muskmelon.",
+          "answer": "What are zaid crops? 🍉\n\n💡 Zaid crops grow in the short hot season (March–June). Watermelon is the classic exam example. 🧠 'Zaid = Zummer (summer) fruit.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which is NOT a monsoon (kharif) crop: Rice, Maize, Barley, Bajra?",
+          "answer": "What is barley? 🌾\n\n💡 Barley is a RABI (winter) crop. Rice, maize and bajra are kharif. 🧠 Barley and wheat are winter twins.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Rice : Kharif :: Gram : ______",
+          "answer": "What is rabi? 🔗\n\n💡 Gram (chana) is a winter pulse, so it's rabi. Cotton and sugarcane are kharif, and watermelon is zaid. 🧠 Chana with chai in winter.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: In a Venn diagram, Bajra and Cotton are in circle X and Peas is in circle Y. Identify X and Y.",
+          "answer": "What is X = Kharif, Y = Rabi? ⭕\n\n💡 Bajra and cotton depend on the monsoon (kharif). Peas grow in winter (rabi). 🧠 Sort by season: rain → kharif, cold → rabi.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Soils of India",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Which soil is also called 'cotton soil' and is common in Maharashtra and Gujarat?",
+          "answer": "What is black soil (regur)? ⚫\n\n💡 Black soil holds moisture well and is perfect for cotton. It formed from Deccan lava rocks. 🧠 Black soil = cotton's best friend.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The fertile soil deposited by rivers in the Northern Plains, made of silt.",
+          "answer": "What is alluvial soil? 🏞️\n\n💡 Rivers like the Ganga leave silt behind, making very fertile alluvial soil. 🧠 Alluvial = 'all of the river's gift'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "This soil is red because it contains a lot of this element.",
+          "answer": "What is iron? 🔴\n\n💡 Iron oxides (like rust) give red soil its colour. 🧠 Red like rust = iron.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Laterite soil is used to make these building materials.",
+          "answer": "What are bricks (brick earth)? 🧱\n\n💡 Laterite hardens when exposed to air, so it's cut into bricks. 'Later' comes from the Latin for brick. 🧠 LATERite = LATERal bricks.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Black soil is found in which states: Maharashtra, Gujarat, Karnataka, Andhra Pradesh?",
+          "answer": "What are all four? 🗺️\n\n💡 Black soil spreads over the Deccan lava region: Maharashtra, Gujarat, MP, Karnataka, Andhra Pradesh and Telangana. 🧠 Deccan = black soil land.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match. (a) Black (b) Laterite (c) Red (d) Alluvial ↔ (i) Brick earth (ii) Cotton soil (iii) Silt (iv) Iron",
+          "answer": "What is (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)? 🧩\n\n💡 Black = cotton, Laterite = brick, Red = iron, Alluvial = silt. 🧠 'Cotton Bricks Iron Silt' in the order B-L-R-A.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Water & Farming Methods",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Growing plants in nutrient-rich water without any soil.",
+          "answer": "What is hydroponics? 💧\n\n💡 Hydro = water, ponos = work. The minerals go straight to the roots. 🧠 Hydro-ponics = water does the work.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Step farming cut into hillsides that helps prevent soil erosion.",
+          "answer": "What is terrace farming? 🪜\n\n💡 The steps slow down rainwater so it doesn't wash soil away. It is common in hilly states, not in flat Haryana or Gujarat. 🧠 Terraces = stairs for crops.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Bamboo drip irrigation, where bamboo pipes carry stream water to plants, is mostly practised in this part of India.",
+          "answer": "What is North-East India (Meghalaya)? 🎋\n\n💡 Khasi and Jaintia farmers have used bamboo pipes for about 200 years, especially for betel leaf and pepper. 🧠 Bamboo grows everywhere in the North-East.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Trickle irrigation is another name for this water-saving method.",
+          "answer": "What is drip irrigation? 💦\n\n💡 Drip irrigation lets water trickle slowly to each plant's roots, saving water. 🧠 Drip = trickle = drop by drop.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Removing the edible grain from the straw or husk, by hand or machine.",
+          "answer": "What is threshing? 🌾\n\n💡 Threshing separates grain from stalks. Harvesting is cutting the crop, and winnowing separates grain from chaff using wind. 🧠 Harvest → Thresh → Winnow.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: The FAO recognises three globally important agricultural heritage systems in India. Name them.",
+          "answer": "What are Kashmir saffron farming, Koraput (Odisha) tribal farming, and Kuttanad (Kerala) below-sea-level farming? 🏅\n\n💡 All three are FAO GIAHS sites, so the answer is 'all of the above'. Kuttanad farms below sea level, and Koraput blends farming with forest management. 🧠 'K-K-K': Kashmir, Koraput, Kuttanad.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Revolutions & Schemes",
+      "questions": [
+        {
+          "value": 100,
+          "question": "He is called the architect (father) of India's Green Revolution.",
+          "answer": "Who is Dr M. S. Swaminathan? 🌱\n\n💡 Swaminathan helped bring high-yielding wheat and rice seeds in the 1960s. Dr Verghese Kurien led the WHITE (milk) revolution. 🧠 Green = Swaminathan, White = Kurien.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This state became the world's first 100% organic state.",
+          "answer": "What is Sikkim? 🍃\n\n💡 Sikkim went fully organic in 2016, with no chemical fertilisers or pesticides. 🧠 'Sikkim = Sikk of chemicals.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Pradhan Mantri Fasal Bima Yojana gives farmers this.",
+          "answer": "What is financial assistance (crop insurance)? 🛡️\n\n💡 Fasal = crop, Bima = insurance. It pays farmers when crops fail because of natural disasters. 🧠 Bima = insurance (think LIC = Life Insurance).",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Pisciculture is the rearing of this.",
+          "answer": "What is fish? 🐟\n\n💡 Pisces = fish. Sericulture = silkworms, apiculture = bees, poultry = hens. 🧠 Pisces the zodiac sign is two fish.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "India is divided into how many agro-climatic zones?",
+          "answer": "What is 15? 🗺️\n\n💡 The Planning Commission divided India into 15 agro-climatic zones based on soil, climate, rainfall and terrain. 🧠 '15 zones, like 15 August.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: How many are correctly matched? Terrace farming – prevents soil erosion; ICAR – Indian Council for Agro Resources; Drip irrigation – trickle irrigation; Kuhl – waterhouse",
+          "answer": "What is 2? 🔢\n\n💡 Only terrace–erosion and drip–trickle are right. ICAR is the Indian Council of Agricultural RESEARCH, and kuhls are traditional irrigation CHANNELS in Himachal. 🧠 Check every word of an acronym.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Traditional Wisdom",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Panchagavya is a mixture of five cow products: milk, curd, ghee, urine and ___.",
+          "answer": "What is dung? 🐄\n\n💡 Panch = five, gavya = from the cow. BUTTER is NOT one of the five, which makes it a classic trap. 🧠 Milk, curd, ghee, urine, dung = 'My Cow Gives Useful Dung'.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This term means a farming system where cows give manure for fertiliser and bullocks plough the fields.",
+          "answer": "What is Gokrishi? 🐂\n\n💡 Go = cow, krishi = agriculture. It is a holistic cow-based farming cycle. 🧠 Go + Krishi = cow + farming.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The ancient text Amarakosha describes how many types of agricultural land based on soil fertility?",
+          "answer": "What is 12? 📜\n\n💡 The Amarakosha (a Sanskrit thesaurus) lists 12 types of land by fertility. 🧠 '12 months, 12 lands.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Which is NOT an oilseed: Castor, Mustard, Linseed, Fenugreek?",
+          "answer": "What is fenugreek (methi)? 🌿\n\n💡 Fenugreek is a legume or spice. Castor, mustard and linseed are pressed for oil. 🧠 Methi goes in dal, not in an oil press.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Statement 1: Farming also includes rearing livestock. Statement 2: India's farming blends traditional and modern practices. Which are true?",
+          "answer": "What is 'both statements are true'? ✅\n\n💡 Farming covers crops plus animals (cows, goats, poultry, fish), and India mixes old wisdom with new technology. 🧠 Agriculture = crops + cattle.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which are true about traditional farming families? (i) They add income by rearing cows, goats, poultry, fish (ii) They rely only on crops (iii) Landholdings shrink over generations (iv) They have no income except crops",
+          "answer": "What is (i) and (iii) only? 🏡\n\n💡 Families diversify their income, and land gets divided among children so holdings shrink. 'Solely' and 'no other' are the red-flag words. 🧠 Watch for 'only/solely/never'.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Fill the Blank (HOTS)",
+      "questions": [
+        {
+          "value": 100,
+          "question": "______ is the original rock from which new rocks and soils form through weathering and erosion.",
+          "answer": "What is bedrock? 🪨\n\n💡 Bedrock lies under the soil and is the 'parent' of soil. 🧠 Bed-rock = the bed that soil sleeps on.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "The Phad irrigation system is traditionally found in this state (not Bihar!).",
+          "answer": "What is Maharashtra? 💧\n\n💡 Phad is a community canal system in north-west Maharashtra (Tapi basin). The book's statement 'only found in Bihar' is FALSE. 🧠 Phad = Fields of Dhule and Nashik in Maharashtra.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Traditional agriculture sees soil as a system. ___ is the main source of ___ for the plant.",
+          "answer": "What are humus and nutrients? 🍂\n\n💡 Humus (decayed plant and animal matter) feeds nutrients to the soil. Bacteria and fungi turn them into forms the plant can absorb. The book's answer chain is Manures, Humus, Nutrients, Fungi, Plant. 🧠 Humus = soil's food.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Fenugreek : legume :: Mustard : ______",
+          "answer": "What is an oilseed? 🔗\n\n💡 Mustard seeds are crushed for mustard oil, so it's an oilseed. Fenugreek belongs to the pea (legume) family. 🧠 Sarson ka tel = mustard oil.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Sericulture : silkworms :: Apiculture : ______",
+          "answer": "What are honey bees? 🐝\n\n💡 Apis is Latin for bee. 🧠 'Api' = 'Apis' = bees.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: On a soil map, which soil covers most of the Ganga plains, and which covers the Deccan lava plateau?",
+          "answer": "What are alluvial soil (Ganga plains) and black soil (Deccan plateau)? 🗺️\n\n💡 Map questions test where each soil is: alluvial in the north plains, black on the Deccan, red in the east and south, and alpine or mountain soils in the Himalayas. 🧠 Rivers drop alluvium; lava leaves black soil.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}

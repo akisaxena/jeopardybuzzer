@@ -1,0 +1,289 @@
+{
+  "id": "isso-grade7-01",
+  "name": "ISSO Grade 7 — Board 1: India's Geographical Diversity",
+  "createdAt": "2026-11-30T00:00:00Z",
+  "categories": [
+    {
+      "name": "Mighty Mountains",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Name the three parallel ranges of the Himalayas, from north (highest) to south (lowest).",
+          "answer": "What are the Himadri, Himachal and Shivalik? 🏔️\n\n💡 Himadri (Greater Himalaya) is the highest and most rugged, Himachal lies south of it, and Shivalik is the outer, lowest range. 🧠 'H-H-S: High, Hill, Small' — heights fall as you go south.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Which mountain range in north-western India is among the OLDEST fold mountains in the world and helps stop the Thar desert from spreading east?",
+          "answer": "What are the Aravallis? ⛰️\n\n💡 The Aravallis are very old and worn down, so most hills are only 300–900 m (Guru Shikhar near Mount Abu is the highest point). 🧠 'Aravalli = Ancient' — both start with A.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The northern part of the Western Ghats is known by this name.",
+          "answer": "What are the Sahyadri Hills? 🌧️\n\n💡 Sahyadri is the NORTHERN part of the Western Ghats, not the southern part. That is a common trap in statement questions. The Western Ghats are also a UNESCO World Heritage Site. 🧠 'Sahyadri starts up north near Shivaji's forts.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Name the three hill groups of the Meghalaya Plateau, famous for greenery, heavy rain and waterfalls.",
+          "answer": "What are the Garo, Khasi and Jaintia Hills? 💦\n\n💡 From west to east, Meghalaya's plateau has the Garo, Khasi and Jaintia hills, and the workbook says 'All of these' are known for heavy rain and waterfalls. 🧠 'Go Khasi Jaldi' = Garo–Khasi–Jaintia, west to east.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which statement about the Aravallis is INCORRECT? (A) Oldest fold mountains (B) Restrict desertification (C) Most hills are 900–2000 m high (D) Rich in marble, granite, zinc, copper",
+          "answer": "What is (C)? ❌\n\n💡 Most Aravalli hills are only 300–900 m high because millions of years of erosion wore them down. Only Guru Shikhar (Mount Abu) is over 1700 m. 🧠 Old mountains are SHORT mountains, like a pencil that has been sharpened a lot.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Match them up. Himadri, Himachal, Shivalik ↔ (i) highest and most rugged, (ii) lies south of the Greater Himalaya, (iii) outer-most range. Give the correct matching.",
+          "answer": "What is Himadri–(i), Himachal–(ii), Shivalik–(iii)? 🧩\n\n💡 Read the ranges from north to south and the features line up in order. The outer, lowest Shivaliks face the plains. 🧠 Same order in, same order out: (a)-(i), (b)-(ii), (c)-(iii).",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Rivers, Deltas & Coasts",
+      "questions": [
+        {
+          "value": 100,
+          "question": "This river, the main source stream of the Ganga, begins at Gaumukh ('Cow's Mouth') at the Gangotri glacier.",
+          "answer": "What is the Bhagirathi? 🐄\n\n💡 The Bhagirathi rises at Gaumukh and joins the Alaknanda at Devprayag to form the Ganga. 🧠 King Bhagiratha brought the Ganga down to Earth, so the first stream carries his name.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "This delta, shared by India and Bangladesh, is home to the Royal Bengal Tiger and mangrove forests and is a UNESCO site.",
+          "answer": "What is the Ganga–Brahmaputra (Sundarbans) Delta? 🐅\n\n💡 It is the world's largest delta, about half in India and half in Bangladesh, and covered in Sundari mangroves. That is where the name Sundarbans comes from. 🧠 Sundari trees + tigers = Sundarbans.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "The west-flowing Narmada and Tapti form these at their mouths, instead of deltas.",
+          "answer": "What are estuaries? 🌊\n\n💡 West-coast rivers are short and fast and flow through rift valleys, so they make estuaries. The Narmada and Tapti form the LARGEST estuaries, not the smallest. 🧠 East coast = deltas (D for Down-to-the-Bay); West coast = estuaries.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Mawlynnong in Meghalaya is famous for these bridges made from the roots of the Indian rubber tree.",
+          "answer": "What are living root bridges? 🌳\n\n💡 The Khasi people guide Ficus elastica roots across streams until they grow into strong bridges. Mawlynnong (East Khasi Hills) is also called Asia's cleanest village. 🧠 'Roots that grow into roads.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Pangong Tso : Ladakh :: Powerhouse Waterfalls : ______",
+          "answer": "What is Kerala? 🔗\n\n💡 Pangong Tso is a lake in Ladakh, and Powerhouse Waterfalls are near Munnar in Kerala. The analogy is place : the state or UT it is in. 🧠 Munnar's tea hills sit in Kerala.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Which statements about the West Coast are correct? (i) It runs from Gujarat to Kerala (ii) Most rivers start in the Western Ghats, flow fast and form estuaries (iii) It has coves, creeks and estuaries (iv) The Narmada and Tapti estuaries are the smallest",
+          "answer": "What is (i), (ii) and (iii) only? ✅\n\n💡 Statement (iv) is the trap. The Narmada and Tapti form the LARGEST estuaries. 🧠 In 'select the correct statements' questions, hunt for the one word that's flipped: smallest/largest, north/south, always/never.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Deserts, Islands & Extremes",
+      "questions": [
+        {
+          "value": 100,
+          "question": "This cold desert in India is called 'Moonland' because of its rugged, moon-like terrain, and winter temperatures can fall below −30 °C.",
+          "answer": "What is Ladakh? 🌙\n\n💡 Ladakh is a high, dry cold desert in the rain shadow of the Himalayas. It is home to snow leopards, ibex and Tibetan antelopes. 🧠 'Ladakh = Land of high passes + Moonland.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "India's only active volcano is on this island in the Andaman and Nicobar group.",
+          "answer": "What is Barren Island? 🌋\n\n💡 Barren Island in the Andaman Sea is India's only confirmed active volcano. 🧠 'Barren' because the lava leaves it bare.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Lakshadweep is an archipelago in the Arabian Sea close to the Malabar coast of this state.",
+          "answer": "What is Kerala? 🏝️\n\n💡 In the workbook, a statement says 'close to the Malabar coast of Gujarat'. That is FALSE, because Malabar is Kerala's coast. 🧠 Malabar = Kerala, as in Malabar parotta.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The Cellular Jail, where many freedom fighters were imprisoned, is on these islands.",
+          "answer": "What are the Andaman and Nicobar Islands? ⛓️\n\n💡 The Cellular Jail ('Kala Pani') is in Port Blair (now Sri Vijaya Puram), Andaman, NOT Lakshadweep. That swap is a favourite exam trap. 🧠 Andaman = Bay of Bengal + jail + volcano.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Which statement about Ladakh is NOT correct? (A) Called 'moonland' (B) Mountains folded when India hit Eurasia (C) Rocks mostly sand and clay (D) The Indus and Brahmaputra originate here",
+          "answer": "What is (D)? 🚫\n\n💡 The Indus and Brahmaputra originate in TIBET (near Mount Kailash and Lake Manasarovar), not in Ladakh. The Indus only flows THROUGH Ladakh. 🧠 'Flows through ≠ starts in.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: If glaciers melt too fast or there is too much rain, water pressure can burst through the natural barrier of a glacial lake. What is this called (book term)?",
+          "answer": "What is a glacial burst (glacial lake outburst flood)? 💥\n\n💡 A glacial lake outburst flood (GLOF) happens when the ice or rock wall holding a glacial lake breaks. That is why the NDMA set up an automatic weather station at a Sikkim glacial lake. 🧠 Cloudburst = from the sky; glacial burst = from a lake.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Climate Clues",
+      "questions": [
+        {
+          "value": 100,
+          "question": "This place in Meghalaya gets the highest average annual rainfall in the world, about 11,000+ mm.",
+          "answer": "What is Mawsynram? ☔\n\n💡 Mawsynram (and nearby Cherrapunji) sit where moist Bay of Bengal winds hit the Khasi hills and are forced up, causing heavy orographic rain. 🧠 'Maw-SYN-ram — rain, rain, rain!'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Seasons happen because of this movement of the Earth.",
+          "answer": "What is the revolution of the Earth around the Sun? 🌍\n\n💡 Revolution (with the tilted axis) gives us seasons, while rotation gives day and night. 🧠 Revolution = Round the Sun = Seasons; Rotation = Day and night.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Due to its subtropical climate with hot summers and cold winters, this region grows most of India's wheat.",
+          "answer": "What are the Northern Plains? 🌾\n\n💡 The fertile alluvial Northern Plains have cool winters, which is perfect for rabi wheat in Punjab, Haryana and UP. 🧠 Wheat likes winter, and the north has real winters.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "The term for poor or delayed rainfall during the monsoon season.",
+          "answer": "What is monsoon failure? 🏜️\n\n💡 Monsoon failure means the monsoon brings far less rain than normal, which hurts farming. 🧠 Fail = the rain fails to come.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Select the INCORRECT match: (A) Himalayas – Alpine (B) Thar – Arid (C) Western coastal strip – Tropical wet (D) Central Deccan Plateau – Temperate",
+          "answer": "What is (D)? 🌡️\n\n💡 The central Deccan Plateau has a SEMI-ARID climate with hot summers and mild winters, not a temperate one. 🧠 The Deccan sits in the rain shadow of the Western Ghats, so it's dry-ish.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Mumbai and Nagpur are at about the same latitude. Why does Mumbai have milder summers while Nagpur bakes?",
+          "answer": "What is the moderating effect of the sea (continentality)? 🌊\n\n💡 Land heats and cools quickly, but the sea does so slowly. Coastal Mumbai stays mild, while inland Nagpur gets extreme temperatures. The book's trap statement says 'both experience cooler summer'. That is false. 🧠 The sea is a giant air-conditioner for coastal cities.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "Analogy Arena",
+      "questions": [
+        {
+          "value": 100,
+          "question": "Barren Island : volcanic island :: Lakshadweep : ______",
+          "answer": "What are coral islands (atolls)? 🪸\n\n💡 Lakshadweep's islands are built by tiny coral animals, while the Andamans include volcanic and mountain islands. 🧠 Lakshadweep = 'lakh islands' made of coral.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "Mawsynram : Meghalaya :: Barren Island : ______",
+          "answer": "What are the Andaman and Nicobar Islands? 🔗\n\n💡 Each place is paired with the state or UT it belongs to. 🧠 Record-holder → its home.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "Himadri : highest range :: Shivalik : ______",
+          "answer": "What is the outermost (lowest) range? 📏\n\n💡 Himadri is the highest and innermost range. Shivalik is the lowest and outermost, facing the plains. 🧠 S for Shivalik = S for South and Small.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "Narmada : estuary :: Mahanadi : ______",
+          "answer": "What is a delta? 🔺\n\n💡 East-flowing rivers (Mahanadi, Godavari, Krishna, Kaveri) build deltas in the Bay of Bengal. West-flowing Narmada and Tapti form estuaries. 🧠 East = dElta.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "Coastal area : moderate temperature :: Inland area : ______",
+          "answer": "What are extreme temperatures? 🔥\n\n💡 Moving inland from the coast, temperatures become more extreme (hotter summers, colder winters). 🧠 Far from the sea = far from comfort.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Polar regions : slanting Sun rays :: Equator : ______. (Bonus: where is the Sun's energy focused on a SMALLER area?)",
+          "answer": "What are nearly perpendicular (vertical) rays, focused on a smaller area at the Equator? ☀️\n\n💡 Vertical rays at the Equator pack the energy into a small area, so it's hot. At the poles the slanting rays spread the same energy over a big area. 🧠 A torch pointed straight down makes a small, bright spot.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    },
+    {
+      "name": "True or False? (HOTS)",
+      "questions": [
+        {
+          "value": 100,
+          "question": "True or False: India has two major island groups, Lakshadweep and the Andaman and Nicobar Islands.",
+          "answer": "What is TRUE? ✅\n\n💡 Lakshadweep (coral islands) is in the Arabian Sea, and Andaman and Nicobar is in the Bay of Bengal. 🧠 West = Lakshadweep (L for Left), East = Andaman.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 200,
+          "question": "True or False: The Western Ghats are a UNESCO World Heritage Site.",
+          "answer": "What is TRUE? ✅\n\n💡 The Western Ghats were declared a UNESCO World Heritage Site in 2012 for their amazing biodiversity. 🧠 One of the world's 'hottest hotspots' of species.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 300,
+          "question": "True or False: Mawlynnong village lies in the West Khasi Hills of Meghalaya.",
+          "answer": "What is FALSE (it is in the East Khasi Hills)? ❌\n\n💡 Mawlynnong is in the EAST Khasi Hills. It's known for living root bridges, bamboo dustbins and being Asia's cleanest village. 🧠 'Clean starts in the East, like the sunrise.'",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 400,
+          "question": "True or False: Since the 19th century, climate change has been driven largely by human activities.",
+          "answer": "What is TRUE? ✅\n\n💡 Burning coal, oil and gas since the Industrial Revolution raised CO₂ levels. Climate change means LONG-TERM change, and it can be regional too. 🧠 Climate = long-term; weather = today.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 500,
+          "question": "True or False: Climate change only happens on a global scale and never on a regional scale.",
+          "answer": "What is FALSE? ❌\n\n💡 Climate change shows up both globally and regionally (for example, glaciers shrinking in the Himalayas). Words like 'only', 'never' or 'always' are red flags in olympiad statements. 🧠 Absolutes are usually false.",
+          "image": null,
+          "answerImage": null
+        },
+        {
+          "value": 600,
+          "question": "HOTS: Monsoon true/false. (i) It shows the link between temperature, pressure and wind. (ii) It reaches the south in early June and covers India by mid-July. (iii) It mainly affects the Atlantic Ocean. Which are true?",
+          "answer": "What is (i) and (ii) only? 🌀\n\n💡 The monsoon is driven by land–sea temperature and pressure differences. It is an INDIAN Ocean system, not an Atlantic one. 🧠 Kerala ~1 June → all India by mid-July.",
+          "image": null,
+          "answerImage": null
+        }
+      ]
+    }
+  ]
+}
