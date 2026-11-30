@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Study Progress</title>
+  <link rel="stylesheet" href="progress.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Study Progress</h1>
+    <nav><a href="/">Home</a> · <a href="/host">Host a game</a></nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <label>Learner (team name):
+        <select id="learner"></select>
+      </label>
+      <p id="countdown" class="muted"></p>
+    </section>
+
+    <p id="empty" class="card" hidden>
+      No results yet. Host a game, give the learner her own team (e.g. “Arya”), and mark
+      Correct/Wrong as usual. Results appear here automatically. Undo and
+      “Return Clue to Board” correct the record too.
+    </p>
+
+    <section class="card" id="next-card">
+      <h2>Next up</h2>
+      <ol id="next-up"></ol>
+      <p class="muted small">Review rounds: on the host page pick the board, then “Play review round”.
+        Only her missed and shaky clues appear. A miss comes back after 2 days and a shaky clue after 7.</p>
+    </section>
+
+    <section class="card" id="plan-card">
+      <h2 id="plan-title">Board sequence</h2>
+      <div id="plan"></div>
+      <p class="legend small">
+        <span class="chip s-none">not started</span>
+        <span class="chip s-low">&lt;50% mastered</span>
+        <span class="chip s-mid">50–79%</span>
+        <span class="chip s-high">80%+</span>
+        <span class="due-badge">N due</span> = clues due for review
+      </p>
+    </section>
+
+    <section class="card" id="sections-card">
+      <h2>Strength by section</h2>
+      <table id="sections"></table>
+    </section>
+
+    <section class="card">
+      <h2>Boards played</h2>
+      <p class="muted small">Mastered = correct on the latest try with no misses, or correct twice in a row since the last miss.
+        Shaky = correct but flagged ⚑ as a guess, or only one correct since a miss.</p>
+      <div id="boards"></div>
+    </section>
+  </main>
+
+  <script src="/shared/ui.js"></script>
+  <script src="progress.js"></script>
+</body>
+</html>

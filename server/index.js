@@ -7,6 +7,7 @@ const multer = require('multer');
 const QRCode = require('qrcode');
 const gameStore = require('./gameStore');
 const sessionStore = require('./sessionStore');
+const progressStore = require('./progressStore');
 const { WebSocketServer } = require('ws');
 const state = require('./state');
 const wsHandlers = require('./wsHandlers');
@@ -36,12 +37,21 @@ app.use('/host', express.static(path.join(__dirname, '..', 'public', 'host')));
 app.use('/buzz', express.static(path.join(__dirname, '..', 'public', 'buzz')));
 app.use('/editor', express.static(path.join(__dirname, '..', 'public', 'editor')));
 app.use('/shared', express.static(path.join(__dirname, '..', 'public', 'shared')));
+app.use('/progress', express.static(path.join(__dirname, '..', 'public', 'progress')));
 // Location-based IDs also support standalone JSON files and non-slug folders.
 app.get('/games/:id/images/:filename', (req, res, next) => {
   res.sendFile(req.params.filename, { root: path.resolve(gameStore.imageDirectory(req.params.id)), dotfiles: 'deny' },
     error => { if (error) next(error); });
 });
 app.use('/games', express.static(path.join(__dirname, '..', 'games')));
+
+app.get('/api/progress', (req, res) => {
+  res.json(progressStore.summary({ learner: req.query.learner }));
+});
+
+app.get('/api/plans', (req, res) => {
+  res.json(progressStore.plans());
+});
 
 app.get('/api/bulbs', (req, res) => {
   res.json(bulbs);

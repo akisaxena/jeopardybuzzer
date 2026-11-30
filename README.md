@@ -125,6 +125,27 @@ If automatic detection picks a VPN or the wrong network adapter, start with
   question and answer images. Save clue edits before copying/exporting.
   Imports are limited to 32 MB of JSON (base64 images count toward that limit).
 
+## Study tracker (learning mode)
+
+Every Correct/Wrong ruling is remembered **per team name** across sessions. Undo and
+**Return Clue to Board** correct the record automatically. Use it to turn a board into revision:
+
+- Give the learner their own team name and play as normal. On the host, **⚑ Flag for review**
+  marks a lucky guess so it comes back even though it was marked correct. A clue nobody
+  answers counts as a miss for every team that was playing.
+- **`/progress`** (also linked from Home and the host header) shows each board's mastery,
+  the clues to review with their answers and explanations, per-section strength, and
+  **Next up** recommendations. Pick the learner from the dropdown, and the host page reuses that choice.
+- On the host's game picker, **Play review round** loads a board with only that learner's
+  missed and shaky clues open. Misses are due again after 2 days, shaky clues after 7 days.
+  A clue is mastered after two correct answers in a row following a miss.
+- Study plans live in `plans/*.json` (weeks, board order, sections, exam date) and drive the
+  board-sequence map on `/progress`. See `plans/isso-grade7.json` and
+  `games/ISSO_GRADE7_STUDY_PLAN.md` for the ISSO Grade 7 example.
+
+Results are stored in `state/progress.json` (git-ignored, like saved sessions). Back that file
+up if you move machines.
+
 ## Tests
 
 ```bash

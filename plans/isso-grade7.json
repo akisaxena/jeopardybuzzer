@@ -1,0 +1,29 @@
+{
+  "id": "isso-grade7",
+  "name": "Arya — ISSO Grade 7 plan",
+  "examDate": "2027-01-15",
+  "examDateNote": "Approximate: confirm the exact date with school.",
+  "sectionTarget": 70,
+  "sections": {
+    "History": ["isso-grade7-05", "isso-grade7-06", "isso-grade7-07", "isso-grade7-08", "isso-grade7-11", "isso-grade7-12", "isso-grade7-17", "isso-grade7-19"],
+    "Geography": ["isso-grade7-01", "isso-grade7-02", "isso-grade7-03", "isso-grade7-04", "isso-grade7-16"],
+    "Civics & Economics": ["isso-grade7-09", "isso-grade7-10", "isso-grade7-13", "isso-grade7-14", "isso-grade7-15", "isso-grade7-18"],
+    "Achievers mock": ["isso-grade7-20", "isso-grade7-21"]
+  },
+  "weeks": [
+    { "label": "Week 1", "start": "2026-11-30", "end": "2026-12-06", "focus": "Geography (Ch 1–4)",
+      "steps": ["isso-grade7-01", "isso-grade7-02", "isso-grade7-03", "isso-grade7-04"] },
+    { "label": "Week 2", "start": "2026-12-07", "end": "2026-12-13", "focus": "Ancient history (Ch 5–7) + Class 6 roots",
+      "steps": ["isso-grade7-05", "isso-grade7-06", "isso-grade7-11", "isso-grade7-17"] },
+    { "label": "Week 3", "start": "2026-12-14", "end": "2026-12-20", "focus": "Medieval kingdoms & sacred India (Ch 8–9) + first mock",
+      "steps": ["isso-grade7-07", "isso-grade7-12", "isso-grade7-08", "isso-grade7-20"] },
+    { "label": "Week 4", "start": "2026-12-21", "end": "2026-12-27", "focus": "Government & Constitution (Ch 10–11) + Class 6 civics",
+      "steps": ["isso-grade7-09", "isso-grade7-13", "isso-grade7-18"] },
+    { "label": "Week 5", "start": "2026-12-28", "end": "2027-01-03", "focus": "Money, markets, infrastructure (Ch 12–14) + Class 6 geography",
+      "steps": ["isso-grade7-10", "isso-grade7-14", "isso-grade7-15", "isso-grade7-16"] },
+    { "label": "Week 6", "start": "2027-01-04", "end": "2027-01-10", "focus": "Exam mode: past paper, Mock B, Mock A again with timer, full 2025 paper (workbook pp. 57–63, 60 min)",
+      "steps": ["isso-grade7-19", "isso-grade7-21", { "game": "isso-grade7-20", "replay": true, "note": "replay with 30/60-second timer" }] },
+    { "label": "Final days", "start": "2027-01-11", "end": "2027-01-15", "focus": "Taper: review rounds of due clues only, 15–20 min a day. Light day before the exam.",
+      "steps": [] }
+  ]
+}

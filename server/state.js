@@ -31,6 +31,11 @@ function createEmptyState() {
     autoOpen: false,
     soundMuted: false,
     lastResult: null,
+    // Per-clue rulings keyed "categoryIdx:questionIdx", recorded by team name so the
+    // study tracker can follow one learner across sessions. Lives in state so that
+    // Undo and Return Clue to Board correct the record automatically.
+    outcomes: {},
+    mode: 'full',
     history: []
   };
 }
@@ -41,20 +46,48 @@ function getState() {
   return state;
 }
 
-function loadGame(gameId) {
+function clueKey(categoryIdx, questionIdx) {
+  return `${categoryIdx}:${questionIdx}`;
+}
+
+// options.onlyCells: clue keys to play (a review round); every other clue starts as used.
+function loadGame(gameId, options = {}) {
   const game = readGame(gameId);
-  state = createEmptyState();
-  state.gameId = gameId;
-  state.game = game;
-  state.board = game.categories.map((cat) => cat.questions.map(() => 'unanswered'));
+  const only = Array.isArray(options.onlyCells) ? new Set(options.onlyCells) : null;
+  if (only && !only.size) throw new Error('No clues to review for this game.');
+  const next = createEmptyState();
+  next.gameId = gameId;
+  next.game = game;
+  next.mode = only ? 'review' : 'full';
+  next.board = game.categories.map((cat, c) => cat.questions.map((_, q) =>
+    !only || only.has(clueKey(c, q)) ? 'unanswered' : 'answered'));
   const cells = game.categories.flatMap((cat, categoryIdx) =>
-    cat.questions.map((_, questionIdx) => ({ categoryIdx, questionIdx })));
-  state.dailyDouble = cells.length ? cells[randomInt(cells.length)] : null;
+    cat.questions.map((_, questionIdx) => ({ categoryIdx, questionIdx })))
+    .filter(({ categoryIdx, questionIdx }) => next.board[categoryIdx][questionIdx] === 'unanswered');
+  if (only && !cells.length) throw new Error('No clues to review for this game.');
+  next.dailyDouble = cells.length ? cells[randomInt(cells.length)] : null;
+  state = next;
+  return state;
+}
+
+function currentOutcome() {
+  const { categoryIdx, questionIdx } = state.currentQuestion;
+  const key = clueKey(categoryIdx, questionIdx);
+  state.outcomes[key] = state.outcomes[key] || { correct: null, wrong: [], done: false, flagged: false };
+  return state.outcomes[key];
+}
+
+function flagForReview() {
+  if (!state.currentQuestion) throw new Error('Select a clue before flagging it for review.');
+  const outcome = currentOutcome();
+  checkpoint(outcome.flagged ? 'Unflag review' : 'Flag for review');
+  currentOutcome().flagged = !outcome.flagged;
   return state;
 }
 
 function restoreState(savedState) {
   state = { ...createEmptyState(), ...savedState };
+  state.outcomes = savedState.outcomes || {};
   state.history = savedState.history || [];
   state.teams.forEach((team) => {
     const bulb = getBulb(team.bulbId);
@@ -210,6 +243,7 @@ function markCorrect(teamId) {
   const question = getCurrentQuestion();
   const points = question.value * (state.currentQuestion.isDailyDouble ? 2 : 1);
   team.score += points;
+  currentOutcome().correct = team.name;
   state.lastResult = { teamId, delta: points, correct: true };
   revealAnswer();
   return state;
@@ -222,6 +256,7 @@ function markWrong(teamId) {
   const question = getCurrentQuestion();
   const points = question.value * (state.currentQuestion.isDailyDouble ? 2 : 1);
   team.score -= points;
+  currentOutcome().wrong.push(team.name);
   state.lastResult = { teamId, delta: -points, correct: false };
   state.answeredBy.push(teamId);
   resetBuzzer();
@@ -235,6 +270,7 @@ function markAnswered() {
   if (state.currentQuestion) {
     const { categoryIdx, questionIdx } = state.currentQuestion;
     state.board[categoryIdx][questionIdx] = 'answered';
+    currentOutcome().done = true;
   }
 }
 
@@ -305,6 +341,7 @@ function cancelQuestion() {
     if (state.lastResult?.correct && state.lastResult.teamId === team.id) team.score -= points;
   });
   state.board[categoryIdx][questionIdx] = 'unanswered';
+  delete state.outcomes[clueKey(categoryIdx, questionIdx)];
   state.phase = 'board';
   state.currentQuestion = null;
   state.lastResult = null;
@@ -339,5 +376,6 @@ module.exports = {
   startIntro, nextCategory, endIntro, selectQuestion, buzz, rejectBuzz,
   markCorrect, markWrong, revealAnswer, closeQuestion, resetBuzzer, getCurrentQuestion,
   toggleQr, adjustScore, restoreState, isBoardComplete,
-  undo, cancelQuestion, openBuzzers, setAutoOpen, setSoundMuted, testSound
+  undo, cancelQuestion, openBuzzers, setAutoOpen, setSoundMuted, testSound,
+  flagForReview, clueKey
 };

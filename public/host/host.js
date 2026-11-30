@@ -68,6 +68,7 @@ function selectGame(gameId) {
   const resumeBlock = document.getElementById('resume-block');
   const teamBlock = document.getElementById('team-setup-block');
 
+  showReviewOption(gameId);
   if (game && game.hasSavedSession) {
     resumeBlock.style.display = 'block';
     teamBlock.style.display = 'none';
@@ -79,6 +80,38 @@ function selectGame(gameId) {
     loadTeamPreset();
   }
 }
+
+// The learner is the team name the study tracker follows (chosen on /progress).
+function learnerName() {
+  try { return localStorage.getItem('jeopardy-learner') || ''; } catch (_) { return ''; }
+}
+
+async function showReviewOption(gameId) {
+  const block = document.getElementById('review-block');
+  block.style.display = 'none';
+  try {
+    const progress = await (await fetch(`/api/progress?learner=${encodeURIComponent(learnerName())}`)).json();
+    const board = progress.boards?.find((b) => b.gameId === gameId);
+    if (selectedGameId !== gameId || !board || !board.review.length) return;
+    const misses = board.review.filter((r) => r.status === 'miss').length;
+    document.getElementById('review-summary').textContent =
+      `${progress.learner} has ${board.review.length} clue(s) to review here (${misses} missed, ${board.review.length - misses} shaky; ${board.dueNow} due now). A review round plays only those clues.`;
+    block.style.display = 'block';
+  } catch (_) { /* Progress is optional; the normal game flow still works. */ }
+}
+
+document.getElementById('review-round-btn').addEventListener('click', () => {
+  const game = gamesList.find((g) => g.id === selectedGameId);
+  if (game?.hasSavedSession && !confirm('Start a review round? The saved in-progress game for this board will be replaced (its results are already in the tracker).')) return;
+  client.send('load_game', { gameId: selectedGameId, review: { learner: learnerName() } });
+  document.getElementById('resume-block').style.display = 'none';
+  document.getElementById('review-block').style.display = 'none';
+  document.getElementById('team-setup-block').style.display = 'block';
+  document.getElementById('teams-setup').innerHTML = '';
+  loadTeamPreset();
+});
+
+document.getElementById('flag-review-btn').addEventListener('click', () => client.send('flag_review'));
 
 document.getElementById('resume-game-btn').addEventListener('click', () => {
   client.send('resume_session', { gameId: selectedGameId });
@@ -187,7 +220,14 @@ function render(state) {
   document.getElementById('start-game-btn').disabled = !state.game || state.gameId !== selectedGameId;
   document.getElementById('undo-btn').disabled = !state.undoLabel;
   document.getElementById('undo-btn').textContent = state.undoLabel ? `Undo: ${state.undoLabel}` : 'Nothing to undo';
-  document.getElementById('save-status').textContent = state.saveError || (state.savedAt ? `Saved ${new Date(state.savedAt).toLocaleTimeString()}` : '');
+  document.getElementById('save-status').textContent = (state.mode === 'review' ? 'Review round · ' : '') +
+    (state.saveError || (state.savedAt ? `Saved ${new Date(state.savedAt).toLocaleTimeString()}` : ''));
+  const cq = state.currentQuestion;
+  const flagged = cq && state.outcomes?.[`${cq.categoryIdx}:${cq.questionIdx}`]?.flagged;
+  const flagBtn = document.getElementById('flag-review-btn');
+  flagBtn.disabled = !cq;
+  flagBtn.textContent = flagged ? '⚑ Flagged for review (undo flag)' : '⚑ Flag for review';
+  flagBtn.classList.toggle('primary', Boolean(flagged));
   document.getElementById('mute-sound').checked = Boolean(state.soundMuted);
   const active = state.phase === 'question';
   document.getElementById('open-buzzers-btn').disabled = !active || state.buzzOpen;

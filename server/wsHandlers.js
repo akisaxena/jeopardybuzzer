@@ -1,5 +1,6 @@
 const state = require('./state');
 const sessionStore = require('./sessionStore');
+const progressStore = require('./progressStore');
 
 function connectionRole(req) {
   const url = new URL(req.url, 'http://localhost');
@@ -13,6 +14,7 @@ function redactedState(role) {
   delete snapshot.history;
   delete snapshot.dailyDouble;
   if (role === 'host' || !snapshot.game) return snapshot;
+  delete snapshot.outcomes;
 
   snapshot.game.categories.forEach((category, cIdx) => {
     category.questions.forEach((question, qIdx) => {
@@ -65,7 +67,12 @@ function handleMessage(ws, msg, wss) {
       state.testBulb(msg.bulbId);
       break;
     case 'load_game':
-      state.loadGame(msg.gameId);
+      state.loadGame(msg.gameId, msg.review
+        ? { onlyCells: progressStore.reviewKeys(msg.gameId, msg.review.learner) }
+        : {});
+      break;
+    case 'flag_review':
+      state.flagForReview();
       break;
     case 'resume_session': {
       const saved = sessionStore.load(msg.gameId);
@@ -138,6 +145,7 @@ function persistOrCleanup() {
     snapshot.savedAt = new Date().toISOString();
     snapshot.saveError = null;
     sessionStore.save(snapshot.gameId, snapshot);
+    progressStore.record(snapshot);
   } catch (error) {
     snapshot.saveError = 'Could not save progress to disk. Keep the server running.';
     console.error('Session save failed:', error.message);

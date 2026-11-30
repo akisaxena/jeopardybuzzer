@@ -9,6 +9,7 @@
   <header class="topbar">
     <h1>Jeopardy Host</h1>
     <a href="/" style="color:white">Home</a>
+    <a href="/progress" target="_blank" rel="noopener" style="color:white">Study progress</a>
     <div id="team-scores" class="scores-bar"></div>
     <button id="qr-toggle-btn" class="settings-btn" title="Show join QR codes on the board">Show QR Codes</button>
     <button id="settings-btn" class="settings-btn" title="Change game or teams">⚙ Game &amp; Teams</button>
@@ -23,6 +24,12 @@
       <ul id="library-issues" aria-label="Game files that could not be loaded"></ul>
       <div id="games-list" class="games-list"></div>
       <button id="back-to-game">Back to current game</button>
+
+      <div id="review-block" style="display:none;">
+        <h2>Review Round</h2>
+        <p id="review-summary"></p>
+        <button id="review-round-btn">Play review round</button>
+      </div>
 
       <div id="resume-block" style="display:none;">
         <h2>Saved Progress Found</h2>
@@ -78,6 +85,7 @@
           <button id="cancel-question-btn">Return Clue to Board</button>
           <button id="open-buzzers-btn" class="primary">Open Buzzers</button>
           <button id="reset-buzzer-btn">Reset Buzzer</button>
+          <button id="flag-review-btn" title="Lucky guess or shaky answer: bring this clue back in a review round">⚑ Flag for review</button>
         </div>
       </section>
     </aside>
